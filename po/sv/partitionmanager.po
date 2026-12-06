@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: partitionmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-10-03 14:28+0200\n"
+"PO-Revision-Date: 2026-12-05 22:50+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2034,24 +2034,22 @@ msgstr "Ändra det monterade filsystemets äganderätt till aktuell användare"
 #, kde-kuit-format
 msgctxt "@action:inmenu"
 msgid "Trim"
-msgstr ""
+msgstr "Trimma"
 
 #: gui/mainwindow.cpp:464
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:tooltip"
-#| msgid "Take ownership of the file system"
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Discard unused blocks on the file system"
-msgstr "Ta äganderätt över filsystemet"
+msgstr "Kasta oanvända block i filsystemet"
 
 #: gui/mainwindow.cpp:465
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:status"
-#| msgid "Change the ownership of the mounted file system to the current user."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid ""
 "Tell the drive which blocks of the mounted file system are no longer in use."
-msgstr "Ändra det monterade filsystemets äganderätt till aktuell användare"
+msgstr ""
+"Tala om för enheten vilka block i det monterade filsystemet som inte längre "
+"används."
 
 #: gui/mainwindow.cpp:471
 #, kde-kuit-format
@@ -2538,12 +2536,10 @@ msgid "Unrecognized device \"%1\" "
 msgstr "Enhet \"%1\" inte igenkänd"
 
 #: gui/mainwindow.cpp:1509
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title:window"
-#| msgid "Error opening partition"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Error opening device"
-msgstr "Fel när partition skulle öppnas"
+msgstr "Fel när enhet skulle öppnas"
 
 #: gui/mainwindow.cpp:1517
 #, kde-kuit-format
@@ -2754,19 +2750,21 @@ msgid ""
 "files are not affected. Recovering previously deleted data may become "
 "impossible.</para>"
 msgstr ""
+"<para>Kasta oanvända block i <filename>%1</filename>?</para><para>Befintliga "
+"filer påverkas inte. Det kan bli omöjligt att återställa tidigare raderad "
+"data.</para>"
 
 #: gui/partitionmanagerwidget.cpp:561
-#, fuzzy, kde-kuit-format
-#| msgid "File System"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Trim File System"
-msgstr "Filsystem"
+msgstr "Trimma filsystem"
 
 #: gui/partitionmanagerwidget.cpp:562
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Trim"
-msgstr ""
+msgstr "Trimma"
 
 #: gui/partitionmanagerwidget.cpp:592
 #, kde-kuit-format
@@ -3571,9 +3569,7 @@ msgid "Enable LUKS2"
 msgstr "Aktivera LUKS2"
 
 #: gui/smartdialog.cpp:59
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "unknown"
+#, kde-kuit-format
 msgctxt "@label SMART value not reported by the device"
 msgid "unknown"
 msgstr "okänt"
