@@ -1,0 +1,4057 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: partitionmanager\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 03:01+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: config/configureoptionsdialog.cpp:42
+#, kde-kuit-format
+msgctxt "@title:tab general application settings"
+msgid "General"
+msgstr "Umumiy"
+
+#: config/configureoptionsdialog.cpp:42 config/configureoptionsdialog.cpp:87
+#, kde-format
+msgid "General Settings"
+msgstr "Umumiy sozlamalar"
+
+#: config/configureoptionsdialog.cpp:47
+#, kde-kuit-format
+msgctxt "@title:tab"
+msgid "File System Colors"
+msgstr "Fayl tizimi ranglari"
+
+#: config/configureoptionsdialog.cpp:47
+#, kde-format
+msgid "File System Color Settings"
+msgstr "Fayl tizimi rang sozlamalari"
+
+#: config/configureoptionsdialog.cpp:49
+#, kde-kuit-format
+msgctxt "@title:tab advanced application settings"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: config/configureoptionsdialog.cpp:49
+#, kde-format
+msgid "Advanced Settings"
+msgstr "Qöşimça sozlamalar"
+
+#: config/configureoptionsdialog.cpp:137
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Do you really want to change the backend?</para><para><warning>This "
+"will also rescan devices and thus clear the list of pending operations.</"
+"warning></para>"
+msgstr ""
+"<para>Haqiqatan ham orqa fonni özgartirmoqçimisiz?</para><para><warning>Bu "
+"şuningdek qurilmalarni qayta skanerlaydi va kutilayotgan amallar röyxatini "
+"tozalaydi.</warning></para>"
+
+#: config/configureoptionsdialog.cpp:139
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Change Backend?"
+msgstr "Haqiqatan ham orqa fon özgartirilsinmi?"
+
+#: config/configureoptionsdialog.cpp:140
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Change the Backend"
+msgstr "Orqa fonni özgartiriş"
+
+#: config/configureoptionsdialog.cpp:141
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Do Not Change the Backend"
+msgstr "Orqa fonni özgartirmaslik"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: config/configurepageadvanced.ui:23
+#, kde-format
+msgid "Active backend:"
+msgstr "Faol orqa fon:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: config/configurepageadvanced.ui:36
+#, kde-format
+msgid "Preferred unit:"
+msgstr "Afzal birlik:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:47
+#, kde-format
+msgid "Byte"
+msgstr "Bayt"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:52
+#, kde-format
+msgid "KiB"
+msgstr "KiB"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:57
+#, kde-format
+msgid "MiB"
+msgstr "MiB"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:62
+#, kde-format
+msgid "GiB"
+msgstr "GiB"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:67
+#, kde-format
+msgid "TiB"
+msgstr "TiB"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:72
+#, kde-format
+msgid "PiB"
+msgstr "PiB"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_preferredUnit)
+#: config/configurepageadvanced.ui:77
+#, kde-format
+msgid "EiB"
+msgstr "EiB"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_3)
+#: config/configurepagefilesystemcolors.ui:37
+#, kde-format
+msgid "ext4:"
+msgstr "ext4:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_18)
+#: config/configurepagefilesystemcolors.ui:137
+#, kde-format
+msgid "Linux RAID:"
+msgstr "Linux RAID:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_17)
+#: config/configurepagefilesystemcolors.ui:192
+#, kde-format
+msgid "unformatted:"
+msgstr "formatlanmagan:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_2)
+#: config/configurepagefilesystemcolors.ui:205
+#, kde-format
+msgid "ext3:"
+msgstr "ext3:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_13)
+#: config/configurepagefilesystemcolors.ui:273
+#, kde-format
+msgid "extended:"
+msgstr "kengaytirilgan:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_4)
+#: config/configurepagefilesystemcolors.ui:322
+#, kde-format
+msgid "Linux Swap:"
+msgstr "Linux Swap:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_38)
+#: config/configurepagefilesystemcolors.ui:348
+#, kde-format
+msgid "FreeBSD Swap:"
+msgstr "FreeBSD Swap:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_9)
+#: config/configurepagefilesystemcolors.ui:364
+#, kde-format
+msgid "NTFS:"
+msgstr "NTFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_21)
+#: config/configurepagefilesystemcolors.ui:445
+#, kde-format
+msgid "Btrfs:"
+msgstr "Btrfs:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_16)
+#: config/configurepagefilesystemcolors.ui:458
+#, kde-format
+msgid "unknown:"
+msgstr "nomaʼlum:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel)
+#: config/configurepagefilesystemcolors.ui:506
+#, kde-format
+msgid "ext2:"
+msgstr "ext2:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_37)
+#: config/configurepagefilesystemcolors.ui:522
+#, kde-format
+msgid "Bcachefs:"
+msgstr "Bcachefs:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_36)
+#: config/configurepagefilesystemcolors.ui:535
+#, kde-format
+msgid "Minix:"
+msgstr "Minix:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_35)
+#: config/configurepagefilesystemcolors.ui:545
+#, kde-format
+msgid "APFS:"
+msgstr "APFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_34)
+#: config/configurepagefilesystemcolors.ui:564
+#, kde-format
+msgid "BitLocker:"
+msgstr "BitLocker:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_33)
+#: config/configurepagefilesystemcolors.ui:580
+#, kde-format
+msgid "LUKS2:"
+msgstr "LUKS2:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_20)
+#: config/configurepagefilesystemcolors.ui:593
+#, kde-format
+msgid "LUKS:"
+msgstr "LUKS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_31)
+#: config/configurepagefilesystemcolors.ui:612
+#, kde-format
+msgid "ISO 9660:"
+msgstr "ISO 9660:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_30)
+#: config/configurepagefilesystemcolors.ui:628
+#, kde-format
+msgid "UDF:"
+msgstr "UDF:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_29)
+#: config/configurepagefilesystemcolors.ui:644
+#, kde-format
+msgid "F2FS:"
+msgstr "F2FS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_28)
+#: config/configurepagefilesystemcolors.ui:660
+#, kde-format
+msgid "LVM2 PV:"
+msgstr "LVM2 PV:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_27)
+#: config/configurepagefilesystemcolors.ui:676
+#, kde-format
+msgid "NILFS2:"
+msgstr "NILFS2:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_26)
+#: config/configurepagefilesystemcolors.ui:689
+#, kde-format
+msgid "exFAT:"
+msgstr "exFAT:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_25)
+#: config/configurepagefilesystemcolors.ui:702
+#, kde-format
+msgid "ZFS:"
+msgstr "ZFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_24)
+#: config/configurepagefilesystemcolors.ui:718
+#, kde-format
+msgid "OCFS2:"
+msgstr "OCFS2:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_22)
+#: config/configurepagefilesystemcolors.ui:734
+#, kde-format
+msgid "XFS:"
+msgstr "XFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_15)
+#: config/configurepagefilesystemcolors.ui:750
+#, kde-format
+msgid "UFS:"
+msgstr "UFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_14)
+#: config/configurepagefilesystemcolors.ui:766
+#, kde-format
+msgid "HFS+:"
+msgstr "HFS+:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_12)
+#: config/configurepagefilesystemcolors.ui:782
+#, kde-format
+msgid "HFS:"
+msgstr "HFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_11)
+#: config/configurepagefilesystemcolors.ui:798
+#, kde-format
+msgid "JFS:"
+msgstr "JFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_8)
+#: config/configurepagefilesystemcolors.ui:814
+#, kde-format
+msgid "Reiser4:"
+msgstr "Reiser4:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_7)
+#: config/configurepagefilesystemcolors.ui:830
+#, kde-format
+msgid "ReiserFS:"
+msgstr "ReiserFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_10)
+#: config/configurepagefilesystemcolors.ui:846
+#, kde-format
+msgid "HPFS:"
+msgstr "HPFS:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_5)
+#: config/configurepagefilesystemcolors.ui:862
+#, kde-format
+msgid "FAT32:"
+msgstr "FAT32:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_6)
+#: config/configurepagefilesystemcolors.ui:878
+#, kde-format
+msgid "FAT16:"
+msgstr "FAT16:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_32)
+#: config/configurepagefilesystemcolors.ui:894
+#, kde-format
+msgid "FAT12:"
+msgstr "FAT12:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/configurepagegeneral.ui:28
+#, kde-format
+msgid "Partition Alignment"
+msgstr "Bölimni tekislaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_alignDefault)
+#: config/configurepagegeneral.ui:34
+#, kde-format
+msgid "Align partitions per default"
+msgstr "Bölimlarni sukut böyiça tekislaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/configurepagegeneral.ui:47
+#, kde-format
+msgid "Sec&tor alignment:"
+msgstr "Sek&tor tekislanişi:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_sectorAlignment)
+#: config/configurepagegeneral.ui:60
+#, kde-format
+msgid " sectors"
+msgstr " sektor"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: config/configurepagegeneral.ui:88
+#, kde-format
+msgid "Logging"
+msgstr "Log qiliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/configurepagegeneral.ui:94
+#, kde-format
+msgid "Hide messa&ges below:"
+msgstr "Quyidan past &xabarlarni yaşiriş:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
+#: config/configurepagegeneral.ui:105
+#, kde-format
+msgid "Debug"
+msgstr "Nosozliklarni tuzatiş (Debug)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
+#: config/configurepagegeneral.ui:110
+#, kde-format
+msgid "Information"
+msgstr "Maʼlumot"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
+#: config/configurepagegeneral.ui:115
+#, kde-format
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
+#: config/configurepagegeneral.ui:120
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
+#: config/configurepagegeneral.ui:137
+#, kde-format
+msgid "File Systems"
+msgstr "Fayl tizimlari"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/configurepagegeneral.ui:143
+#, kde-format
+msgid "&Default file system:"
+msgstr "&Standart fayl tizimi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
+#: config/configurepagegeneral.ui:165
+#, kde-format
+msgid "Shredding"
+msgstr "Butunlay yöq qiliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: config/configurepagegeneral.ui:171
+#, kde-format
+msgid "Overwrite with:"
+msgstr "Bu bilan ustiga yoziş:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton)
+#: config/configurepagegeneral.ui:178
+#, kde-format
+msgid "Random data"
+msgstr "Tasodifiy maʼlumotlar"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_2)
+#: config/configurepagegeneral.ui:188
+#, kde-format
+msgid "&Zeros"
+msgstr "&Nollar"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonSave)
+#: gui/applyprogressdetailswidgetbase.ui:42
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonBrowser)
+#: gui/applyprogressdetailswidgetbase.ui:49
+#, kde-format
+msgid "Open in External Browser"
+msgstr "Taşqi brauzerda oçiş"
+
+#: gui/applyprogressdialog.cpp:83 gui/applyprogressdialog.cpp:172
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "&Details"
+msgstr "&Tafsilotlar"
+
+#: gui/applyprogressdialog.cpp:125
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Setting up..."
+msgstr "Sozlanmoqda..."
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Stopping now may cause data loss or drive errors."
+msgstr ""
+"Hozir töxtatiş maʼlumotlar yöqolişiga yoki disk xatolariga olib kelişi "
+"mumkin."
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Stop Running Operations"
+msgstr "Işlayotgan amallarni töxtatiş"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Stop Anyway"
+msgstr "Baribir töxtatiş"
+
+#: gui/applyprogressdialog.cpp:191
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Keep Running"
+msgstr "Işlaşni davom ettiriş"
+
+#: gui/applyprogressdialog.cpp:196
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Waiting for operation to finish..."
+msgstr "Amal yakunlanişi kutilmoqda..."
+
+#: gui/applyprogressdialog.cpp:217
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "All operations successfully finished."
+msgstr "Barça amallar muvaffaqiyatli yakunlandi."
+
+#: gui/applyprogressdialog.cpp:222
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Operations cancelled."
+msgstr "Amallar bekor qilindi."
+
+#: gui/applyprogressdialog.cpp:227
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "There were errors while applying operations. Aborted."
+msgstr "Amallarni qöllaşda xatoliklar yuz berdi. Töxtatildi."
+
+#: gui/applyprogressdialog.cpp:341
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "[%1/%2] - %3: %4"
+msgstr "[%1/%2] - %3: %4"
+
+#: gui/applyprogressdialog.cpp:375
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Total Time: %1"
+msgstr "Umumiy vaqt: %1"
+
+#: gui/applyprogressdialog.cpp:423 gui/mainwindow.cpp:1093
+#: gui/mainwindow.cpp:1255 gui/smartdialog.cpp:293
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Could not create temporary file when trying to save to <filename>%1</"
+"filename>."
+msgstr ""
+"<filename>%1</filename> ga saqlaşga urinişda vaqtinça fayl yaratib bölmadi."
+
+#: gui/applyprogressdialog.cpp:423
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Could Not Save Report."
+msgstr "Hisobotni saqlab bölmadi."
+
+#: gui/applyprogressdialog.cpp:447
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not create temporary file <filename>%1</filename> for writing."
+msgstr "Yoziş uçun <filename>%1</filename> vaqtinça faylini yaratib bölmadi."
+
+#: gui/applyprogressdialog.cpp:447
+#, kde-format
+msgctxt "@title:window"
+msgid "Could Not Launch Browser."
+msgstr "Brauzerni işga tuşirib bölmadi."
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeTasks)
+#: gui/applyprogressdialogwidgetbase.ui:41
+#, kde-format
+msgid "Operations and Jobs"
+msgstr "Amallar va vazifalar"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeTasks)
+#: gui/applyprogressdialogwidgetbase.ui:46
+#, kde-format
+msgid "Time Elapsed"
+msgstr "Ötgan vaqt"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTime)
+#: gui/applyprogressdialogwidgetbase.ui:72
+#, kde-format
+msgid "Total Time: 00:00:00"
+msgstr "Umumiy vaqt: 00:00:00"
+
+#. i18n: ectx: property (format), widget (QProgressBar, m_ProgressSub)
+#: gui/applyprogressdialogwidgetbase.ui:89
+#, no-c-format, kde-format
+msgid "Operation: %p%"
+msgstr "Amal: %p%"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelStatus)
+#: gui/applyprogressdialogwidgetbase.ui:99
+#, kde-format
+msgid "Status"
+msgstr "Holati"
+
+#. i18n: ectx: property (format), widget (QProgressBar, m_ProgressTotal)
+#: gui/applyprogressdialogwidgetbase.ui:115
+#, no-c-format, kde-format
+msgid "Total: %p%"
+msgstr "Jami: %p%"
+
+#: gui/benchmarkdialog.cpp:112
+#, kde-kuit-format
+msgctxt "@label graph axis, read rate"
+msgid "%1 MiB/s"
+msgstr "%1 MiB/s"
+
+#: gui/benchmarkdialog.cpp:113
+#, kde-kuit-format
+msgctxt "@label graph axis, access time"
+msgid "%1 ms"
+msgstr "%1 ms"
+
+#: gui/benchmarkdialog.cpp:163
+#, kde-kuit-format
+msgctxt "@label graph axis"
+msgid "Position on device"
+msgstr "Qurilmadagi joylaşuv"
+
+#: gui/benchmarkdialog.cpp:185
+#, kde-kuit-format
+msgctxt "@label graph legend"
+msgid "Read rate"
+msgstr "Öqiş tezligi"
+
+#: gui/benchmarkdialog.cpp:186
+#, kde-kuit-format
+msgctxt "@label graph legend"
+msgid "Access time"
+msgstr "Murojaat vaqti"
+
+#: gui/benchmarkdialog.cpp:209
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Benchmark: <filename>%1</filename>"
+msgstr "Unumdorlik testi: <filename>%1</filename>"
+
+#: gui/benchmarkdialog.cpp:237
+#, kde-kuit-format
+msgctxt "@item:valuesuffix"
+msgid " MiB"
+msgstr " MiB"
+
+#: gui/benchmarkdialog.cpp:243
+#, kde-kuit-format
+msgctxt "@label:spinbox"
+msgid "Transfer rate samples:"
+msgstr "Uzatiş tezligi namunalari:"
+
+#: gui/benchmarkdialog.cpp:244
+#, kde-kuit-format
+msgctxt "@label:spinbox"
+msgid "Sample size:"
+msgstr "Namuna ölçami:"
+
+#: gui/benchmarkdialog.cpp:245
+#, kde-kuit-format
+msgctxt "@label:spinbox"
+msgid "Access time samples:"
+msgstr "Murojaat vaqti namunalari:"
+
+#: gui/benchmarkdialog.cpp:253
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Average read rate:"
+msgstr "Örtaça öqiş tezligi:"
+
+#: gui/benchmarkdialog.cpp:254
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Minimum read rate:"
+msgstr "Minimal öqiş tezligi:"
+
+#: gui/benchmarkdialog.cpp:255
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Maximum read rate:"
+msgstr "Maksimal öqiş tezligi:"
+
+#: gui/benchmarkdialog.cpp:256
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Average access time:"
+msgstr "Örtaça murojaat vaqti:"
+
+#: gui/benchmarkdialog.cpp:268
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The device is only read, no data is written. Other activity on the device "
+"affects the results."
+msgstr ""
+"Qurilma faqat öqiladi, heç qanday maʼlumot yozilmaydi. Qurilmadagi boşqa "
+"faollik natijalarga taʼsir qiladi."
+
+#: gui/benchmarkdialog.cpp:273
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Start Benchmark"
+msgstr "Testni boşlaş"
+
+#: gui/benchmarkdialog.cpp:275
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: gui/benchmarkdialog.cpp:318
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Preparing the benchmark…"
+msgstr "Test tayyorlanmoqda…"
+
+#: gui/benchmarkdialog.cpp:323 gui/benchmarkdialog.cpp:439
+#: gui/benchmarkdialog.cpp:462
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Could not connect to the KPMcore helper."
+msgstr "KPMcore yordamçisiga ulanib bölmadi."
+
+#: gui/benchmarkdialog.cpp:330
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Stopping after the current read request finishes…"
+msgstr "Joriy öqiş sörovi yakunlangandan söng töxtatilmoqda…"
+
+#: gui/benchmarkdialog.cpp:346
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Direct I/O is not supported for this device. The benchmark was not run, "
+"because cached reads would not show the speed of the device."
+msgstr ""
+"Uşbu qurilma uçun töğridan-töğri kiritiş/çiqariş qöllab-quvvatlanmaydi. Test "
+"işga tuşirilmadi, çunki keşlangan öqişlar qurilma tezligini körsatmaydi."
+
+#: gui/benchmarkdialog.cpp:350
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "The benchmark request was rejected as invalid."
+msgstr "Test sörovi yaroqsiz deb rad etildi."
+
+#: gui/benchmarkdialog.cpp:353
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Reading from the device failed or access was denied."
+msgstr "Qurilmadan öqiş muvaffaqiyatsiz tugadi yoki kiriş rad etildi."
+
+#: gui/benchmarkdialog.cpp:393
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Could not determine the size of the device."
+msgstr "Qurilma ölçamini aniqlab bölmadi."
+
+#: gui/benchmarkdialog.cpp:418 gui/benchmarkdialog.cpp:445
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Benchmark stopped."
+msgstr "Test töxtatildi."
+
+#: gui/benchmarkdialog.cpp:437
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Measuring transfer rate: sample %1 of %2…"
+msgstr "Uzatiş tezligi ölçanmoqda: %2 tadan %1-namuna…"
+
+#: gui/benchmarkdialog.cpp:450
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Benchmark finished."
+msgstr "Test yakunlandi."
+
+#: gui/benchmarkdialog.cpp:460
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Measuring access time: %1 of %2 reads…"
+msgstr "Murojaat vaqti ölçanmoqda: %2 tadan %1-öqiş…"
+
+#: gui/benchmarkdialog.cpp:469
+#, kde-kuit-format
+msgctxt "@label benchmark result not measured yet"
+msgid "—"
+msgstr "—"
+
+#: gui/benchmarkdialog.cpp:485
+#, kde-kuit-format
+msgctxt "@label read rate, %1 is a size such as 120.5 MiB"
+msgid "%1/s"
+msgstr "%1/s"
+
+#: gui/benchmarkdialog.cpp:498
+#, kde-kuit-format
+msgctxt "@label access time in milliseconds"
+msgid "%1 ms"
+msgstr "%1 ms"
+
+#: gui/createpartitiontabledialog.cpp:31
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Create a New Partition Table on <filename>%1</filename>"
+msgstr "<filename>%1</filename> da yangi bölimlar jadvalini yaratiş"
+
+#: gui/createpartitiontabledialog.cpp:34
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Create &New Partition Table"
+msgstr "&Yangi bölimlar jadvalini yaratiş"
+
+#: gui/createpartitiontabledialog.cpp:56
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Do you really want to create an MS-Dos partition table on <filename>"
+"%1</filename>?</para><para>This device has more than 2^32 sectors. That is "
+"the most the MS-Dos partition table type supports, so you will not be able "
+"to use the whole device.</para>"
+msgstr ""
+"<para>Haqiqatan ham <filename>%1</filename> da MS-Dos bölimlar jadvalini "
+"yaratmoqçimisiz?</para><para>Uşbu qurilmada 2^32 dan ortiq sektor mavjud. Bu "
+"MS-Dos bölimlar jadvali turi qöllab-quvvatlaydigan maksimal miqdor, şuning "
+"uçun butun qurilmadan foydalana olmaysiz.</para>"
+
+#: gui/createpartitiontabledialog.cpp:58
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Create MS-Dos Partition Table Type?"
+msgstr "Haqiqatan ham MS-Dos bölimlar jadvali turi yaratilsinmi?"
+
+#: gui/createpartitiontabledialog.cpp:59
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Create MS-Dos Type"
+msgstr "MS-Dos turini yaratiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: gui/createpartitiontablewidgetbase.ui:24
+#, kde-format
+msgid "Choose the type of partition table you want to create:"
+msgstr "Yaratmoqçi bölgan bölimlar jadvali turini tanlang:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioGPT)
+#: gui/createpartitiontablewidgetbase.ui:33
+#, kde-format
+msgid "GPT"
+msgstr "GPT"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioMSDOS)
+#: gui/createpartitiontablewidgetbase.ui:43
+#, kde-format
+msgid "MS-Dos"
+msgstr "MS-Dos"
+
+#. i18n: ectx: property (text), widget (QLabel, m_IconLabel)
+#: gui/createpartitiontablewidgetbase.ui:70
+#, kde-format
+msgid "(icon)"
+msgstr "(belgiça)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: gui/createpartitiontablewidgetbase.ui:83
+#, kde-format
+msgid "<b>Warning:</b> This will destroy all data on the device!"
+msgstr "<b>Ogohlantiriş:</b> Bu qurilmadagi barça maʼlumotlarni yöq qiladi!"
+
+#: gui/createvolumegroupdialog.cpp:38
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Create new Volume Group"
+msgstr "Yangi tomlar guruhini yaratiş"
+
+#: gui/devicepropsdialog.cpp:42
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Device Properties: <filename>%1</filename>"
+msgstr "Qurilma xususiyatlari: <filename>%1</filename>"
+
+#: gui/devicepropsdialog.cpp:76 gui/infopane.cpp:168
+#, kde-kuit-format
+msgctxt "@label device"
+msgid "%1 (read only)"
+msgstr "%1 (faqat öqiş)"
+
+#: gui/devicepropsdialog.cpp:99 gui/smartdialog.cpp:111 gui/smartdialog.cpp:200
+#, kde-kuit-format
+msgctxt "@label SMART disk status"
+msgid "good"
+msgstr "yaxşi"
+
+#: gui/devicepropsdialog.cpp:104 gui/smartdialog.cpp:115
+#: gui/smartdialog.cpp:202
+#, kde-kuit-format
+msgctxt "@label SMART disk status"
+msgid "BAD"
+msgstr "YOMON"
+
+#: gui/devicepropsdialog.cpp:109 gui/smartdialog.cpp:180
+#, kde-kuit-format
+msgctxt "@label"
+msgid "(unknown)"
+msgstr "(nomaʼlum)"
+
+#: gui/devicepropsdialog.cpp:115
+#, kde-kuit-format
+msgctxt "@label device"
+msgid "LVM Volume Group"
+msgstr "LVM tomlar guruhi"
+
+#: gui/devicepropsdialog.cpp:117
+#, kde-kuit-format
+msgctxt "@label device"
+msgid "Software RAID Device"
+msgstr "Dasturiy RAID qurilmasi"
+
+#: gui/devicepropsdialog.cpp:119
+#, kde-kuit-format
+msgctxt "@label device"
+msgid "Volume Manager Device"
+msgstr "Tomlar boşqaruvçisi qurilmasi"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextLogicalSectorSize)
+#: gui/devicepropswidgetbase.ui:22
+#, kde-format
+msgid "Logical sector size:"
+msgstr "Mantiqiy sektor ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextPrimariesMax)
+#: gui/devicepropswidgetbase.ui:32
+#, kde-format
+msgid "Primaries/Max:"
+msgstr "Asosiy/Maks:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextTotalSectors)
+#: gui/devicepropswidgetbase.ui:42
+#, kde-format
+msgid "Total sectors:"
+msgstr "Jami sektorlar:"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonSmartMore)
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonMore)
+#: gui/devicepropswidgetbase.ui:83 gui/editmountpointdialogwidgetbase.ui:123
+#, kde-format
+msgid "More..."
+msgstr "Batafsil..."
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextCapacity)
+#: gui/devicepropswidgetbase.ui:92
+#, kde-format
+msgid "Capacity:"
+msgstr "Siğimi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartStatus)
+#: gui/devicepropswidgetbase.ui:112 gui/smartdialog.cpp:200
+#: gui/smartdialog.cpp:202 gui/smartdialogwidgetbase.ui:28
+#, kde-format
+msgid "SMART status:"
+msgstr "SMART holati:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextPhysicalSectorSize)
+#: gui/devicepropswidgetbase.ui:198
+#, kde-format
+msgid "Physical sector size:"
+msgstr "Jismoniy sektor ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextType)
+#: gui/devicepropswidgetbase.ui:267
+#, kde-format
+msgid "Partition table:"
+msgstr "Bölimlar jadvali:"
+
+#: gui/editmountoptionsdialog.cpp:25
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Edit additional mount options"
+msgstr "Qöşimça ulaniş parametrlarini tahrirlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, EditMountOptionsDialogWidgetBase)
+#: gui/editmountoptionsdialogwidgetbase.ui:19
+#, kde-format
+msgid "Edit Mount Options"
+msgstr "Ulaniş parametrlarini tahrirlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_Label)
+#: gui/editmountoptionsdialogwidgetbase.ui:25
+#, kde-format
+msgid "Edit the mount options for this file system:"
+msgstr "Uşbu fayl tizimi uçun ulaniş parametrlarini tahrirlang:"
+
+#. i18n: ectx: property (placeholderText), widget (QPlainTextEdit, m_EditOptions)
+#: gui/editmountoptionsdialogwidgetbase.ui:32
+#, kde-format
+msgid "Option1,Option2"
+msgstr "Parametr1,Parametr2"
+
+#: gui/editmountpointdialog.cpp:32
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Edit mount point for <filename>%1</filename>"
+msgstr "<filename>%1</filename> uçun ulaniş nuqtasini tahrirlaş"
+
+#: gui/editmountpointdialog.cpp:62
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Are you sure you want to save the changes you made to the system table "
+"file <filename>/etc/fstab</filename>?</para><para><warning>This will "
+"overwrite the existing file on your hard drive now. This <emphasis "
+"strong='1'>can not be undone</emphasis>.</warning></para>"
+msgstr ""
+"<para><filename>/etc/fstab</filename> tizim jadvali fayliga kiritgan "
+"özgartirişlaringizni saqlaşga işonçingiz komilmi?</para><para><warning>Bu "
+"hozir qattiq diskingizdagi mavjud fayl ustiga yozadi. Buni <emphasis "
+"strong='1'>ortga qaytarib bölmaydi</emphasis>.</warning></para>"
+
+#: gui/editmountpointdialog.cpp:64
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really save changes?"
+msgstr "Haqiqatan ham özgartirişlar saqlansinmi?"
+
+#: gui/editmountpointdialog.cpp:65
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Save changes"
+msgstr "Özgartirişlarni saqlaş"
+
+#: gui/editmountpointdialog.cpp:80
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not save mount points to file <filename>/etc/fstab</filename>."
+msgstr ""
+"Ulaniş nuqtalarini <filename>/etc/fstab</filename> fayliga saqlab bölmadi."
+
+#: gui/editmountpointdialog.cpp:81
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error While Saving Mount Points"
+msgstr "Ulaniş nuqtalarini saqlaşda xatolik"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: gui/editmountpointdialogwidgetbase.ui:30
+#, kde-format
+msgid "Identify by:"
+msgstr "Aniqlaş usuli:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelPath)
+#: gui/editmountpointdialogwidgetbase.ui:40
+#, kde-format
+msgid "Path:"
+msgstr "Yöl:"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonSelect)
+#: gui/editmountpointdialogwidgetbase.ui:56
+#, kde-format
+msgid "Select..."
+msgstr "Tanlaş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonRemove)
+#: gui/editmountpointdialogwidgetbase.ui:69
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelType)
+#: gui/editmountpointdialogwidgetbase.ui:76
+#, kde-format
+msgid "Type:"
+msgstr "Turi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelOptions)
+#: gui/editmountpointdialogwidgetbase.ui:93
+#, kde-format
+msgid "Options:"
+msgstr "Parametrlar:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckNoFail)
+#: gui/editmountpointdialogwidgetbase.ui:103
+#, kde-format
+msgid "Don't prevent the system from booting if not mountable"
+msgstr "Ulanib bölmasa, tizim yuklanişiga tösqinlik qilmaslik"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelDumpFreq)
+#: gui/editmountpointdialogwidgetbase.ui:130
+#, kde-format
+msgid "Dump &Frequency:"
+msgstr "Dump &çastotasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelPassNumber)
+#: gui/editmountpointdialogwidgetbase.ui:143
+#, kde-format
+msgid "Pass &Number:"
+msgstr "Tekşiriş &raqami:"
+
+#. i18n: ectx: property (text), widget (KMessageWidget, m_PathMessage)
+#: gui/editmountpointdialogwidgetbase.ui:200
+#, kde-format
+msgid "A valid path is required."
+msgstr "Yaroqli yölak talab qilinadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckReadOnly)
+#: gui/editmountpointdialogwidgetbase.ui:232
+#, kde-format
+msgid "Read-only"
+msgstr "Faqat öqiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckNoAuto)
+#: gui/editmountpointdialogwidgetbase.ui:239
+#, kde-format
+msgid "No automatic mount"
+msgstr "Avtomatik ulanmasin"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckSync)
+#: gui/editmountpointdialogwidgetbase.ui:246
+#, kde-format
+msgid "Synchronous access"
+msgstr "Sinxron kiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckNoExec)
+#: gui/editmountpointdialogwidgetbase.ui:253
+#, kde-format
+msgid "No binary execution"
+msgstr "Binar fayllarni bajarmaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckUsers)
+#: gui/editmountpointdialogwidgetbase.ui:264
+#, kde-format
+msgid "Users can mount and unmount"
+msgstr "Foydalanuvçilar ulaşi va ajratişi mumkin"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckNoAtime)
+#: gui/editmountpointdialogwidgetbase.ui:271
+#, kde-format
+msgid "No update of file access times"
+msgstr "Faylga murojaat vaqtlarini yangilamaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckNoDirAtime)
+#: gui/editmountpointdialogwidgetbase.ui:278
+#, kde-format
+msgid "No update of directory access times"
+msgstr "Jildga murojaat vaqtlarini yangilamaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckRelAtime)
+#: gui/editmountpointdialogwidgetbase.ui:285
+#, kde-format
+msgid "Update access times relative to modification"
+msgstr "Murojaat vaqtlarini özgartirişga nisbatan yangilaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioDeviceNode)
+#: gui/editmountpointdialogwidgetbase.ui:311
+#, kde-format
+msgid "De&vice Node"
+msgstr "Qurilma &tuguni"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioUUID)
+#: gui/editmountpointdialogwidgetbase.ui:321
+#, kde-format
+msgid "UU&ID"
+msgstr "UU&ID"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioLabel)
+#: gui/editmountpointdialogwidgetbase.ui:328
+#, kde-format
+msgid "&Label"
+msgstr "&Yorliq"
+
+#: gui/filesystempropertieswidget.cpp:35
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Block size"
+msgstr "Blok ölçami"
+
+#: gui/filesystempropertieswidget.cpp:36
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Sector size"
+msgstr "Sektor ölçami"
+
+#: gui/filesystempropertieswidget.cpp:37
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Metadata node size"
+msgstr "Metamaʼlumot tuguni ölçami"
+
+#: gui/filesystempropertieswidget.cpp:38
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Checksum algorithm"
+msgstr "Tekşiruv summasi algoritmi"
+
+#: gui/filesystempropertieswidget.cpp:39
+#, kde-kuit-format
+msgctxt "@label"
+msgid "MFT record size"
+msgstr "MFT yozuvi ölçami"
+
+#: gui/filesystempropertieswidget.cpp:40
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Inode size"
+msgstr "Inode ölçami"
+
+#: gui/filesystempropertieswidget.cpp:41
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Inode count"
+msgstr "Inode lar soni"
+
+#: gui/filesystempropertieswidget.cpp:42
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Number of FATs"
+msgstr "FAT jadvallari soni"
+
+#: gui/filesystempropertieswidget.cpp:43
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Enabled features"
+msgstr "Yoqilgan funksiyalar"
+
+#: gui/filesystempropertieswidget.cpp:44
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Format version"
+msgstr "Format versiyasi"
+
+#: gui/filesystempropertieswidget.cpp:45
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Journal size"
+msgstr "Jurnal ölçami"
+
+#: gui/filesystempropertieswidget.cpp:46
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Reserved space"
+msgstr "Zaxiralangan maydon"
+
+#: gui/filesystempropertieswidget.cpp:47
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Reserved space, percent"
+msgstr "Zaxiralangan maydon, foiz"
+
+#: gui/filesystempropertieswidget.cpp:48
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Reserved block count"
+msgstr "Zaxiralangan bloklar soni"
+
+#: gui/filesystempropertieswidget.cpp:49
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Reserved space owner (UID)"
+msgstr "Zaxiralangan maydon egasi (UID)"
+
+#: gui/filesystempropertieswidget.cpp:50
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Reserved space owner (GID)"
+msgstr "Zaxiralangan maydon egasi (GID)"
+
+#: gui/filesystempropertieswidget.cpp:78
+#, kde-kuit-format
+msgctxt "@item filesystem property whose value could not be read"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: gui/filesystempropertieswidget.cpp:86
+#, kde-kuit-format
+msgctxt "@item value in percent"
+msgid "%1%"
+msgstr "%1%"
+
+#: gui/filesystempropertieswidget.cpp:136
+#, kde-kuit-format
+msgctxt "@label"
+msgid "%1:"
+msgstr "%1:"
+
+#: gui/filesystemsupportdialog.cpp:31
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "File System Support"
+msgstr "Fayl tizimi qöllab-quvvatlaşi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: gui/filesystemsupportdialogwidgetbase.ui:23
+#, kde-format
+msgid ""
+"This table shows which file systems are supported and which specific "
+"operations can be performed on them.\n"
+"Some file systems need external tools to be installed for them to be "
+"supported. But not all operations can be performed on all file systems, even "
+"if all required tools are installed. Please see the documentation for "
+"details. "
+msgstr ""
+"Uşbu jadvalda qaysi fayl tizimlari qöllab-quvvatlanişi va ularda qaysi "
+"amallarni bajariş mumkinligi körsatilgan.\n"
+"Baʼzi fayl tizimlari qöllab-quvvatlanişi uçun taşqi vositalar örnatilgan "
+"bölişi kerak. Ammo barça kerakli vositalar örnatilgan bölsa ham, barça fayl "
+"tizimlarida hamma amallarni bajarib bölmaydi. Tafsilotlar uçun hujjatlarga "
+"qarang. "
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:70
+#, kde-format
+msgid "File System"
+msgstr "Fayl tizimi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:75
+#, kde-format
+msgid "Create"
+msgstr "Yaratiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:80
+#, kde-format
+msgid "Grow"
+msgstr "Kengaytiriş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:85
+#, kde-format
+msgid "Shrink"
+msgstr "Kiçraytiriş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:90
+#, kde-format
+msgid "Move"
+msgstr "Köçiriş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:95
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:100
+#, kde-format
+msgid "Check"
+msgstr "Tekşiriş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:105
+#, kde-format
+msgid "Read Label"
+msgstr "Yorliqni öqiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:110
+#, kde-format
+msgid "Write Label"
+msgstr "Yorliqni yoziş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:115
+#, kde-format
+msgid "Read Usage"
+msgstr "Foydalanişni öqiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:120
+#, kde-format
+msgid "Backup"
+msgstr "Zaxiralaş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:125
+#, kde-format
+msgid "Restore"
+msgstr "Qayta tiklaş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
+#: gui/filesystemsupportdialogwidgetbase.ui:130
+#, kde-format
+msgid "Support Tools"
+msgstr "Qöllab-quvvatlaş vositalari"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_ButtonRescan)
+#: gui/filesystemsupportdialogwidgetbase.ui:140
+#, kde-format
+msgctxt "@action:button"
+msgid "Rescan Support"
+msgstr "Qöllab-quvvatlaşni qayta skanerlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, m_DockInformation)
+#: gui/infopane.cpp:47 gui/mainwindowbase.ui:47
+#, kde-format, kde-kuit-format
+msgctxt "@title:window"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: gui/infopane.cpp:106
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Partition Information"
+msgstr "Bölim haqida maʼlumot"
+
+#: gui/infopane.cpp:113 gui/infopane.cpp:127 gui/infopane.cpp:139
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "File system:"
+msgstr "Fayl tizimi:"
+
+#: gui/infopane.cpp:114 gui/infopane.cpp:128 gui/infopane.cpp:140
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "Capacity:"
+msgstr "Siğimi:"
+
+#: gui/infopane.cpp:115
+#, kde-format
+msgctxt "@label partition"
+msgid "Cipher name:"
+msgstr "Şifr nomi:"
+
+#: gui/infopane.cpp:116
+#, kde-format
+msgctxt "@label partition"
+msgid "Cipher mode:"
+msgstr "Şifr rejimi:"
+
+#: gui/infopane.cpp:117
+#, kde-format
+msgctxt "@label partition"
+msgid "Hash:"
+msgstr "Xeş:"
+
+#: gui/infopane.cpp:118
+#, kde-format
+msgctxt "@label partition"
+msgid "Key size:"
+msgstr "Kalit ölçami:"
+
+#: gui/infopane.cpp:119
+#, kde-format
+msgctxt "@label partition"
+msgid "Payload offset:"
+msgstr "Yuklama ofseti:"
+
+#: gui/infopane.cpp:120 gui/infopane.cpp:135 gui/infopane.cpp:143
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "First sector:"
+msgstr "Birinçi sektor:"
+
+#: gui/infopane.cpp:121 gui/infopane.cpp:136 gui/infopane.cpp:144
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "Last sector:"
+msgstr "Oxirgi sektor:"
+
+#: gui/infopane.cpp:122 gui/infopane.cpp:137 gui/infopane.cpp:145
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "Number of sectors:"
+msgstr "Sektorlar soni:"
+
+#: gui/infopane.cpp:129 gui/infopane.cpp:141
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "Available:"
+msgstr "Mavjud:"
+
+#: gui/infopane.cpp:130 gui/infopane.cpp:142
+#, kde-format, kde-kuit-format
+msgctxt "@label partition"
+msgid "Used:"
+msgstr "Işlatilgan:"
+
+#: gui/infopane.cpp:131
+#, kde-format
+msgctxt "@label partition"
+msgid "PE Size:"
+msgstr "PE ölçami:"
+
+#: gui/infopane.cpp:132
+#, kde-format
+msgctxt "@label partition"
+msgid "Total PE:"
+msgstr "Jami PE:"
+
+#: gui/infopane.cpp:133
+#, kde-format
+msgctxt "@label partition"
+msgid "Free PE:"
+msgstr "Böş PE:"
+
+#: gui/infopane.cpp:134
+#, kde-format
+msgctxt "@label partition"
+msgid "Allocated PE:"
+msgstr "Ajratilgan PE:"
+
+#: gui/infopane.cpp:157
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Device Information"
+msgstr "Qurilma maʼlumotlari"
+
+#: gui/infopane.cpp:161
+#, kde-kuit-format
+msgctxt "@label device"
+msgid "Path:"
+msgstr "Yöl:"
+
+#: gui/infopane.cpp:176
+#, kde-format
+msgctxt "@label device"
+msgid "Type:"
+msgstr "Turi:"
+
+#: gui/infopane.cpp:177 gui/infopane.cpp:185 gui/infopane.cpp:193
+#, kde-format
+msgctxt "@label device"
+msgid "Capacity:"
+msgstr "Siğimi:"
+
+#: gui/infopane.cpp:178
+#, kde-format
+msgctxt "@label device"
+msgid "Total sectors:"
+msgstr "Jami sektorlar:"
+
+#: gui/infopane.cpp:179
+#, kde-format
+msgctxt "@label device"
+msgid "Logical sector size:"
+msgstr "Mantiqiy sektor ölçami:"
+
+#: gui/infopane.cpp:180
+#, kde-format
+msgctxt "@label device"
+msgid "Physical sector size:"
+msgstr "Jismoniy sektor ölçami:"
+
+#: gui/infopane.cpp:181
+#, kde-format
+msgctxt "@label device"
+msgid "Primaries/Max:"
+msgstr "Asosiy/Maks:"
+
+#: gui/infopane.cpp:184 gui/infopane.cpp:192
+#, kde-format
+msgctxt "@label device"
+msgid "Volume Type:"
+msgstr "Tom turi:"
+
+#: gui/infopane.cpp:186
+#, kde-format
+msgctxt "@label device"
+msgid "PE Size:"
+msgstr "PE ölçami:"
+
+#: gui/infopane.cpp:187
+#, kde-format
+msgctxt "@label device"
+msgid "Total PE:"
+msgstr "Jami PE:"
+
+#: gui/infopane.cpp:188
+#, kde-format
+msgctxt "@label device"
+msgid "Allocated PE:"
+msgstr "Ajratilgan PE:"
+
+#: gui/infopane.cpp:189
+#, kde-format
+msgctxt "@label device"
+msgid "Free PE:"
+msgstr "Böş PE:"
+
+#: gui/infopane.cpp:194
+#, kde-format
+msgctxt "@label device"
+msgid "RAID Level:"
+msgstr "RAID darajasi:"
+
+#: gui/infopane.cpp:195
+#, kde-format
+msgctxt "@label device"
+msgid "Chunk Size:"
+msgstr "Qism ölçami:"
+
+#: gui/infopane.cpp:196
+#, kde-format
+msgctxt "@label device"
+msgid "Total Chunk:"
+msgstr "Jami qismlar:"
+
+#: gui/infopane.cpp:197
+#, kde-format
+msgctxt "@label device"
+msgid "Array Size:"
+msgstr "Massiv ölçami:"
+
+#: gui/insertdialog.cpp:32
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Insert a partition"
+msgstr "Bölim qöyiş"
+
+#: gui/listphysicalvolumes.cpp:39
+#, kde-kuit-format
+msgctxt "@item:inlistbox Device | Capacity"
+msgid "%1 | %2"
+msgstr "%1 | %2"
+
+#: gui/mainwindow.cpp:170
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Partition Manager requires privileges in order to work. Please refresh the "
+"devices and authenticate when prompted."
+msgstr ""
+"Bölimlar boşqaruvçisi işlaşi uçun imtiyozlar talab qiladi. Iltimos, "
+"qurilmalarni yangilang va söralganda tasdiqdan öting."
+
+#: gui/mainwindow.cpp:238
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Do you really want to quit the application?</para><para>There is still "
+"an operation pending.</para>"
+msgid_plural ""
+"<para>Do you really want to quit the application?</para><para>There are "
+"still %1 operations pending.</para>"
+msgstr[0] ""
+"<para>Haqiqatan ham ilovadan çiqmoqçimisiz?</para><para>Hali ham bitta amal "
+"kutilmoqda.</para>"
+msgstr[1] ""
+"<para>Haqiqatan ham ilovadan çiqmoqçimisiz?</para><para>Hali ham %1 ta amal "
+"kutilmoqda.</para>"
+
+#: gui/mainwindow.cpp:240
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Discard Pending Operations and Quit?"
+msgstr "Kutilayotgan amallarni bekor qilib çiqilsinmi?"
+
+#: gui/mainwindow.cpp:241
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Quit <application>%1</application>"
+msgstr "<application>%1</application> dan çiqiş"
+
+#: gui/mainwindow.cpp:283
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: gui/mainwindow.cpp:284
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Undo the last operation"
+msgstr "Oxirgi amalni bekor qiliş"
+
+#: gui/mainwindow.cpp:285
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Remove the last operation from the list."
+msgstr "Oxirgi amalni röyxatdan olib taşlaş."
+
+#: gui/mainwindow.cpp:292
+#, kde-kuit-format
+msgctxt "@action:inmenu clear the list of operations"
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: gui/mainwindow.cpp:293
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Clear all operations"
+msgstr "Barça amallarni tozalaş"
+
+#: gui/mainwindow.cpp:294
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Empty the list of pending operations."
+msgstr "Kutilayotgan amallar röyxatini böşatiş."
+
+#: gui/mainwindow.cpp:300
+#, kde-kuit-format
+msgctxt "@action:inmenu apply all operations"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: gui/mainwindow.cpp:301
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Apply all operations"
+msgstr "Barça amallarni qöllaş"
+
+#: gui/mainwindow.cpp:302
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Apply the pending operations in the list."
+msgstr "Röyxatdagi kutilayotgan amallarni qöllaş."
+
+#: gui/mainwindow.cpp:309
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "New Partition Table"
+msgstr "Yangi bölimlar jadvali"
+
+#: gui/mainwindow.cpp:310
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Create a new partition table"
+msgstr "Yangi bölimlar jadvalini yaratiş"
+
+#: gui/mainwindow.cpp:311
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Create a new and empty partition table on a device."
+msgstr "Qurilmada yangi va böş bölimlar jadvalini yaratiş."
+
+#: gui/mainwindow.cpp:318
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Export Partition Table"
+msgstr "Bölimlar jadvalini eksport qiliş"
+
+#: gui/mainwindow.cpp:319
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Export a partition table"
+msgstr "Bölimlar jadvalini eksport qiliş"
+
+#: gui/mainwindow.cpp:320
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Export the device's partition table to a text file."
+msgstr "Qurilmaning bölimlar jadvalini matn fayliga eksport qiliş."
+
+#: gui/mainwindow.cpp:326
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Import Partition Table"
+msgstr "Bölimlar jadvalini import qiliş"
+
+#: gui/mainwindow.cpp:327
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Import a partition table"
+msgstr "Bölimlar jadvalini import qiliş"
+
+#: gui/mainwindow.cpp:328
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Import a partition table from a text file."
+msgstr "Matn faylidan bölimlar jadvalini import qiliş."
+
+#: gui/mainwindow.cpp:335
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove Volume Group"
+msgstr "Tomlar guruhini olib taşlaş"
+
+#: gui/mainwindow.cpp:336
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove selected Volume Group"
+msgstr "Tanlangan tomlar guruhini olib taşlaş"
+
+#: gui/mainwindow.cpp:337
+#, kde-format
+msgctxt "@info:status"
+msgid "Remove selected Volume Group."
+msgstr "Tanlangan tomlar guruhini olib taşlaş."
+
+#: gui/mainwindow.cpp:345
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Resize Volume Group"
+msgstr "Tomlar guruhi ölçamini özgartiriş"
+
+#: gui/mainwindow.cpp:346
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Resize selected Volume Group"
+msgstr "Tanlangan tomlar guruhi ölçamini özgartiriş"
+
+#: gui/mainwindow.cpp:347
+#, kde-format
+msgctxt "@info:status"
+msgid "Extend or reduce selected Volume Group."
+msgstr "Tanlangan tomlar guruhini kengaytiriş yoki qisqartiriş."
+
+#: gui/mainwindow.cpp:355
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Deactivate Volume Group"
+msgstr "Tomlar guruhini öçiriş"
+
+#: gui/mainwindow.cpp:356
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Deactivate selected Volume Group"
+msgstr "Tanlangan tomlar guruhini öçiriş"
+
+#: gui/mainwindow.cpp:357
+#, kde-format
+msgctxt "@info:status"
+msgid "Deactivate selected Volume Group before unplugging removable devices."
+msgstr ""
+"Olinadigan qurilmalarni uzişdan oldin tanlangan tomlar guruhini öçiring."
+
+#: gui/mainwindow.cpp:363
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "SMART Status"
+msgstr "SMART holati"
+
+#: gui/mainwindow.cpp:364
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Show SMART status"
+msgstr "SMART holatini körsatiş"
+
+#: gui/mainwindow.cpp:365
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Show the device's SMART status if supported"
+msgstr "Qöllab-quvvatlansa, qurilmaning SMART holatini körsatiş"
+
+#: gui/mainwindow.cpp:370
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Benchmark"
+msgstr "Unumdorlik testi"
+
+#: gui/mainwindow.cpp:371
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Measure device read performance"
+msgstr "Qurilma öqiş unumdorligini ölçaş"
+
+#: gui/mainwindow.cpp:372
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Measure the device's read rate and access time"
+msgstr "Qurilmaning öqiş tezligi va murojaat vaqtini ölçaş"
+
+#: gui/mainwindow.cpp:378 gui/mainwindow.cpp:486
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: gui/mainwindow.cpp:379
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Show device properties dialog"
+msgstr "Qurilma xususiyatlari oynasini körsatiş"
+
+#: gui/mainwindow.cpp:380
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "View and modify device properties"
+msgstr "Qurilma xususiyatlarini köriş va özgartiriş"
+
+#: gui/mainwindow.cpp:387
+#, kde-kuit-format
+msgctxt "@action:inmenu create a new partition"
+msgid "New"
+msgstr "Yangi"
+
+#: gui/mainwindow.cpp:388
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "New partition"
+msgstr "Yangi bölim"
+
+#: gui/mainwindow.cpp:389
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Create a new partition."
+msgstr "Yangi bölim yaratiş."
+
+#: gui/mainwindow.cpp:396
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Resize/Move"
+msgstr "Ölçamini özgartiriş/Köçiriş"
+
+#: gui/mainwindow.cpp:397
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Resize or move partition"
+msgstr "Bölim ölçamini özgartiriş yoki köçiriş"
+
+#: gui/mainwindow.cpp:398
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Shrink, grow or move an existing partition."
+msgstr "Mavjud bölimni kiçraytiriş, kengaytiriş yoki köçiriş."
+
+#: gui/mainwindow.cpp:405
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: gui/mainwindow.cpp:406 gui/mainwindow.cpp:680
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Delete partition"
+msgstr "Bölimni öçiriş"
+
+#: gui/mainwindow.cpp:407
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Delete a partition."
+msgstr "Bölimni öçiriş."
+
+#: gui/mainwindow.cpp:414
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Shred"
+msgstr "Butunlay yöq qiliş"
+
+#: gui/mainwindow.cpp:415
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Shred partition"
+msgstr "Bölimni butunlay yöq qiliş"
+
+#: gui/mainwindow.cpp:416
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Shred a partition so that its contents cannot be restored."
+msgstr "Tarkibini tiklab bölmaydigan qilib bölimni butunlay yöq qiliş."
+
+#: gui/mainwindow.cpp:423
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Nusxa oliş"
+
+#: gui/mainwindow.cpp:424
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Copy partition"
+msgstr "Bölimni nusxalaş"
+
+#: gui/mainwindow.cpp:425
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Copy an existing partition."
+msgstr "Mavjud bölimni nusxalaş."
+
+#: gui/mainwindow.cpp:432
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: gui/mainwindow.cpp:433
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Paste partition"
+msgstr "Bölimni qöyiş"
+
+#: gui/mainwindow.cpp:434
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Paste a copied partition."
+msgstr "Nusxalangan bölimni qöyiş."
+
+#: gui/mainwindow.cpp:441
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Edit Mount Point"
+msgstr "Ulaniş nuqtasini tahrirlaş"
+
+#: gui/mainwindow.cpp:442
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit mount point"
+msgstr "Ulaniş nuqtasini tahrirlaş"
+
+#: gui/mainwindow.cpp:443
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Edit a partition's mount point and options."
+msgstr "Bölimning ulaniş nuqtasi va parametrlarini tahrirlaş."
+
+#: gui/mainwindow.cpp:448
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Mount"
+msgstr "Ulaş"
+
+#: gui/mainwindow.cpp:449
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Mount or unmount partition"
+msgstr "Bölimni ulaş yoki ajratiş"
+
+#: gui/mainwindow.cpp:450
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Mount or unmount a partition."
+msgstr "Bölimni ulaş yoki ajratiş."
+
+#: gui/mainwindow.cpp:455
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Take Ownership"
+msgstr "Egalikni oliş"
+
+#: gui/mainwindow.cpp:456
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Take ownership of the file system"
+msgstr "Fayl tizimiga egalik oliş"
+
+#: gui/mainwindow.cpp:457
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Change the ownership of the mounted file system to the current user."
+msgstr "Ulangan fayl tizimi egaligini joriy foydalanuvçiga özgartiriş."
+
+#: gui/mainwindow.cpp:463
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Trim"
+msgstr "Trim (böşatiş)"
+
+#: gui/mainwindow.cpp:464
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Discard unused blocks on the file system"
+msgstr "Fayl tizimidagi işlatilmagan bloklarni böşatiş"
+
+#: gui/mainwindow.cpp:465
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Tell the drive which blocks of the mounted file system are no longer in use."
+msgstr ""
+"Diskka ulangan fayl tizimining qaysi bloklari endi işlatilmayotganini "
+"bildiriş."
+
+#: gui/mainwindow.cpp:471
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Unlock"
+msgstr "Qulfdan çiqariş"
+
+#: gui/mainwindow.cpp:472
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Unlock or lock encrypted partition"
+msgstr "Şifrlangan bölimni qulfdan çiqariş yoki qulflaş"
+
+#: gui/mainwindow.cpp:473
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Unlock or lock encrypted partition."
+msgstr "Şifrlangan bölimni qulfdan çiqariş yoki qulflaş."
+
+#: gui/mainwindow.cpp:478
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Check"
+msgstr "Tekşiriş"
+
+#: gui/mainwindow.cpp:479
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Check partition"
+msgstr "Bölimni tekşiriş"
+
+#: gui/mainwindow.cpp:480
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Check a filesystem on a partition for errors."
+msgstr "Bölimdagi fayl tizimini xatolarga tekşiriş."
+
+#: gui/mainwindow.cpp:487
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Show partition properties dialog"
+msgstr "Bölim xususiyatlari oynasini körsatiş"
+
+#: gui/mainwindow.cpp:488
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "View and modify partition properties (label, partition flags, etc.)"
+msgstr ""
+"Bölim xususiyatlarini (yorliq, bölim bayroqlari va b.) köriş va özgartiriş"
+
+#: gui/mainwindow.cpp:494
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Backup"
+msgstr "Zaxiralaş"
+
+#: gui/mainwindow.cpp:495
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Backup partition"
+msgstr "Bölimni zaxiralaş"
+
+#: gui/mainwindow.cpp:496
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Backup a partition to an image file."
+msgstr "Bölimni tasvir fayliga zaxiralaş."
+
+#: gui/mainwindow.cpp:502
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Restore"
+msgstr "Qayta tiklaş"
+
+#: gui/mainwindow.cpp:503
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Restore partition"
+msgstr "Bölimni tiklaş"
+
+#: gui/mainwindow.cpp:504
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Restore a partition from an image file."
+msgstr "Bölimni tasvir faylidan tiklaş."
+
+#: gui/mainwindow.cpp:511
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Volume Group"
+msgstr "Yangi tomlar guruhi"
+
+#: gui/mainwindow.cpp:512
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Create a new LVM Volume Group"
+msgstr "Yangi LVM tomlar guruhini yaratiş"
+
+#: gui/mainwindow.cpp:513
+#, kde-format
+msgctxt "@info:status"
+msgid "Create a new LVM Volume Group as a device."
+msgstr "Qurilma sifatida yangi LVM tomlar guruhini yaratiş."
+
+#: gui/mainwindow.cpp:519
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "File System Support"
+msgstr "Fayl tizimi qöllab-quvvatlaşi"
+
+#: gui/mainwindow.cpp:520
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View file system support information"
+msgstr "Fayl tizimi qöllab-quvvatlaşi maʼlumotlarini köriş"
+
+#: gui/mainwindow.cpp:521
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Show information about supported file systems."
+msgstr "Qöllab-quvvatlanadigan fayl tizimlari haqida maʼlumot körsatiş."
+
+#: gui/mainwindow.cpp:525
+#, kde-kuit-format
+msgctxt "@action:inmenu refresh list of devices"
+msgid "Refresh Devices"
+msgstr "Qurilmalarni yangilaş"
+
+#: gui/mainwindow.cpp:526
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Refresh all devices"
+msgstr "Barça qurilmalarni yangilaş"
+
+#: gui/mainwindow.cpp:527
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Renew the devices list."
+msgstr "Qurilmalar röyxatini yangilaş."
+
+#: gui/mainwindow.cpp:543
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Clear Log"
+msgstr "Jurnalni tozalaş"
+
+#: gui/mainwindow.cpp:544
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Clear the log output"
+msgstr "Jurnal çiqişini tozalaş"
+
+#: gui/mainwindow.cpp:545
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Clear the log output panel."
+msgstr "Jurnal çiqişi panelini tozalaş."
+
+#: gui/mainwindow.cpp:550
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "Save Log"
+msgstr "Jurnalni saqlaş"
+
+#: gui/mainwindow.cpp:551
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Save the log output"
+msgstr "Jurnal çiqişini saqlaş"
+
+#: gui/mainwindow.cpp:552
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Save the log output to a file."
+msgstr "Jurnal çiqişini faylga saqlaş."
+
+#: gui/mainwindow.cpp:558
+#, kde-kuit-format
+msgctxt "@action:inmenu"
+msgid "About KPMcore Library"
+msgstr "KPMcore kutubxonasi haqida"
+
+#: gui/mainwindow.cpp:559
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Show About KPMcore dialog"
+msgstr "KPMcore haqida oynasini körsatiş"
+
+#: gui/mainwindow.cpp:560
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Show About KPMcore dialog."
+msgstr "KPMcore haqida oynasini körsatiş."
+
+#: gui/mainwindow.cpp:682
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Cannot delete partition. Please make sure it is unmounted or locked before "
+"proceeding."
+msgstr ""
+"Bölimni öçirib bölmaydi. Davom etişdan oldin uning ajratilganligi yoki "
+"qulflanganligiga işonç hosil qiling."
+
+#: gui/mainwindow.cpp:761
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "One pending operation"
+msgid_plural "%1 pending operations"
+msgstr[0] "Bitta kutilayotgan amal"
+msgstr[1] "%1 ta kutilayotgan amal"
+
+#: gui/mainwindow.cpp:856
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Using backend plugin: %1 (%2)"
+msgstr "Işlatilayotgan orqa fon plagini: %1 (%2)"
+
+#: gui/mainwindow.cpp:860
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Scanning devices..."
+msgstr "Qurilmalar skanerlanmoqda..."
+
+#: gui/mainwindow.cpp:898
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Scan finished."
+msgstr "Skanerlaş yakunlandi."
+
+#: gui/mainwindow.cpp:962
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Do you really want to rescan the devices?</para><para><warning>This "
+"will also clear the list of pending operations.</warning></para>"
+msgstr ""
+"<para>Haqiqatan ham qurilmalarni qayta skanerlamoqçimisiz?</"
+"para><para><warning>Bu şuningdek kutilayotgan amallar röyxatini tozalaydi.</"
+"warning></para>"
+
+#: gui/mainwindow.cpp:964
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Rescan the Devices?"
+msgstr "Haqiqatan ham qurilmalar qayta skanerlansinmi?"
+
+#: gui/mainwindow.cpp:965
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Rescan Devices"
+msgstr "Qurilmalarni qayta skanerlaş"
+
+#: gui/mainwindow.cpp:991
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Do you really want to apply the pending operations listed below?</"
+"para><para><warning>This will permanently modify your disks.</warning></para>"
+msgstr ""
+"<para>Haqiqatan ham quyida keltirilgan kutilayotgan amallarni "
+"qöllamoqçimisiz?</para><para><warning>Bu disklaringizni butunlay özgartiradi."
+"</warning></para>"
+
+#: gui/mainwindow.cpp:993
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Apply Pending Operations?"
+msgstr "Kutilayotgan amallar qöllansinmi?"
+
+#: gui/mainwindow.cpp:994
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Apply Pending Operations"
+msgstr "Kutilayotgan amallarni qöllaş"
+
+#: gui/mainwindow.cpp:996
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Applying operations..."
+msgstr "Amallar qöllanmoqda..."
+
+#: gui/mainwindow.cpp:1021
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Undoing operation: %1"
+msgstr "Amal bekor qilinmoqda: %1"
+
+#: gui/mainwindow.cpp:1037
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Do you really want to clear the list of pending operations?"
+msgstr "Haqiqatan ham kutilayotgan amallar röyxatini tozalamoqçimisiz?"
+
+#: gui/mainwindow.cpp:1038
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Clear Pending Operations?"
+msgstr "Kutilayotgan amallar tozalansinmi?"
+
+#: gui/mainwindow.cpp:1039
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Clear Pending Operations"
+msgstr "Kutilayotgan amallarni tozalaş"
+
+#: gui/mainwindow.cpp:1041
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Clearing the list of pending operations."
+msgstr "Kutilayotgan amallar röyxati tozalanmoqda."
+
+#: gui/mainwindow.cpp:1083
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not open input file <filename>%1</filename> for import"
+msgstr "Import qiliş uçun <filename>%1</filename> kiriş faylini oçib bölmadi"
+
+#: gui/mainwindow.cpp:1083 gui/mainwindow.cpp:1093 gui/mainwindow.cpp:1101
+#: gui/mainwindow.cpp:1107
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error Importing Partition Table"
+msgstr "Bölimlar jadvalini import qilişda xatolik"
+
+#: gui/mainwindow.cpp:1101
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not open input file <filename>%1</filename> for import: %2"
+msgstr ""
+"Import qiliş uçun <filename>%1</filename> kiriş faylini oçib bölmadi: %2"
+
+#: gui/mainwindow.cpp:1107
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Could not open temporary file <filename>%1</filename> while trying to import "
+"from <filename>%2</filename>."
+msgstr ""
+"<filename>%2</filename> dan import qilişga urinişda <filename>%1</filename> "
+"vaqtinça faylini oçib bölmadi."
+
+#: gui/mainwindow.cpp:1137
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The import file <filename>%1</filename> does not contain a valid partition "
+"table."
+msgstr ""
+"<filename>%1</filename> import faylida yaroqli bölimlar jadvali mavjud emas."
+
+#: gui/mainwindow.cpp:1137 gui/mainwindow.cpp:1147 gui/mainwindow.cpp:1154
+#: gui/mainwindow.cpp:1159 gui/mainwindow.cpp:1169 gui/mainwindow.cpp:1182
+#: gui/mainwindow.cpp:1187 gui/mainwindow.cpp:1206 gui/mainwindow.cpp:1211
+#: gui/mainwindow.cpp:1216 gui/mainwindow.cpp:1223
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error While Importing Partition Table"
+msgstr "Bölimlar jadvalini import qilişda xatolik"
+
+#: gui/mainwindow.cpp:1147
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Found more than one partition table type in import file (line %1)."
+msgstr "Import faylida bittadan köp bölimlar jadvali turi topildi (%1-satr)."
+
+#: gui/mainwindow.cpp:1154
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Partition table type \"%1\" is unknown (line %2)."
+msgstr "\"%1\" bölimlar jadvali turi nomaʼlum (%2-satr)."
+
+#: gui/mainwindow.cpp:1159
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Partition table type \"%1\" is not supported for import (line %2)."
+msgstr ""
+"\"%1\" bölimlar jadvali turi import qiliş uçun qöllab-quvvatlanmaydi (%2-"
+"satr)."
+
+#: gui/mainwindow.cpp:1169
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Found partition but no partition table type (line %1)."
+msgstr "Bölim topildi, lekin bölimlar jadvali turi yöq (%1-satr)."
+
+#: gui/mainwindow.cpp:1182
+#, kde-kuit-format
+msgctxt "@info the partition is NOT a device path, just a number"
+msgid "Partition %1 would be outside the device's boundaries (line %2)."
+msgstr "%1-bölim qurilma çegaralaridan taşqarida böladi (%2-satr)."
+
+#: gui/mainwindow.cpp:1187
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Partition %1 has end before start sector (line %2)."
+msgstr "%1-bölimning oxiri boşlaniş sektoridan oldin joylaşgan (%2-satr)."
+
+#: gui/mainwindow.cpp:1206
+#, kde-kuit-format
+msgctxt "@info the partition is NOT a device path, just a number"
+msgid "Unrecognized partition role \"%1\" for partition %2 (line %3)."
+msgstr "%2-bölim uçun tanilmagan bölim roli \"%1\" (%3-satr)."
+
+#: gui/mainwindow.cpp:1211
+#, kde-kuit-format
+msgctxt "@info the partition is NOT a device path, just a number"
+msgid ""
+"No parent partition or partition table found for partition %1 (line %2)."
+msgstr "%1-bölim uçun ota bölim yoki bölimlar jadvali topilmadi (%2-satr)."
+
+#: gui/mainwindow.cpp:1216
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The partition table type \"%1\" does not support extended partitions, but "
+"one was found (line %2)."
+msgstr ""
+"\"%1\" bölimlar jadvali turi kengaytirilgan bölimlarni qöllab-quvvatlamaydi, "
+"lekin bittasi topildi (%2-satr)."
+
+#: gui/mainwindow.cpp:1223
+#, kde-kuit-format
+msgctxt "@info the partition is NOT a device path, just a number"
+msgid "Could not create file system \"%1\" for partition %2 (line %3)."
+msgstr "%2-bölim uçun \"%1\" fayl tizimini yaratib bölmadi (%3-satr)."
+
+#: gui/mainwindow.cpp:1238
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Could not parse line %1 from import file. Ignoring it."
+msgstr ""
+"Import faylidan %1-satrni tahlil qilib bölmadi. Eʼtiborsiz qoldirilmoqda."
+
+#: gui/mainwindow.cpp:1255
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error Exporting Partition Table"
+msgstr "Bölimlar jadvalini eksport qilişda xatolik"
+
+#: gui/mainwindow.cpp:1430 gui/mainwindow.cpp:1436 gui/mainwindow.cpp:1472
+#, kde-kuit-format
+msgid "%1%2"
+msgstr "%1%2"
+
+#: gui/mainwindow.cpp:1436 gui/mainwindow.cpp:1447
+#, kde-kuit-format
+msgid "<tr><td>%1</td><td>%2</td><td>%3</td><td><link>%4</link></td></tr>"
+msgstr "<tr><td>%1</td><td>%2</td><td>%3</td><td><link>%4</link></td></tr>"
+
+#: gui/mainwindow.cpp:1484
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>No support tools were found for file systems currently present on hard "
+"disks in this computer:</para><table style='margin-top:12px'><tr><td "
+"style='font-weight:bold;padding-right:12px;white-space:nowrap;'>Partition</"
+"td><td style='font-weight:bold;padding-right:12px;white-space:nowrap;'>File "
+"System</td><td style='font-weight:bold;padding-right:12px;white-space:"
+"nowrap;'>Support Tools</td><td style='font-weight:bold;padding-right:12px;"
+"white-space:nowrap;'>URL</td></tr>%1</table><para>As long as the support "
+"tools for these file systems are not installed you will not be able to "
+"modify them.</para><para>You should find packages with these support tools "
+"in your distribution's package manager.</para>"
+msgstr ""
+"<para>Hozirda uşbu kompyuterdagi qattiq disklarda mavjud bölgan fayl "
+"tizimlari uçun qöllab-quvvatlaş vositalari topilmadi:</para><table "
+"style='margin-top:12px'><tr><td style='font-weight:bold;padding-right:12px;"
+"white-space:nowrap;'>Bölim</td><td style='font-weight:bold;padding-"
+"right:12px;white-space:nowrap;'>Fayl tizimi</td><td style='font-weight:bold;"
+"padding-right:12px;white-space:nowrap;'>Qöllab-quvvatlaş vositalari</td><td "
+"style='font-weight:bold;padding-right:12px;white-space:nowrap;'>URL</td></tr>"
+"%1</table><para>Uşbu fayl tizimlari uçun qöllab-quvvatlaş vositalari "
+"örnatilmagunça ularni özgartira olmaysiz.</para><para>Uşbu vositalarga ega "
+"paketlarni distributivingizning paketlar boşqaruvçisidan topişingiz kerak.</"
+"para>"
+
+#: gui/mainwindow.cpp:1497
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Missing File System Support Packages"
+msgstr "Fayl tizimini qöllab-quvvatlaş paketlari yetişmayapti"
+
+#: gui/mainwindow.cpp:1508
+#, kde-kuit-format
+msgctxt "@info device should be inside of /dev"
+msgid "Unrecognized device \"%1\" "
+msgstr "Tanilmagan qurilma \"%1\" "
+
+#: gui/mainwindow.cpp:1509
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error opening device"
+msgstr "Qurilmani oçişda xatolik"
+
+#: gui/mainwindow.cpp:1517
+#, kde-kuit-format
+msgctxt "@info device should be inside of /dev"
+msgid "Unrecognized partition \"%1\" "
+msgstr "Tanilmagan bölim \"%1\" "
+
+#: gui/mainwindow.cpp:1518
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error opening partition"
+msgstr "Bölimni oçişda xatolik"
+
+#. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindowBase)
+#. i18n: ectx: property (windowTitle), widget (QWidget, PartitionManagerWidgetBase)
+#: gui/mainwindowbase.ui:18 gui/partitionmanagerwidgetbase.ui:20
+#, kde-format
+msgctxt "@title:window"
+msgid "KDE Partition Manager"
+msgstr "KDE bölimlar boşqaruvçisi"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, m_DockDevices)
+#: gui/mainwindowbase.ui:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Devices"
+msgstr "Qurilmalar"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, m_DockOperations)
+#: gui/mainwindowbase.ui:38
+#, kde-format
+msgctxt "@title:window"
+msgid "Pending Operations"
+msgstr "Kutilayotgan amallar"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, m_DockLog)
+#: gui/mainwindowbase.ui:59
+#, kde-format
+msgctxt "@title:window"
+msgid "Log Output"
+msgstr "Jurnal çiqişi"
+
+#: gui/newdialog.cpp:49
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Create a new partition"
+msgstr "Yangi bölim yaratiş"
+
+#. i18n: ectx: ToolBar (partitionToolBar)
+#: gui/partitionmanagerui.rc:12
+#, kde-format
+msgctxt "@title:menu"
+msgid "Partition Manager Toolbar"
+msgstr "Bölimlar boşqaruvçisi asboblar paneli"
+
+#. i18n: ectx: Menu (device)
+#: gui/partitionmanagerui.rc:30
+#, kde-format
+msgctxt "@title:menu"
+msgid "Device"
+msgstr "Qurilma"
+
+#. i18n: ectx: Menu (selectedDevice)
+#: gui/partitionmanagerui.rc:32
+#, kde-format
+msgctxt "@title:menu"
+msgid "Select Current Device"
+msgstr "Joriy qurilmani tanlaş"
+
+#. i18n: ectx: Menu (tools)
+#: gui/partitionmanagerui.rc:50
+#, kde-format
+msgctxt "@title:menu"
+msgid "Tools"
+msgstr "Asboblar"
+
+#. i18n: ectx: Menu (partition)
+#: gui/partitionmanagerui.rc:56
+#, kde-format
+msgctxt "@title:menu"
+msgid "Partition"
+msgstr "Bölim"
+
+#. i18n: ectx: Menu (panels)
+#: gui/partitionmanagerui.rc:80
+#, kde-format
+msgctxt "@title:menu"
+msgid "Panels Shown"
+msgstr "Körsatilgan panellar"
+
+#: gui/partitionmanagerwidget.cpp:215
+#, kde-kuit-format
+msgctxt "@item:intable Encrypted file systems, e.g. btrfs[Encrypted]"
+msgid "%1 [Encrypted]"
+msgstr "%1 [Şifrlangan]"
+
+#: gui/partitionmanagerwidget.cpp:426
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file system on partition <filename>%1</filename> could not be mounted."
+msgstr "<filename>%1</filename> bölimidagi fayl tizimini ulab bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:426
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Could Not Mount File System."
+msgstr "Fayl tizimini ulab bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:429
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file system on partition <filename>%1</filename> could not be unmounted."
+msgstr "<filename>%1</filename> bölimidagi fayl tizimini ajratib bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:429
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Could Not Unmount File System."
+msgstr "Fayl tizimini ajratib bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:464
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Take Ownership of File System"
+msgstr "Fayl tizimiga egalik oliş"
+
+#: gui/partitionmanagerwidget.cpp:470
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"This will set the ownership of <filename>%1</filename> to user <emphasis>%2</"
+"emphasis>."
+msgstr ""
+"Bu <filename>%1</filename> egaligini <emphasis>%2</emphasis> "
+"foydalanuvçisiga örnatadi."
+
+#: gui/partitionmanagerwidget.cpp:477
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Apply recursively to all subdirectories and files"
+msgstr "Barça içki jildlar va fayllarga rekursiv qöllaş"
+
+#: gui/partitionmanagerwidget.cpp:485
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"This will also change the ownership of all subdirectories and files. This "
+"may cause problems if some of them are owned by other users."
+msgstr ""
+"Bu şuningdek barça içki jildlar va fayllarning egaligini ham özgartiradi. "
+"Agar ularning baʼzilari boşqa foydalanuvçilarga tegişli bölsa, bu "
+"muammolarga olib kelişi mumkin."
+
+#: gui/partitionmanagerwidget.cpp:492
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Take Ownership"
+msgstr "Egalikni oliş"
+
+#: gui/partitionmanagerwidget.cpp:510
+#, kde-kuit-format
+msgctxt "@info:progress"
+msgid "Taking ownership of <b>%1</b>…"
+msgstr "<b>%1</b> ga egalik olinmoqda…"
+
+#: gui/partitionmanagerwidget.cpp:512
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Take Ownership"
+msgstr "Egalikni oliş"
+
+#: gui/partitionmanagerwidget.cpp:527
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not take ownership of <filename>%1</filename>."
+msgstr "<filename>%1</filename> ga egalik olib bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:530
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Taking Ownership Failed"
+msgstr "Egalikni oliş muvaffaqiyatsiz tugadi"
+
+#: gui/partitionmanagerwidget.cpp:535
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Ownership of <filename>%1</filename> was successfully changed to <emphasis>"
+"%2</emphasis>."
+msgstr ""
+"<filename>%1</filename> egaligi muvaffaqiyatli <emphasis>%2</emphasis> ga "
+"özgartirildi."
+
+#: gui/partitionmanagerwidget.cpp:537
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Ownership Changed"
+msgstr "Egalik özgartirildi"
+
+#: gui/partitionmanagerwidget.cpp:558
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Discard unused blocks on <filename>%1</filename>?</para><para>Existing "
+"files are not affected. Recovering previously deleted data may become "
+"impossible.</para>"
+msgstr ""
+"<para><filename>%1</filename> dagi işlatilmagan bloklar böşatilsinmi?</"
+"para><para>Mavjud fayllarga taʼsir qilmaydi. Avval öçirilgan maʼlumotlarni "
+"tiklaş imkonsiz bölib qolişi mumkin.</para>"
+
+#: gui/partitionmanagerwidget.cpp:561
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Trim File System"
+msgstr "Fayl tizimini trim qiliş"
+
+#: gui/partitionmanagerwidget.cpp:562
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Trim"
+msgstr "Trim"
+
+#: gui/partitionmanagerwidget.cpp:592
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The encrypted file system on partition <filename>%1</filename> could not be "
+"unlocked."
+msgstr ""
+"<filename>%1</filename> bölimidagi şifrlangan fayl tizimini qulfdan çiqarib "
+"bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:598
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Could Not Unlock Encrypted File System."
+msgstr "Şifrlangan fayl tizimini qulfdan çiqarib bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:603
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The encrypted file system on partition <filename>%1</filename> could not be "
+"locked."
+msgstr ""
+"<filename>%1</filename> bölimidagi şifrlangan fayl tizimini qulflab bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:609
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Could Not Lock Encrypted File System."
+msgstr "Şifrlangan fayl tizimini qulflab bölmadi."
+
+#: gui/partitionmanagerwidget.cpp:638
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>There is already one primary partition on this device. This is the "
+"maximum number its partition table type can handle.</para><para>You cannot "
+"create, paste or restore a primary partition on it before you delete an "
+"existing one.</para>"
+msgid_plural ""
+"<para>There are already %1 primary partitions on this device. This is the "
+"maximum number its partition table type can handle.</para><para>You cannot "
+"create, paste or restore a primary partition on it before you delete an "
+"existing one.</para>"
+msgstr[0] ""
+"<para>Uşbu qurilmada allaqaçon bitta asosiy bölim mavjud. Bu uning bölimlar "
+"jadvali turi qöllab-quvvatlaydigan maksimal sondir.</para><para>Mavjudini "
+"öçirmasdan turib unda asosiy bölim yarata olmaysiz, qöya olmaysiz yoki "
+"tiklay olmaysiz.</para>"
+msgstr[1] ""
+"<para>Uşbu qurilmada allaqaçon %1 ta asosiy bölim mavjud. Bu uning bölimlar "
+"jadvali turi qöllab-quvvatlaydigan maksimal sondir.</para><para>Mavjudini "
+"öçirmasdan turib unda asosiy bölim yarata olmaysiz, qöya olmaysiz yoki "
+"tiklay olmaysiz.</para>"
+
+#: gui/partitionmanagerwidget.cpp:642
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Too Many Primary Partitions."
+msgstr "Asosiy bölimlar juda köp."
+
+#: gui/partitionmanagerwidget.cpp:705
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>The partition <filename>%1</filename> cannot currently be deleted "
+"because one or more partitions with higher logical numbers are still mounted."
+"</para><para>Please unmount all partitions with higher logical numbers than "
+"%2 first.</para>"
+msgstr ""
+"<para><filename>%1</filename> bölimini hozirda öçirib bölmaydi, çunki "
+"yuqoriroq mantiqiy raqamlarga ega bir yoki bir neçta bölimlar hali ham "
+"ulangan.</para><para>Iltimos, avval %2 dan yuqori mantiqiy raqamli barça "
+"bölimlarni ajrating.</para>"
+
+#: gui/partitionmanagerwidget.cpp:708
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Cannot Delete Partition."
+msgstr "Bölimni öçirib bölmaydi."
+
+#: gui/partitionmanagerwidget.cpp:717
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Do you really want to delete the partition that is currently in the "
+"clipboard? It will no longer be available for pasting after it has been "
+"deleted."
+msgstr ""
+"Hozirda almaşuv buferida turgan bölimni haqiqatan ham öçirmoqçimisiz? "
+"Öçirilgandan söng uni qöyiş uçun işlatib bölmaydi."
+
+#: gui/partitionmanagerwidget.cpp:719
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Delete Partition in the Clipboard?"
+msgstr "Almaşuv buferidagi bölim haqiqatan ham öçirilsinmi?"
+
+#: gui/partitionmanagerwidget.cpp:720
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Delete It"
+msgstr "Uni öçiriş"
+
+#: gui/partitionmanagerwidget.cpp:773
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Partition <filename>%1</filename> has the same position and size after "
+"resize/move. Ignoring operation."
+msgstr ""
+"Ölçamini özgartiriş/köçirişdan söng <filename>%1</filename> bölimi bir xil "
+"joylaşuv va ölçamga ega. Amal eʼtiborsiz qoldirilmoqda."
+
+#: gui/partitionmanagerwidget.cpp:801
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Partition <filename>%1</filename> has been copied to the clipboard."
+msgstr "<filename>%1</filename> bölimi almaşuv buferiga nusxalandi."
+
+#: gui/partitionmanagerwidget.cpp:864
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><warning>You are about to lose all data on partition <filename>%1</"
+"filename>.</warning></para><para>Overwriting one partition with another (or "
+"with an image file) will destroy all data on this target partition.</"
+"para><para>If you continue now and apply the resulting operation in the main "
+"window, all data currently stored on <filename>%1</filename> will "
+"unrecoverably be overwritten.</para>"
+msgstr ""
+"<para><warning>Siz <filename>%1</filename> bölimidagi barça maʼlumotlarni "
+"yöqotiş arafasidasiz.</warning></para><para>Bir bölimni boşqasi (yoki tasvir "
+"fayli) bilan ustiga yoziş uşbu maqsad bölimidagi barça maʼlumotlarni yöq "
+"qiladi.</para><para>Agar hozir davom etsangiz va asosiy oynada hosil bölgan "
+"amalni qöllasangiz, hozirda <filename>%1</filename> da saqlanayotgan barça "
+"maʼlumotlar tiklab bölmaydigan tarzda ustiga yoziladi.</para>"
+
+#: gui/partitionmanagerwidget.cpp:872
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Overwrite Existing Partition?"
+msgstr "Mavjud bölim ustiga haqiqatan ham yozilsinmi?"
+
+#: gui/partitionmanagerwidget.cpp:873
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Overwrite Partition"
+msgstr "Bölim ustiga yoziş"
+
+#: gui/partitionmanagerwidget.cpp:881
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>The selected partition is not large enough to hold the source "
+"partition or the backup file.</para><para>Pick another target or resize this "
+"partition so it is as large as the source.</para>"
+msgstr ""
+"<para>Tanlangan bölim manba bölimini yoki zaxira faylini siğdiriş uçun "
+"yetarliça katta emas.</para><para>Boşqa maqsad tanlang yoki uşbu bölim "
+"ölçamini manba kabi katta qilib özgartiring.</para>"
+
+#: gui/partitionmanagerwidget.cpp:882
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Target Not Large Enough"
+msgstr "Maqsad yetarliça katta emas"
+
+#: gui/partitionmanagerwidget.cpp:885
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>It is not possible to create the target partition large enough to hold "
+"the source.</para><para>This may happen if not all partitions on a device "
+"are correctly aligned or when copying a primary partition into an extended "
+"partition.</para>"
+msgstr ""
+"<para>Manbani siğdiriş uçun yetarliça katta maqsad bölimini yaratib bölmaydi."
+"</para><para>Bu qurilmadagi barça bölimlar töğri tekislanmaganda yoki asosiy "
+"bölimni kengaytirilgan bölimga nusxalaşda sodir bölişi mumkin.</para>"
+
+#: gui/partitionmanagerwidget.cpp:888
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Cannot Create Target Partition."
+msgstr "Maqsad bölimini yaratib bölmaydi."
+
+#: gui/partitionmanagerwidget.cpp:946
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file system in the image file <filename>%1</filename> is too large to be "
+"restored to the selected partition."
+msgstr ""
+"<filename>%1</filename> tasvir faylidagi fayl tizimi tanlangan bölimga "
+"tiklaş uçun juda katta."
+
+#: gui/partitionmanagerwidget.cpp:946
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Not Enough Space to Restore File System."
+msgstr "Fayl tizimini tiklaş uçun böş joy yetarli emas."
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:79
+#, kde-format
+msgid "Partition"
+msgstr "Bölim"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:84
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:89
+#, kde-format
+msgid "Mount Point"
+msgstr "Ulaniş nuqtasi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:94
+#, kde-format
+msgid "Label"
+msgstr "Yorliq"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:99
+#, kde-format
+msgid "UUID"
+msgstr "UUID"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:104
+#, kde-format
+msgid "Partition Name"
+msgstr "Bölim nomi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:109
+#, kde-format
+msgid "Partition UUID"
+msgstr "Bölim UUID"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:114
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:119
+#, kde-format
+msgid "Used"
+msgstr "Işlatilgan"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:124
+#, kde-format
+msgid "Available"
+msgstr "Mavjud"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:129
+#, kde-format
+msgid "First Sector"
+msgstr "Birinçi sektor"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:134
+#, kde-format
+msgid "Last Sector"
+msgstr "Oxirgi sektor"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:139
+#, kde-format
+msgid "Number of Sectors"
+msgstr "Sektorlar soni"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreePartitions)
+#: gui/partitionmanagerwidgetbase.ui:144
+#, kde-format
+msgid "Flags"
+msgstr "Bayroqlar"
+
+#: gui/partpropsdialog.cpp:73
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Partition properties: <filename>%1</filename>"
+msgstr "Bölim xususiyatlari: <filename>%1</filename>"
+
+#: gui/partpropsdialog.cpp:133
+#, kde-kuit-format
+msgctxt "@item mountpoint"
+msgid "(none found)"
+msgstr "(topilmadi)"
+
+#: gui/partpropsdialog.cpp:138
+#, kde-kuit-format
+msgctxt "@item device path"
+msgid "(not found)"
+msgstr "(topilmadi)"
+
+#: gui/partpropsdialog.cpp:144
+#, kde-kuit-format
+msgctxt "@label partition state"
+msgid "idle"
+msgstr "kutiş holatida"
+
+#: gui/partpropsdialog.cpp:147
+#, kde-kuit-format
+msgctxt "@label partition state"
+msgid "At least one logical partition is mounted."
+msgstr "Kamida bitta mantiqiy bölim ulangan."
+
+#: gui/partpropsdialog.cpp:149
+#, kde-kuit-format
+msgctxt "@label partition state"
+msgid "mounted on <filename>%1</filename>"
+msgstr "<filename>%1</filename> ga ulangan"
+
+#: gui/partpropsdialog.cpp:151
+#, kde-kuit-format
+msgctxt "@label partition state"
+msgid "mounted"
+msgstr "ulangan"
+
+#: gui/partpropsdialog.cpp:155 gui/partpropsdialog.cpp:163
+#, kde-kuit-format
+msgctxt "@item uuid"
+msgid "(none)"
+msgstr "(yöq)"
+
+#: gui/partpropsdialog.cpp:160
+#, kde-kuit-format
+msgctxt "@item cluster size"
+msgid "(unknown)"
+msgstr "(nomaʼlum)"
+
+#: gui/partpropsdialog.cpp:190 gui/partpropsdialog.cpp:191
+#, kde-format
+msgid "%1% — %2"
+msgstr "%1% — %2"
+
+#: gui/partpropsdialog.cpp:502
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><warning>You are about to lose all data on partition <filename>%1</"
+"filename>.</warning></para><para>Changing the file system on a partition "
+"already on disk will erase all its contents. If you continue now and apply "
+"the resulting operation in the main window, all data on <filename>%1</"
+"filename> will unrecoverably be lost.</para>"
+msgstr ""
+"<para><warning>Siz <filename>%1</filename> bölimidagi barça maʼlumotlarni "
+"yöqotiş arafasidasiz.</warning></para><para>Diskda mavjud bölgan bölimdagi "
+"fayl tizimini özgartiriş uning barça tarkibini öçirib yuboradi. Agar hozir "
+"davom etsangiz va asosiy oynada hosil bölgan amalni qöllasangiz, <filename>"
+"%1</filename> dagi barça maʼlumotlar tiklab bölmaydigan tarzda yöqoladi.</"
+"para>"
+
+#: gui/partpropsdialog.cpp:504
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Recreate <filename>%1</filename> with File System %2?"
+msgstr ""
+"Haqiqatan ham <filename>%1</filename> %2 fayl tizimi bilan qayta "
+"yaratilsinmi?"
+
+#: gui/partpropsdialog.cpp:505
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Change the File System"
+msgstr "Fayl tizimini özgartiriş"
+
+#: gui/partpropsdialog.cpp:506
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Do Not Change the File System"
+msgstr "Fayl tizimini özgartirmaslik"
+
+#: gui/partpropsdialog.cpp:525
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><warning>You are about to lose all data on partition <filename>%1</"
+"filename>.</warning></para><para>Recreating a file system will erase all its "
+"contents. If you continue now and apply the resulting operation in the main "
+"window, all data on <filesystem>%1</filesystem> will unrecoverably be lost.</"
+"para>"
+msgstr ""
+"<para><warning>Siz <filename>%1</filename> bölimidagi barça maʼlumotlarni "
+"yöqotiş arafasidasiz.</warning></para><para>Fayl tizimini qayta yaratiş "
+"uning barça tarkibini öçirib yuboradi. Agar hozir davom etsangiz va asosiy "
+"oynada hosil bölgan amalni qöllasangiz, <filesystem>%1</filesystem> dagi "
+"barça maʼlumotlar tiklab bölmaydigan tarzda yöqoladi.</para>"
+
+#: gui/partpropsdialog.cpp:527
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Really Recreate File System on <filename>%1</filename>?"
+msgstr ""
+"Haqiqatan ham <filename>%1</filename> dagi fayl tizimi qayta yaratilsinmi?"
+
+#: gui/partpropsdialog.cpp:528
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Recreate the File System"
+msgstr "Fayl tizimini qayta yaratiş"
+
+#: gui/partpropsdialog.cpp:529
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Do Not Recreate the File System"
+msgstr "Fayl tizimini qayta yaratmaslik"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextFirstSector)
+#: gui/partpropswidgetbase.ui:26
+#, kde-format
+msgctxt "@label"
+msgid "First sector:"
+msgstr "Birinçi sektor:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextCapacity)
+#: gui/partpropswidgetbase.ui:56
+#, kde-format
+msgctxt "@label"
+msgid "Size:"
+msgstr "Ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextPartitionUuid)
+#: gui/partpropswidgetbase.ui:66
+#, kde-format
+msgid "Partition UUID:"
+msgstr "Bölim UUID:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextNoSetLabel)
+#: gui/partpropswidgetbase.ui:76 gui/sizedialogwidgetbase.ui:126
+#, kde-format
+msgctxt "@label"
+msgid "This file system does not support setting a label."
+msgstr "Bu fayl tizimi yorliq örnatişni qöllab-quvvatlamaydi."
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextUuid)
+#: gui/partpropswidgetbase.ui:86
+#, kde-format
+msgctxt "@label"
+msgid "UUID:"
+msgstr "UUID:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextLastSector)
+#: gui/partpropswidgetbase.ui:103
+#, kde-format
+msgctxt "@label"
+msgid "Last sector:"
+msgstr "Oxirgi sektor:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextStatus)
+#: gui/partpropswidgetbase.ui:134
+#, kde-format
+msgctxt "@label"
+msgid "Status:"
+msgstr "Holati:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextAvailable)
+#: gui/partpropswidgetbase.ui:144
+#, kde-format
+msgctxt "@label partition capacity available"
+msgid "Available:"
+msgstr "Mavjud:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextClusterSize)
+#: gui/partpropswidgetbase.ui:177
+#, kde-format
+msgctxt "@label"
+msgid "Cluster size:"
+msgstr "Klaster ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextLabel)
+#: gui/partpropswidgetbase.ui:240
+#, kde-format
+msgctxt "@label"
+msgid "&Label:"
+msgstr "&Yorliq:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextMountPoint)
+#: gui/partpropswidgetbase.ui:303
+#, kde-format
+msgctxt "@label"
+msgid "Mount point:"
+msgstr "Ulaniş nuqtasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextRole)
+#: gui/partpropswidgetbase.ui:323
+#, kde-format
+msgctxt "@label"
+msgid "Partition type:"
+msgstr "Bölim turi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextDevicePath)
+#: gui/partpropswidgetbase.ui:333
+#, kde-format
+msgid "Device path:"
+msgstr "Qurilma yölaki:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextNumSectors)
+#: gui/partpropswidgetbase.ui:343
+#, kde-format
+msgctxt "@label"
+msgid "Number of sectors:"
+msgstr "Sektorlar soni:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextPartitionLabel)
+#: gui/partpropswidgetbase.ui:353
+#, kde-format
+msgid "Partition Name:"
+msgstr "Bölim nomi:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_CheckRecreate)
+#: gui/partpropswidgetbase.ui:363
+#, kde-format
+msgid ""
+"This will reformat the filesystem, losing all contents, but keeping the same "
+"filesystem type."
+msgstr ""
+"Bu fayl tizimi turini saqlab qolgan holda, barça tarkibni yöqotib fayl "
+"tizimini qayta formatlaydi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckRecreate)
+#: gui/partpropswidgetbase.ui:366
+#, kde-format
+msgctxt "@action:button"
+msgid "Recreate existing file system"
+msgstr "Mavjud fayl tizimini qayta yaratiş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelClusterSize)
+#: gui/partpropswidgetbase.ui:390 gui/sizedialogwidgetbase.ui:180
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Cluster size:"
+msgstr "Klaster ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextUsed)
+#: gui/partpropswidgetbase.ui:406
+#, kde-format
+msgctxt "@label partition capacity used"
+msgid "Used:"
+msgstr "Işlatilgan:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelFileSystem)
+#: gui/partpropswidgetbase.ui:416
+#, kde-format
+msgctxt "@label:listbox"
+msgid "File syste&m:"
+msgstr "Fayl tizi&mi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextFlags)
+#: gui/partpropswidgetbase.ui:429
+#, kde-format
+msgctxt "@label"
+msgid "&Flags:"
+msgstr "&Bayroqlar:"
+
+#: gui/parttablewidget.cpp:26
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Please select a device."
+msgstr "Iltimos, qurilmani tanlang."
+
+#: gui/parttablewidget.cpp:54
+#, kde-kuit-format
+msgctxt "@info"
+msgid "No valid partition table was found on this device."
+msgstr "Uşbu qurilmada yaroqli bölimlar jadvali topilmadi."
+
+#: gui/resizedialog.cpp:42
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Resize/move partition: <filename>%1</filename>"
+msgstr "Bölim ölçamini özgartiriş/köçiriş: <filename>%1</filename>"
+
+#: gui/resizedialog.cpp:92
+#, kde-format
+msgctxt "%2 is either empty or says Invalid passphrase."
+msgid "%2Enter passphrase for %1:"
+msgstr "%2%1 uçun parol iborasini kiriting:"
+
+#: gui/resizedialog.cpp:101
+#, kde-format
+msgctxt "Part of %2Enter passphrase for %1:"
+msgid "Invalid passphrase. "
+msgstr "Parol iborasi notöğri. "
+
+#: gui/resizevolumegroupdialog.cpp:39
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Resize Volume Group"
+msgstr "Tomlar guruhi ölçamini özgartiriş"
+
+#: gui/scanprogressdialog.cpp:16
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Scanning Devices…"
+msgstr "Qurilmalar skanerlanmoqda…"
+
+#: gui/scanprogressdialog.cpp:24
+#, kde-format
+msgctxt "%p is the percent value, % is the percent sign"
+msgid "%p%"
+msgstr "%p%"
+
+#: gui/scanprogressdialog.cpp:36
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Scanning…"
+msgstr "Qidirilmoqda…"
+
+#: gui/scanprogressdialog.cpp:38
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Scanning device: <filename>%1</filename>"
+msgstr "Qurilma skanerlanmoqda: <filename>%1</filename>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: gui/sizedetailswidgetbase.ui:66
+#, kde-format
+msgctxt "@label:listbox"
+msgid "First sector:"
+msgstr "Birinçi sektor:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: gui/sizedetailswidgetbase.ui:101
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Last sector:"
+msgstr "Oxirgi sektor:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckAlign)
+#: gui/sizedetailswidgetbase.ui:124
+#, kde-format
+msgid "Align partition"
+msgstr "Bölimni tekislaş"
+
+#: gui/sizedialogbase.cpp:66
+#, kde-kuit-format
+msgctxt "@action:button advanced settings button"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: gui/sizedialogbase.cpp:180
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "&Advanced"
+msgstr "&Kengaytirilgan"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: gui/sizedialogwidgetbase.ui:30
+#, kde-format
+msgctxt "@label"
+msgid "Minimum size:"
+msgstr "Minimal ölçam:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: gui/sizedialogwidgetbase.ui:72
+#, kde-format
+msgctxt "@label"
+msgid "Maximum size:"
+msgstr "Maksimal ölçam:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextLabel)
+#: gui/sizedialogwidgetbase.ui:98
+#, kde-format
+msgctxt "@label"
+msgid "Label:"
+msgstr "Yorliq:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: gui/sizedialogwidgetbase.ui:160
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Si&ze:"
+msgstr "Öl&çam:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioPrimary)
+#: gui/sizedialogwidgetbase.ui:199
+#, kde-format
+msgid "Primar&y"
+msgstr "Asosi&y"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioExtended)
+#: gui/sizedialogwidgetbase.ui:206
+#, kde-format
+msgid "E&xtended"
+msgstr "Ke&ngaytirilgan"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RadioLogical)
+#: gui/sizedialogwidgetbase.ui:213
+#, kde-format
+msgid "&Logical"
+msgstr "&Mantiqiy"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelFileSystem)
+#: gui/sizedialogwidgetbase.ui:229
+#, kde-format
+msgctxt "@label:listbox"
+msgid "File system:"
+msgstr "Fayl tizimi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelRole)
+#: gui/sizedialogwidgetbase.ui:265
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Partition type:"
+msgstr "Bölim turi:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_CheckBoxEncrypt)
+#: gui/sizedialogwidgetbase.ui:275
+#, kde-format
+msgid ""
+"Set up encryption for this filesystem with LUKS. You will be asked to "
+"provide a passphrase."
+msgstr ""
+"LUKS yordamida uşbu fayl tizimi uçun şifrlaşni sozlaş. Sizdan parol "
+"iborasini kiritiş söraladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckBoxEncrypt)
+#: gui/sizedialogwidgetbase.ui:278
+#, kde-format
+msgid "Encrypt with LUKS"
+msgstr "LUKS bilan şifrlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_labelPermission)
+#: gui/sizedialogwidgetbase.ui:308
+#, kde-format
+msgid "Permissions"
+msgstr "Ruxsatlar"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, m_permissionEveryone)
+#: gui/sizedialogwidgetbase.ui:321
+#, kde-format
+msgid "Allow everyone to write and read on this device"
+msgstr "Uşbu qurilmada hammaga yoziş va öqişga ruxsat beriş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_permissionEveryone)
+#: gui/sizedialogwidgetbase.ui:324
+#, kde-format
+msgid "Everyone"
+msgstr "Hamma uçun"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, m_permissionOnlyRoot)
+#: gui/sizedialogwidgetbase.ui:331
+#, kde-format
+msgid ""
+"Allow only root to write and read on this device, you will need to setup per-"
+"folder permissions"
+msgstr ""
+"Uşbu qurilmada faqat root ga yoziş va öqişga ruxsat beriş, har bir jild uçun "
+"ruxsatlarni alohida sozlaşingiz kerak böladi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_permissionOnlyRoot)
+#: gui/sizedialogwidgetbase.ui:334
+#, kde-format
+msgid "O&nly Root"
+msgstr "Faqat &Root"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelFreeBefore)
+#: gui/sizedialogwidgetbase.ui:350
+#, kde-format
+msgctxt "@label:listbox"
+msgid "F&ree space before:"
+msgstr "&Oldingi böş joy:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextLVName)
+#: gui/sizedialogwidgetbase.ui:363
+#, kde-format
+msgid "Logical Volume Name:"
+msgstr "Mantiqiy tom nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelFreeAfter)
+#: gui/sizedialogwidgetbase.ui:379
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Free space after:"
+msgstr "Keyingi böş joy:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_CheckBoxLuks2)
+#: gui/sizedialogwidgetbase.ui:392
+#, kde-format
+msgid ""
+"Use LUKS2 instead of LUKS1 for better security, but compatibility may be "
+"compromised."
+msgstr ""
+"Yaxşiroq xavfsizlik uçun LUKS1 örniga LUKS2 dan foydalaniş, lekin moslik "
+"buzilişi mumkin."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CheckBoxLuks2)
+#: gui/sizedialogwidgetbase.ui:395
+#, kde-format
+msgid "Enable LUKS2"
+msgstr "LUKS2 ni yoqiş"
+
+#: gui/smartdialog.cpp:59
+#, kde-kuit-format
+msgctxt "@label SMART value not reported by the device"
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: gui/smartdialog.cpp:85
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "SMART Properties: <filename>%1</filename>"
+msgstr "SMART xususiyatlari: <filename>%1</filename>"
+
+#: gui/smartdialog.cpp:89
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Save SMART Report"
+msgstr "SMART hisobotini saqlaş"
+
+#: gui/smartdialog.cpp:127 gui/smartdialog.cpp:206
+#, kde-format, kde-kuit-format
+msgctxt "@label SMART number of bad sectors"
+msgid "none"
+msgstr "yöq"
+
+#: gui/smartdialog.cpp:150 gui/smartdialog.cpp:247
+#, kde-kuit-format
+msgctxt "@item:intable"
+msgid "Pre-Failure"
+msgstr "Nosozlikdan oldingi"
+
+#: gui/smartdialog.cpp:150 gui/smartdialog.cpp:247
+#, kde-kuit-format
+msgctxt "@item:intable"
+msgid "Old-Age"
+msgstr "Eskiriş"
+
+#: gui/smartdialog.cpp:151 gui/smartdialog.cpp:248
+#, kde-kuit-format
+msgctxt "@item:intable"
+msgid "Online"
+msgstr "Onlayn"
+
+#: gui/smartdialog.cpp:151 gui/smartdialog.cpp:248
+#, kde-kuit-format
+msgctxt "@item:intable"
+msgid "Offline"
+msgstr "Oflayn"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartModelName)
+#: gui/smartdialog.cpp:208 gui/smartdialogwidgetbase.ui:68
+#, kde-format
+msgid "Model:"
+msgstr "Model:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartSerialNumber)
+#: gui/smartdialog.cpp:209 gui/smartdialogwidgetbase.ui:97
+#, kde-format
+msgid "Serial number:"
+msgstr "Seriya raqami:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartFirmware)
+#: gui/smartdialog.cpp:210 gui/smartdialogwidgetbase.ui:126
+#, kde-format
+msgid "Firmware revision:"
+msgstr "Mikrodastur versiyasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartTemperature)
+#: gui/smartdialog.cpp:211 gui/smartdialogwidgetbase.ui:155
+#, kde-format
+msgid "Temperature:"
+msgstr "Harorat:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartBadSectors)
+#: gui/smartdialog.cpp:214 gui/smartdialogwidgetbase.ui:184
+#, kde-format
+msgid "Bad sectors:"
+msgstr "Buzuq sektorlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartPoweredOn)
+#: gui/smartdialog.cpp:216 gui/smartdialogwidgetbase.ui:213
+#, kde-format
+msgid "Powered on for:"
+msgstr "Yoqilgan vaqti:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartPowerCycles)
+#: gui/smartdialog.cpp:219 gui/smartdialogwidgetbase.ui:242
+#, kde-format
+msgid "Power cycles:"
+msgstr "Quvvat sikllari:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartSelfTests)
+#: gui/smartdialog.cpp:220 gui/smartdialogwidgetbase.ui:438
+#, kde-format
+msgid "Self tests:"
+msgstr "Özini-özi sinaşlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextSmartOverallAssessment)
+#: gui/smartdialog.cpp:221 gui/smartdialogwidgetbase.ui:409
+#, kde-format
+msgid "Overall assessment:"
+msgstr "Umumiy baho:"
+
+#: gui/smartdialog.cpp:293
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Could Not Save SMART Report."
+msgstr "SMART hisobotini saqlab bölmadi."
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:294
+#, kde-format
+msgid "Id"
+msgstr "Id"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeNvmeHealth)
+#: gui/smartdialogwidgetbase.ui:299 gui/smartdialogwidgetbase.ui:360
+#, kde-format
+msgid "Attribute"
+msgstr "Xususiyat"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:304
+#, kde-format
+msgid "Failure Type"
+msgstr "Nosozlik turi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:309
+#, kde-format
+msgid "Update Type"
+msgstr "Yangilaş turi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:314
+#, kde-format
+msgid "Worst"
+msgstr "Eng yomon"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:319
+#, kde-format
+msgid "Current"
+msgstr "Joriy"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:324
+#, kde-format
+msgid "Threshold"
+msgstr "Çegara qiymati"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:329
+#, kde-format
+msgid "Raw"
+msgstr "Xom (asli)"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#: gui/smartdialogwidgetbase.ui:334
+#, kde-format
+msgid "Assessment"
+msgstr "Baho"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeNvmeHealth)
+#: gui/smartdialogwidgetbase.ui:339 gui/smartdialogwidgetbase.ui:365
+#, kde-format
+msgid "Value"
+msgstr "Qiymat"
+
+#: gui/treelog.cpp:110
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not create temporary output file to save <filename>%1</filename>."
+msgstr ""
+"<filename>%1</filename> ni saqlaş uçun vaqtinça çiqiş faylini yaratib "
+"bölmadi."
+
+#: gui/treelog.cpp:110
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error Saving Log File"
+msgstr "Jurnal faylini saqlaşda xatolik"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeLog)
+#: gui/treelogbase.ui:59
+#, kde-format
+msgctxt ""
+"@title:column Severity of a log entry / log level. Text must be very short."
+msgid "Sev."
+msgstr "Dar."
+
+#. i18n: ectx: property (toolTip), widget (QTreeWidget, m_TreeLog)
+#: gui/treelogbase.ui:62
+#, kde-format
+msgid "Severity"
+msgstr "Jiddiylik"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeLog)
+#: gui/treelogbase.ui:67
+#, kde-format
+msgctxt "@title:column a time stamp of a log entry"
+msgid "Time"
+msgstr "Vaqt"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_TreeLog)
+#: gui/treelogbase.ui:72
+#, kde-format
+msgctxt "@title:column the text message of a log entry"
+msgid "Message"
+msgstr "Xabar"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextVGName)
+#: gui/volumegroupwidgetbase.ui:34
+#, kde-format
+msgid "Volume Group Name: "
+msgstr "Tomlar guruhi nomi: "
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextPESize)
+#: gui/volumegroupwidgetbase.ui:47
+#, kde-format
+msgid "Physical Extent Size: "
+msgstr "Jismoniy ekstent ölçami: "
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTotalSectors)
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTotalLV)
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTotalSize)
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTotalUsedSize)
+#: gui/volumegroupwidgetbase.ui:60 gui/volumegroupwidgetbase.ui:120
+#: gui/volumegroupwidgetbase.ui:166 gui/volumegroupwidgetbase.ui:176
+#, kde-format
+msgid "---"
+msgstr "---"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, m_SpinPESize)
+#: gui/volumegroupwidgetbase.ui:79
+#, kde-format
+msgid " MiB"
+msgstr " MiB"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextTotalLV)
+#: gui/volumegroupwidgetbase.ui:107
+#, kde-format
+msgid "Total LV: "
+msgstr "Jami LV: "
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextVolumeType)
+#: gui/volumegroupwidgetbase.ui:130
+#, kde-format
+msgid "Volume Group Type: "
+msgstr "Tomlar guruhi turi: "
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextTotalSize)
+#: gui/volumegroupwidgetbase.ui:140
+#, kde-format
+msgid "Total Size: "
+msgstr "Umumiy ölçam: "
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextTotalSectors)
+#: gui/volumegroupwidgetbase.ui:153
+#, kde-format
+msgid "Total Sectors: "
+msgstr "Jami sektorlar: "
+
+#. i18n: ectx: property (text), widget (QLabel, m_LabelTextTotalUsedSize)
+#: gui/volumegroupwidgetbase.ui:186
+#, kde-format
+msgid "Used Size: "
+msgstr "Işlatilgan ölçam: "
+
+#: main.cpp:77
+#, kde-kuit-format
+msgctxt "@title"
+msgid "<application>KDE Partition Manager</application>"
+msgstr "<application>KDE bölimlar boşqaruvçisi</application>"
+
+#: main.cpp:79
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Manage your disks, partitions and file systems"
+msgstr "Disklar, bölimlar va fayl tizimlaringizni boşqaring"
+
+#: main.cpp:81
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid ""
+"© 2008-2013 Volker Lanz\n"
+"© 2012-2020 Andrius Štikonas"
+msgstr ""
+"© 2008-2013 Volker Lanz\n"
+"© 2012-2020 Andrius Štikonas"
+
+#: main.cpp:85
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Volker Lanz"
+msgstr "Volker Lanz"
+
+#: main.cpp:85
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Former maintainer"
+msgstr "Oldingi taʼminotçi"
+
+#: main.cpp:86
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Andrius Štikonas"
+msgstr "Andrius Štikonas"
+
+#: main.cpp:86
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:87
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Teo Mrnjavac"
+msgstr "Teo Mrnjavac"
+
+#: main.cpp:87
+#, kde-format
+msgctxt "@info:credit"
+msgid "Former Calamares maintainer"
+msgstr "Sobiq Calamares saqlovçisi"
+
+#: main.cpp:88
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Chantara Tith"
+msgstr "Chantara Tith"
+
+#: main.cpp:88
+#, kde-format
+msgctxt "@info:credit"
+msgid "LVM support"
+msgstr "LVM qöllab-quvvatlaşi"
+
+#: main.cpp:89
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Pali Rohár"
+msgstr "Pali Rohár"
+
+#: main.cpp:89
+#, kde-format
+msgctxt "@info:credit"
+msgid "UDF support"
+msgstr "UDF qöllab-quvvatlaşi"
+
+#: main.cpp:90
+#, kde-format
+msgid "Hugo Pereira Da Costa"
+msgstr "Hugo Pereira Da Costa"
+
+#: main.cpp:90
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Partition Widget Design"
+msgstr "Bölim vidjeti dizayni"
+
+#: main.cpp:91
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Caio Jordão Carvalho"
+msgstr "Caio Jordão Carvalho"
+
+#: main.cpp:91
+#, kde-format
+msgctxt "@info:credit"
+msgid "Improved SMART support"
+msgstr "Yaxşilangan SMART qöllab-quvvatlaşi"
+
+#: main.cpp:101
+#, kde-kuit-format
+msgctxt "@info:shell"
+msgid "Device to manage"
+msgstr "Boşqariladigan qurilma"
+
+#. i18n: ectx: label, entry (firstRun), group (KDE Partition Manager)
+#: partitionmanager.kcfg:45
+#, kde-format
+msgctxt "@label"
+msgid "Is this the first time KDE Partition Manager is being run?"
+msgstr "KDE bölimlar boşqaruvçisi birinçi marta işga tuşirilmoqdami?"
+
+#. i18n: ectx: label, entry (minLogLevel), group (KDE Partition Manager)
+#: partitionmanager.kcfg:49
+#, kde-format
+msgctxt "@label"
+msgid "Hide log messages below"
+msgstr "Quyidan past jurnal xabarlarini yaşiriş"
+
+#. i18n: ectx: label, entry (sectorAlignment), group (KDE Partition Manager)
+#: partitionmanager.kcfg:53
+#, kde-format
+msgctxt "@label"
+msgid "Partition sector alignment"
+msgstr "Bölim sektorini tekislaş"
+
+#. i18n: ectx: label, entry (alignDefault), group (KDE Partition Manager)
+#: partitionmanager.kcfg:57
+#, kde-format
+msgctxt "@label"
+msgid "Align partitions per default"
+msgstr "Bölimlarni sukut böyiça tekislaş"
+
+#. i18n: ectx: label, entry, group (KDE Partition Manager)
+#: partitionmanager.kcfg:61
+#, kde-format
+msgctxt "@label"
+msgid "File system colors"
+msgstr "Fayl tizimi ranglari"
+
+#. i18n: ectx: label, entry, group (KDE Partition Manager)
+#: partitionmanager.kcfg:141
+#, kde-format
+msgctxt "@label"
+msgid "Show the application's menu bar"
+msgstr "Ilova menyu satrini körsatiş"
+
+#. i18n: ectx: label, entry, group (KDE Partition Manager)
+#: partitionmanager.kcfg:145
+#, kde-format
+msgctxt "@label"
+msgid "Backend plugin"
+msgstr "Orqa fon plagini"
+
+#. i18n: ectx: label, entry, group (KDE Partition Manager)
+#: partitionmanager.kcfg:151
+#, kde-format
+msgctxt "@label"
+msgid "Preferred unit:"
+msgstr "Afzal birlik:"
+
+#: util/guihelpers.cpp:53
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>The configured backend plugin \"%1\" could not be loaded.</"
+"para><para>Loading the default backend plugin \"%2\" instead.</para>"
+msgstr ""
+"<para>Moslangan \"%1\" orqa fon plagini yuklanmadi.</para><para>Buning "
+"örniga standart \"%2\" orqa fon plagini yuklanmoqda.</para>"
+
+#: util/guihelpers.cpp:56 util/guihelpers.cpp:63
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Error: Could Not Load Backend Plugin"
+msgstr "Xatolik: Orqa fon plaginini yuklab bölmadi"
+
+#: util/guihelpers.cpp:60
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Neither the configured (\"%1\") nor the default (\"%2\") backend "
+"plugin could be loaded.</para><para>Please check your installation.</para>"
+msgstr ""
+"<para>Na moslangan (\"%1\"), na standart (\"%2\") orqa fon plagini "
+"yuklanmadi.</para><para>Iltimos, örnatilişni tekşiring.</para>"
+
+#: util/guihelpers.cpp:78
+#, kde-kuit-format
+msgctxt "@title:menu"
+msgid "Columns"
+msgstr "Ustunlar"
+
+#: util/guihelpers.cpp:142
+#, kde-kuit-format
+msgctxt "@item:inlistbox cluster size"
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: util/guihelpers.cpp:150
+#, kde-kuit-format
+msgctxt "@item:inlistbox a cluster size that is no longer valid"
+msgid "%1 (not valid for this size)"
+msgstr "%1 (bu ölçam uçun yaroqsiz)"
