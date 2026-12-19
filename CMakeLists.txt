@@ -13,8 +13,8 @@ set (RELEASE_SERVICE_VERSION "${RELEASE_SERVICE_VERSION_MAJOR}.${RELEASE_SERVICE
 project(partitionmanager VERSION ${RELEASE_SERVICE_VERSION})
 
 # Dependencies
-set(QT_MIN_VERSION "6.5.0")
-set(KF_MIN_VERSION "6.17.0")
+set(QT_MIN_VERSION "6.9.0")
+set(KF_MIN_VERSION "6.25.0")
 # The intention here is to depend on a release from at least the same release
 # branch and to accomodate the jump from a RC version to .0 (eg. 26.07.90 to
 # 26.08.0), where we shouldn't really add breaking changes anyway.
