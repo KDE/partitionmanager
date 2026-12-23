@@ -4,13 +4,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: partitionmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2025-06-21 13:18+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -34,12 +35,12 @@ msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 #, kde-kuit-format
 msgctxt "@title:tab general application settings"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: config/configureoptionsdialog.cpp:42 config/configureoptionsdialog.cpp:87
 #, kde-format
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #: config/configureoptionsdialog.cpp:47
 #, kde-kuit-format
@@ -181,13 +182,13 @@ msgstr "paplašināta:"
 #: config/configurepagefilesystemcolors.ui:322
 #, kde-format
 msgid "Linux Swap:"
-msgstr "„Linux“ maiņvieta:"
+msgstr "„Linux“ maiņatmiņa:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel_38)
 #: config/configurepagefilesystemcolors.ui:348
 #, kde-format
 msgid "FreeBSD Swap:"
-msgstr ""
+msgstr "„FreeBSD“ maiņatmiņa:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel_9)
 #: config/configurepagefilesystemcolors.ui:364
@@ -373,7 +374,7 @@ msgstr "Nodalījumu izlīdzinājums"
 #: config/configurepagegeneral.ui:34
 #, kde-format
 msgid "Align partitions per default"
-msgstr "Noklusējuma nodalījumu izlīdzinājums"
+msgstr "Pēc noklusējuma izlīdzināt nodalījumus"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: config/configurepagegeneral.ui:47
@@ -391,19 +392,19 @@ msgstr " sektori"
 #: config/configurepagegeneral.ui:88
 #, kde-format
 msgid "Logging"
-msgstr "Reģistrēšana"
+msgstr "Žurnalēšana"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: config/configurepagegeneral.ui:94
 #, kde-format
 msgid "Hide messa&ges below:"
-msgstr "&Paslēpt zemāk esošos ziņojumus:"
+msgstr "Paslēpt &ziņojumus, kas zemāki par:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
 #: config/configurepagegeneral.ui:105
 #, kde-format
 msgid "Debug"
-msgstr "Atkļūdot"
+msgstr "Atkļūdošana"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
 #: config/configurepagegeneral.ui:110
@@ -427,7 +428,7 @@ msgstr "Kļūda"
 #: config/configurepagegeneral.ui:137
 #, kde-format
 msgid "File Systems"
-msgstr "Datņu sistēma"
+msgstr "Datņu sistēmas"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: config/configurepagegeneral.ui:143
@@ -475,7 +476,7 @@ msgstr "Atvērt ārējā pārlūkā"
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "&Details"
-msgstr "&Informācija"
+msgstr "&Sīkāka informācija"
 
 #: gui/applyprogressdialog.cpp:125
 #, kde-kuit-format
@@ -487,29 +488,25 @@ msgstr "Sāk darbu..."
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Stopping now may cause data loss or drive errors."
-msgstr ""
+msgstr "Apturēšana tagad var izraisīt datu zudumu vai diska kļūdas."
 
 #: gui/applyprogressdialog.cpp:191
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title:window"
-#| msgid "Cancel Running Operations"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Stop Running Operations"
-msgstr "Atcelt uzsāktās darbības"
+msgstr "Apturēt notiekošās darbības"
 
 #: gui/applyprogressdialog.cpp:191
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Stop Anyway"
-msgstr ""
+msgstr "Tik un tā apturēt"
 
 #: gui/applyprogressdialog.cpp:191
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress operation"
-#| msgid "Running"
+#, kde-kuit-format
 msgctxt "@action:button"
 msgid "Keep Running"
-msgstr "Darbojas"
+msgstr "Turpināt darbību"
 
 #: gui/applyprogressdialog.cpp:196
 #, kde-kuit-format
@@ -533,7 +530,7 @@ msgstr "Darbības atceltas."
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "There were errors while applying operations. Aborted."
-msgstr "Gadījās kļūdas, veicot darbības. Pārtraukts."
+msgstr "Veicot darbības, radās kļūdas. Pārtraukts."
 
 #: gui/applyprogressdialog.cpp:341
 #, kde-kuit-format
@@ -612,48 +609,43 @@ msgid "Total: %p%"
 msgstr "Kopā: %p%"
 
 #: gui/benchmarkdialog.cpp:112
-#, fuzzy, kde-kuit-format
-#| msgid " MiB"
+#, kde-kuit-format
 msgctxt "@label graph axis, read rate"
 msgid "%1 MiB/s"
-msgstr " MiB"
+msgstr "%1 MiB/s"
 
 #: gui/benchmarkdialog.cpp:113
 #, kde-kuit-format
 msgctxt "@label graph axis, access time"
 msgid "%1 ms"
-msgstr ""
+msgstr "%1 ms"
 
 #: gui/benchmarkdialog.cpp:163
 #, kde-kuit-format
 msgctxt "@label graph axis"
 msgid "Position on device"
-msgstr ""
+msgstr "Pozīcija ierīcē"
 
 #: gui/benchmarkdialog.cpp:185
-#, fuzzy, kde-kuit-format
-#| msgid "Read Label"
+#, kde-kuit-format
 msgctxt "@label graph legend"
 msgid "Read rate"
-msgstr "Nolasīt etiķeti"
+msgstr "Lasīšanas ātrums"
 
 #: gui/benchmarkdialog.cpp:186
 #, kde-kuit-format
 msgctxt "@label graph legend"
 msgid "Access time"
-msgstr ""
+msgstr "Piekļuves laiks"
 
 #: gui/benchmarkdialog.cpp:209
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label partition state"
-#| msgid "mounted on <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Benchmark: <filename>%1</filename>"
-msgstr "piemontēts <filename>%1</filename>"
+msgstr "Veiktspējas tests: <filename>%1</filename>"
 
 #: gui/benchmarkdialog.cpp:237
-#, fuzzy, kde-kuit-format
-#| msgid " MiB"
+#, kde-kuit-format
 msgctxt "@item:valuesuffix"
 msgid " MiB"
 msgstr " MiB"
@@ -662,50 +654,43 @@ msgstr " MiB"
 #, kde-kuit-format
 msgctxt "@label:spinbox"
 msgid "Transfer rate samples:"
-msgstr ""
+msgstr "Pārsūtīšanas ātruma paraugu skaits:"
 
 #: gui/benchmarkdialog.cpp:244
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label partition"
-#| msgid "Key size:"
+#, kde-kuit-format
 msgctxt "@label:spinbox"
 msgid "Sample size:"
-msgstr "Atslēgas izmērs:"
+msgstr "Parauga izmērs:"
 
 #: gui/benchmarkdialog.cpp:245
 #, kde-kuit-format
 msgctxt "@label:spinbox"
 msgid "Access time samples:"
-msgstr ""
+msgstr "Piekļuves laika paraugu skaits:"
 
 #: gui/benchmarkdialog.cpp:253
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Average read rate:"
-msgstr ""
+msgstr "Vidējais lasīšanas ātrums:"
 
 #: gui/benchmarkdialog.cpp:254
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label"
-#| msgid "Minimum size:"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Minimum read rate:"
-msgstr "Minimālais izmērs:"
+msgstr "Minimālais lasīšanas ātrums:"
 
 #: gui/benchmarkdialog.cpp:255
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label"
-#| msgid "Maximum size:"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Maximum read rate:"
-msgstr "Maksimālais izmērs:"
+msgstr "Maksimālais lasīšanas ātrums:"
 
 #: gui/benchmarkdialog.cpp:256
-#, fuzzy, kde-kuit-format
-#| msgid "Overall assessment:"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Average access time:"
-msgstr "Kopējais novērtējums:"
+msgstr "Vidējais piekļuves laiks:"
 
 #: gui/benchmarkdialog.cpp:268
 #, kde-kuit-format
@@ -714,37 +699,39 @@ msgid ""
 "The device is only read, no data is written. Other activity on the device "
 "affects the results."
 msgstr ""
+"No ierīces tikai lasa, dati netiek rakstīti. Cita darbība ierīcē ietekmē "
+"rezultātus."
 
 #: gui/benchmarkdialog.cpp:273
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Start Benchmark"
-msgstr ""
+msgstr "Sākt veiktspējas testu"
 
 #: gui/benchmarkdialog.cpp:275
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Stop"
-msgstr ""
+msgstr "Apturēt"
 
 #: gui/benchmarkdialog.cpp:318
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Preparing the benchmark…"
-msgstr ""
+msgstr "Sagatavo veiktspējas testu…"
 
 #: gui/benchmarkdialog.cpp:323 gui/benchmarkdialog.cpp:439
 #: gui/benchmarkdialog.cpp:462
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Could not connect to the KPMcore helper."
-msgstr ""
+msgstr "Nevarēja savienoties ar KPMcore palīgprogrammu."
 
 #: gui/benchmarkdialog.cpp:330
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Stopping after the current read request finishes…"
-msgstr ""
+msgstr "Aptur pēc pašreizējā lasīšanas pieprasījuma pabeigšanas…"
 
 #: gui/benchmarkdialog.cpp:346
 #, kde-kuit-format
@@ -753,68 +740,68 @@ msgid ""
 "Direct I/O is not supported for this device. The benchmark was not run, "
 "because cached reads would not show the speed of the device."
 msgstr ""
+"Šai ierīcei netiek atbalstīta tiešā ievade/izvade (Direct I/O). Veiktspējas "
+"tests netika palaists, jo lasīšana no kešatmiņas neparādītu ierīces ātrumu."
 
 #: gui/benchmarkdialog.cpp:350
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "The benchmark request was rejected as invalid."
-msgstr ""
+msgstr "Veiktspējas testa pieprasījums tika noraidīts kā nederīgs."
 
 #: gui/benchmarkdialog.cpp:353
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Reading from the device failed or access was denied."
-msgstr ""
+msgstr "Lasīšana no ierīces neizdevās vai piekļuve tika liegta."
 
 #: gui/benchmarkdialog.cpp:393
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Could not determine the size of the device."
-msgstr ""
+msgstr "Nevarēja noteikt ierīces izmēru."
 
 #: gui/benchmarkdialog.cpp:418 gui/benchmarkdialog.cpp:445
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Benchmark stopped."
-msgstr ""
+msgstr "Veiktspējas tests apturēts."
 
 #: gui/benchmarkdialog.cpp:437
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Measuring transfer rate: sample %1 of %2…"
-msgstr ""
+msgstr "Mēra pārsūtīšanas ātrumu: %1. paraugs no %2…"
 
 #: gui/benchmarkdialog.cpp:450
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid "Scan finished."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "Benchmark finished."
-msgstr "Skenēšana pabeigta."
+msgstr "Veiktspējas tests pabeigts."
 
 #: gui/benchmarkdialog.cpp:460
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Measuring access time: %1 of %2 reads…"
-msgstr ""
+msgstr "Mēra piekļuves laiku: %1 no %2 lasījumiem…"
 
 #: gui/benchmarkdialog.cpp:469
 #, kde-kuit-format
 msgctxt "@label benchmark result not measured yet"
 msgid "—"
-msgstr ""
+msgstr "—"
 
 #: gui/benchmarkdialog.cpp:485
 #, kde-kuit-format
 msgctxt "@label read rate, %1 is a size such as 120.5 MiB"
 msgid "%1/s"
-msgstr ""
+msgstr "%1/s"
 
 #: gui/benchmarkdialog.cpp:498
 #, kde-kuit-format
 msgctxt "@label access time in milliseconds"
 msgid "%1 ms"
-msgstr ""
+msgstr "%1 ms"
 
 #: gui/createpartitiontabledialog.cpp:31
 #, kde-kuit-format
@@ -838,9 +825,9 @@ msgid ""
 "to use the whole device.</para>"
 msgstr ""
 "<para>Vai tiešām vēlaties izveidot MS-DOS nodalījumu tabulu <filename>%1</"
-"filename>?</para><para>Šī ierīce satur vairāk nekā 2^32 sektoru. Tas ir "
-"vairāk nekā lielākā daļa MS-DOS nodalījumu tabulu spēj atbalstīt, tāpēc "
-"nevarēsiet pilnvērtīgi izmantot visu ierīci.</para>"
+"filename>?</para><para>Šajā ierīcē ir vairāk nekā 2^32 sektoru. Tas ir "
+"maksimums, ko atbalsta MS-DOS nodalījumu tabulas tips, tāpēc visu ierīci "
+"izmantot nevarēsiet.</para>"
 
 #: gui/createpartitiontabledialog.cpp:58
 #, kde-kuit-format
@@ -852,7 +839,7 @@ msgstr "Vai tiešām izveidot MS-DOS nodalījumu tabulas tipu?"
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Create MS-Dos Type"
-msgstr "Izvaidot MS-DOS tipu"
+msgstr "Izveidot MS-DOS tipu"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: gui/createpartitiontablewidgetbase.ui:24
@@ -882,8 +869,7 @@ msgstr "(ikona)"
 #: gui/createpartitiontablewidgetbase.ui:83
 #, kde-format
 msgid "<b>Warning:</b> This will destroy all data on the device!"
-msgstr ""
-"<b>Uzmanību:</b> Šīs darbības rezultātā pazudīs visi diskā esošie dati!"
+msgstr "<b>Brīdinājums:</b> Tas iznīcinās visus ierīcē esošos datus!"
 
 #: gui/createvolumegroupdialog.cpp:38
 #, kde-kuit-format
@@ -1099,7 +1085,7 @@ msgstr "Opcijas:"
 #: gui/editmountpointdialogwidgetbase.ui:103
 #, kde-format
 msgid "Don't prevent the system from booting if not mountable"
-msgstr "Neļaut liegt sistēmai sāknēties, ja nav piemontējams"
+msgstr "Nebloķēt sistēmas sāknēšanu, ja datņu sistēmu nevar piemontēt"
 
 #. i18n: ectx: property (text), widget (QLabel, m_LabelDumpFreq)
 #: gui/editmountpointdialogwidgetbase.ui:130
@@ -1111,13 +1097,13 @@ msgstr "Izmetes &biežums:"
 #: gui/editmountpointdialogwidgetbase.ui:143
 #, kde-format
 msgid "Pass &Number:"
-msgstr "&Padošanas skaitlis:"
+msgstr "&Pārbaudes secības numurs:"
 
 #. i18n: ectx: property (text), widget (KMessageWidget, m_PathMessage)
 #: gui/editmountpointdialogwidgetbase.ui:200
 #, kde-format
 msgid "A valid path is required."
-msgstr "Nepieciešams derīgs ceļš"
+msgstr "Nepieciešams derīgs ceļš."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckReadOnly)
 #: gui/editmountpointdialogwidgetbase.ui:232
@@ -1141,7 +1127,7 @@ msgstr "Sinhrona pieeja"
 #: gui/editmountpointdialogwidgetbase.ui:253
 #, kde-format
 msgid "No binary execution"
-msgstr "Nav bināras izpildes"
+msgstr "Aizliegt bināro datņu izpildi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckUsers)
 #: gui/editmountpointdialogwidgetbase.ui:264
@@ -1153,25 +1139,25 @@ msgstr "Lietotāji var piemontēt un atmontēt"
 #: gui/editmountpointdialogwidgetbase.ui:271
 #, kde-format
 msgid "No update of file access times"
-msgstr "Nav datņu pieejas laiku atjauninājuma"
+msgstr "Neatjaunināt datņu piekļuves laikus"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckNoDirAtime)
 #: gui/editmountpointdialogwidgetbase.ui:278
 #, kde-format
 msgid "No update of directory access times"
-msgstr "Nav mapes piekļuves laika atjauninājuma"
+msgstr "Neatjaunināt mapju piekļuves laikus"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckRelAtime)
 #: gui/editmountpointdialogwidgetbase.ui:285
 #, kde-format
 msgid "Update access times relative to modification"
-msgstr "Atjaunot pieejas laikus relatīvi modifikācijai"
+msgstr "Atjaunināt piekļuves laikus attiecībā pret modificēšanas laiku"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_RadioDeviceNode)
 #: gui/editmountpointdialogwidgetbase.ui:311
 #, kde-format
 msgid "De&vice Node"
-msgstr "Ierīču me&zgls"
+msgstr "Ierīces me&zgls"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_RadioUUID)
 #: gui/editmountpointdialogwidgetbase.ui:321
@@ -1189,134 +1175,121 @@ msgstr "&Etiķete"
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Block size"
-msgstr ""
+msgstr "Bloka izmērs"
 
 #: gui/filesystempropertieswidget.cpp:36
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label device"
-#| msgid "Sectors:"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Sector size"
-msgstr "Sektori:"
+msgstr "Sektora izmērs"
 
 #: gui/filesystempropertieswidget.cpp:37
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Metadata node size"
-msgstr ""
+msgstr "Metadatu mezgla izmērs"
 
 #: gui/filesystempropertieswidget.cpp:38
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:tooltip"
-#| msgid "Check partition"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Checksum algorithm"
-msgstr "Pārbaudīt nodalījumu"
+msgstr "Kontrolsummas algoritms"
 
 #: gui/filesystempropertieswidget.cpp:39
 #, kde-kuit-format
 msgctxt "@label"
 msgid "MFT record size"
-msgstr ""
+msgstr "MFT ieraksta izmērs"
 
 #: gui/filesystempropertieswidget.cpp:40
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label device"
-#| msgid "Cylinder size:"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Inode size"
-msgstr "Cilindra izmērs:"
+msgstr "I-mezgla izmērs"
 
 #: gui/filesystempropertieswidget.cpp:41
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Inode count"
-msgstr ""
+msgstr "I-mezglu skaits"
 
 #: gui/filesystempropertieswidget.cpp:42
-#, fuzzy, kde-kuit-format
-#| msgid "Number of Sectors"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Number of FATs"
-msgstr "Sektoru skaits"
+msgstr "FAT tabulu skaits"
 
 #: gui/filesystempropertieswidget.cpp:43
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Enabled features"
-msgstr ""
+msgstr "Ieslēgtās iespējas"
 
 #: gui/filesystempropertieswidget.cpp:44
-#, fuzzy, kde-kuit-format
-#| msgid "Program version:"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "Format version"
-msgstr "Programmas versija:"
+msgstr "Formāta versija"
 
 #: gui/filesystempropertieswidget.cpp:45
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Journal size"
-msgstr ""
+msgstr "Žurnāla izmērs"
 
 #: gui/filesystempropertieswidget.cpp:46
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Reserved space"
-msgstr ""
+msgstr "Rezervētā vieta"
 
 #: gui/filesystempropertieswidget.cpp:47
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Reserved space, percent"
-msgstr ""
+msgstr "Rezervētā vieta, procenti"
 
 #: gui/filesystempropertieswidget.cpp:48
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Reserved block count"
-msgstr ""
+msgstr "Rezervēto bloku skaits"
 
 #: gui/filesystempropertieswidget.cpp:49
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Reserved space owner (UID)"
-msgstr ""
+msgstr "Rezervētās vietas īpašnieks (UID)"
 
 #: gui/filesystempropertieswidget.cpp:50
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Reserved space owner (GID)"
-msgstr ""
+msgstr "Rezervētās vietas īpašnieks (GID)"
 
 #: gui/filesystempropertieswidget.cpp:78
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item/plain filesystem name"
-#| msgid "unknown"
+#, kde-kuit-format
 msgctxt "@item filesystem property whose value could not be read"
 msgid "Unknown"
-msgstr "nezināma"
+msgstr "Nezināms"
 
 #: gui/filesystempropertieswidget.cpp:86
-#, fuzzy, kde-kuit-format
-#| msgid "%1%2"
+#, kde-kuit-format
 msgctxt "@item value in percent"
 msgid "%1%"
-msgstr "%1%2"
+msgstr "%1%"
 
 #: gui/filesystempropertieswidget.cpp:136
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain job status (error, warning, ...)"
-#| msgid "%1: %2"
+#, kde-kuit-format
 msgctxt "@label"
 msgid "%1:"
-msgstr "%1: %2"
+msgstr "%1:"
 
 #: gui/filesystemsupportdialog.cpp:31
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "File System Support"
-msgstr "Datļu sistēmas atbalsts"
+msgstr "Datņu sistēmu atbalsts"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: gui/filesystemsupportdialogwidgetbase.ui:23
@@ -1329,11 +1302,11 @@ msgid ""
 "if all required tools are installed. Please see the documentation for "
 "details. "
 msgstr ""
-"Šī tabula parāda kuras daļu sistēmas ir atbalstītas un kādas darbības ar tām "
-"ir iespējams veikt.\n"
-"Dažu datņu sistēmu atbalstam nepieciešams instalēt ārējus rīkus. Tomēr ne "
-"visas darbības iespējams veikt ar visām datņu sistēmām — pat ar visiem "
-"pieejamajiem rīkiem. Vairāk informācijas atradīsiet dokumentācijā. "
+"Šī tabula parāda, kuras datņu sistēmas ir atbalstītas un kādas darbības ar "
+"tām var veikt.\n"
+"Dažu datņu sistēmu atbalstam ir jāinstalē ārēji rīki. Tomēr ne visas "
+"darbības var veikt ar visām datņu sistēmām, pat ja ir instalēti visi "
+"nepieciešamie rīki. Sīkāku informāciju skatiet dokumentācijā. "
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_Tree)
 #: gui/filesystemsupportdialogwidgetbase.ui:70
@@ -1461,7 +1434,7 @@ msgstr "Šifra režīms:"
 #, kde-format
 msgctxt "@label partition"
 msgid "Hash:"
-msgstr "Jaucējkods:"
+msgstr "Jaucējfunkcija:"
 
 #: gui/infopane.cpp:118
 #, kde-format
@@ -1473,7 +1446,7 @@ msgstr "Atslēgas izmērs:"
 #, kde-format
 msgctxt "@label partition"
 msgid "Payload offset:"
-msgstr "Vērtuma nobīde:"
+msgstr "Datu nobīde:"
 
 #: gui/infopane.cpp:120 gui/infopane.cpp:135 gui/infopane.cpp:143
 #, kde-format, kde-kuit-format
@@ -1521,13 +1494,13 @@ msgstr "Kopā PE:"
 #, kde-format
 msgctxt "@label partition"
 msgid "Free PE:"
-msgstr "Brīvs PE:"
+msgstr "Brīvie PE:"
 
 #: gui/infopane.cpp:134
 #, kde-format
 msgctxt "@label partition"
 msgid "Allocated PE:"
-msgstr "Nepiešķirts PE:"
+msgstr "Piešķirtie PE:"
 
 #: gui/infopane.cpp:157
 #, kde-kuit-format
@@ -1599,13 +1572,13 @@ msgstr "Kopā PE:"
 #, kde-format
 msgctxt "@label device"
 msgid "Allocated PE:"
-msgstr "Piešķirts PE:"
+msgstr "Piešķirtie PE:"
 
 #: gui/infopane.cpp:189
 #, kde-format
 msgctxt "@label device"
 msgid "Free PE:"
-msgstr "Brīvs PE"
+msgstr "Brīvie PE:"
 
 #: gui/infopane.cpp:194
 #, kde-format
@@ -1651,7 +1624,7 @@ msgid ""
 "devices and authenticate when prompted."
 msgstr ""
 "Nodalījumu pārvaldnieka darbībai ir nepieciešamas īpašas tiesības. "
-"Atsvaidziniet ierīces un autentificējaties, kad tas tiek prasīts."
+"Atsvaidziniet ierīces un autentificējieties, kad tas tiek prasīts."
 
 #: gui/mainwindow.cpp:238
 #, kde-kuit-format
@@ -1718,25 +1691,25 @@ msgstr "Notīrīt visas darbības"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Empty the list of pending operations."
-msgstr "Iztīrīt plānoto darbību sarakstu."
+msgstr "Notīrīt plānoto darbību sarakstu."
 
 #: gui/mainwindow.cpp:300
 #, kde-kuit-format
 msgctxt "@action:inmenu apply all operations"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: gui/mainwindow.cpp:301
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Apply all operations"
-msgstr "Pielietot visas darbības"
+msgstr "Lietot visas darbības"
 
 #: gui/mainwindow.cpp:302
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Apply the pending operations in the list."
-msgstr "Pielietot visas plānotās darbības sarakstā."
+msgstr "Lietot sarakstā esošās plānotās darbības."
 
 #: gui/mainwindow.cpp:309
 #, kde-kuit-format
@@ -1772,7 +1745,7 @@ msgstr "Eksportēt nodalījumu tabulu"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Export the device's partition table to a text file."
-msgstr "Eksportēt ierīces nodalījumu tabulu uz teksta datni"
+msgstr "Eksportēt ierīces nodalījumu tabulu uz teksta datni."
 
 #: gui/mainwindow.cpp:326
 #, kde-kuit-format
@@ -1802,7 +1775,7 @@ msgstr "Noņemt sējumu grupu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove selected Volume Group"
-msgstr "Noņemt atlasītu sējumu grupu"
+msgstr "Noņemt atlasīto sējumu grupu"
 
 #: gui/mainwindow.cpp:337
 #, kde-format
@@ -1832,7 +1805,7 @@ msgstr "Paplašināt vai samazināt atlasīto sējumu grupu."
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Deactivate Volume Group"
-msgstr "Deaktivizēt sējumu grupa"
+msgstr "Deaktivizēt sējumu grupu"
 
 #: gui/mainwindow.cpp:356
 #, kde-format
@@ -1844,8 +1817,7 @@ msgstr "Deaktivizēt atlasīto sējumu grupu"
 #, kde-format
 msgctxt "@info:status"
 msgid "Deactivate selected Volume Group before unplugging removable devices."
-msgstr ""
-"Deaktivizējiet atlasītās sējumu grupas pirms noņemamo ierīču atvienošanas."
+msgstr "Pirms noņemamo ierīču atvienošanas deaktivizēt atlasīto sējumu grupu."
 
 #: gui/mainwindow.cpp:363
 #, kde-kuit-format
@@ -1869,19 +1841,19 @@ msgstr "Rādīt ierīces SMART statusu, ja tā to atbalsta"
 #, kde-kuit-format
 msgctxt "@action:inmenu"
 msgid "Benchmark"
-msgstr ""
+msgstr "Veiktspējas tests"
 
 #: gui/mainwindow.cpp:371
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Measure device read performance"
-msgstr ""
+msgstr "Mērīt ierīces lasīšanas veiktspēju"
 
 #: gui/mainwindow.cpp:372
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Measure the device's read rate and access time"
-msgstr ""
+msgstr "Mērīt ierīces lasīšanas ātrumu un piekļuves laiku"
 
 #: gui/mainwindow.cpp:378 gui/mainwindow.cpp:486
 #, kde-kuit-format
@@ -2031,7 +2003,7 @@ msgstr "Rediģēt nodalījuma montēšanas punktu un opcijas."
 #, kde-kuit-format
 msgctxt "@action:inmenu"
 msgid "Mount"
-msgstr "Montēt"
+msgstr "Piemontēt"
 
 #: gui/mainwindow.cpp:449
 #, kde-kuit-format
@@ -2049,35 +2021,31 @@ msgstr "Piemontēt vai atmontēt nodalījumu."
 #, kde-kuit-format
 msgctxt "@action:inmenu"
 msgid "Take Ownership"
-msgstr ""
+msgstr "Pārņemt īpašumtiesības"
 
 #: gui/mainwindow.cpp:456
-#, fuzzy, kde-kuit-format
-#| msgctxt "@action:button"
-#| msgid "Change the File System"
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Take ownership of the file system"
-msgstr "Mainīt datņu sistēmu"
+msgstr "Pārņemt datņu sistēmas īpašumtiesības"
 
 #: gui/mainwindow.cpp:457
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Change the ownership of the mounted file system to the current user."
-msgstr ""
+msgstr "Mainīt piemontētās datņu sistēmas īpašnieku uz pašreizējo lietotāju."
 
 #: gui/mainwindow.cpp:463
 #, kde-kuit-format
 msgctxt "@action:inmenu"
 msgid "Trim"
-msgstr ""
+msgstr "Izpildīt TRIM"
 
 #: gui/mainwindow.cpp:464
-#, fuzzy, kde-kuit-format
-#| msgctxt "@action:button"
-#| msgid "Change the File System"
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Discard unused blocks on the file system"
-msgstr "Mainīt datņu sistēmu"
+msgstr "Atmest neizmantotos datņu sistēmas blokus"
 
 #: gui/mainwindow.cpp:465
 #, kde-kuit-format
@@ -2085,6 +2053,7 @@ msgctxt "@info:status"
 msgid ""
 "Tell the drive which blocks of the mounted file system are no longer in use."
 msgstr ""
+"Paziņot diskam, kuri piemontētās datņu sistēmas bloki vairs netiek izmantoti."
 
 #: gui/mainwindow.cpp:471
 #, kde-kuit-format
@@ -2132,7 +2101,8 @@ msgstr "Atvērt nodalījuma īpašību logu"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "View and modify partition properties (label, partition flags, etc.)"
-msgstr "Apskatīt un mainīt nodalījuma īpašības (etiķete, karodziņi un citas)"
+msgstr ""
+"Apskatīt un mainīt nodalījuma īpašības (etiķeti, nodalījuma karogus utt.)"
 
 #: gui/mainwindow.cpp:494
 #, kde-kuit-format
@@ -2150,7 +2120,7 @@ msgstr "Dublēt nodalījumu"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Backup a partition to an image file."
-msgstr "Dublēt nodalījumu uz diska attēla datni."
+msgstr "Dublēt nodalījumu tēla datnē."
 
 #: gui/mainwindow.cpp:502
 #, kde-kuit-format
@@ -2168,7 +2138,7 @@ msgstr "Atjaunot nodalījumu"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Restore a partition from an image file."
-msgstr "Atjaunot nodalījumu no diska attēla datnes."
+msgstr "Atjaunot nodalījumu no tēla datnes."
 
 #: gui/mainwindow.cpp:511
 #, kde-format
@@ -2210,19 +2180,19 @@ msgstr "Parādīt informāciju par atbalstītajām datņu sistēmām."
 #, kde-kuit-format
 msgctxt "@action:inmenu refresh list of devices"
 msgid "Refresh Devices"
-msgstr "Pārlādēt ierīces"
+msgstr "Atsvaidzināt ierīces"
 
 #: gui/mainwindow.cpp:526
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Refresh all devices"
-msgstr "Pārlādēt visas ierīces"
+msgstr "Atsvaidzināt visas ierīces"
 
 #: gui/mainwindow.cpp:527
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Renew the devices list."
-msgstr "Pārlādēt ierīču sarakstu."
+msgstr "Atsvaidzināt ierīču sarakstu."
 
 #: gui/mainwindow.cpp:543
 #, kde-kuit-format
@@ -2258,7 +2228,7 @@ msgstr "Saglabāt žurnāla izvadi"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Save the log output to a file."
-msgstr "Saglabāt datnē žurnāla izvedi"
+msgstr "Saglabāt žurnāla izvadi datnē."
 
 #: gui/mainwindow.cpp:558
 #, kde-kuit-format
@@ -2285,7 +2255,8 @@ msgid ""
 "Cannot delete partition. Please make sure it is unmounted or locked before "
 "proceeding."
 msgstr ""
-"Nodalījumu dzēst neizdodas. Pārliecinieties, ka tas ir nomontēts vai slēgts."
+"Nodalījumu nevar izdzēst. Pirms turpināt, pārliecinieties, ka tas ir "
+"atmontēts vai slēgts."
 
 #: gui/mainwindow.cpp:761
 #, kde-kuit-format
@@ -2321,9 +2292,8 @@ msgid ""
 "<para>Do you really want to rescan the devices?</para><para><warning>This "
 "will also clear the list of pending operations.</warning></para>"
 msgstr ""
-"<para>Vai tiešām vēlaties no jauna vēlreiz skenēt ierīces?</"
-"para><para><warning>Šī darbība iztīrīs visu plānoto darbību sarakstu.</"
-"warning></para>"
+"<para>Vai tiešām vēlaties pārskenēt ierīces?</para><para><warning>Tas arī "
+"notīrīs plānoto darbību sarakstu.</warning></para>"
 
 #: gui/mainwindow.cpp:964
 #, kde-kuit-format
@@ -2394,13 +2364,13 @@ msgstr "Notīrīt plānotās darbības"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Clearing the list of pending operations."
-msgstr "Notīra gaidīto darbību sarakstu."
+msgstr "Notīra plānoto darbību sarakstu."
 
 #: gui/mainwindow.cpp:1083
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not open input file <filename>%1</filename> for import"
-msgstr "Neizdevās atvērt ievades datni <filename>%1</filename> importam."
+msgstr "Neizdevās atvērt ievades datni <filename>%1</filename> importam"
 
 #: gui/mainwindow.cpp:1083 gui/mainwindow.cpp:1093 gui/mainwindow.cpp:1101
 #: gui/mainwindow.cpp:1107
@@ -2432,7 +2402,7 @@ msgid ""
 "The import file <filename>%1</filename> does not contain a valid partition "
 "table."
 msgstr ""
-"Importa datne <filename>%1</filename> nesatur derīgu nodalījuma tabulu."
+"Importa datne <filename>%1</filename> nesatur derīgu nodalījumu tabulu."
 
 #: gui/mainwindow.cpp:1137 gui/mainwindow.cpp:1147 gui/mainwindow.cpp:1154
 #: gui/mainwindow.cpp:1159 gui/mainwindow.cpp:1169 gui/mainwindow.cpp:1182
@@ -2441,20 +2411,21 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Error While Importing Partition Table"
-msgstr "Kļūda, importējot nodalījumu tabula"
+msgstr "Kļūda, importējot nodalījumu tabulu"
 
 #: gui/mainwindow.cpp:1147
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Found more than one partition table type in import file (line %1)."
 msgstr ""
-"Importa datnē ir atrasta vairāk par vienu nodalījumu tabulu (%1. rindiņa)."
+"Importa datnē ir atrasts vairāk nekā viens nodalījumu tabulas tips (%1. "
+"rindiņa)."
 
 #: gui/mainwindow.cpp:1154
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Partition table type \"%1\" is unknown (line %2)."
-msgstr "Nepazīstams nodalījumu tabulas tips „%1“ (%2. rindiņa)."
+msgstr "Nezināms nodalījumu tabulas tips „%1“ (%2. rindiņa)."
 
 #: gui/mainwindow.cpp:1159
 #, kde-kuit-format
@@ -2494,7 +2465,7 @@ msgctxt "@info the partition is NOT a device path, just a number"
 msgid ""
 "No parent partition or partition table found for partition %1 (line %2)."
 msgstr ""
-"Nodalījumam %1 nav atrasts vecāknodalījums vai vecāknodalījumu tabula (%2. "
+"Nodalījumam %1 nav atrasts vecāknodalījums vai nodalījumu tabula (%2. "
 "rindiņa)."
 
 #: gui/mainwindow.cpp:1216
@@ -2517,7 +2488,7 @@ msgstr "Neizdevās izveidot datņu sistēmu „%1“ nodalījumam %2 (%3. rindi�
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Could not parse line %1 from import file. Ignoring it."
-msgstr "Neizdevās parsēt %1. rindiņu importēšans datnē. Tā tiek ignorēta."
+msgstr "Neizdevās parsēt importa datnes %1. rindiņu. Tā tiek ignorēta."
 
 #: gui/mainwindow.cpp:1255
 #, kde-kuit-format
@@ -2550,16 +2521,15 @@ msgid ""
 "modify them.</para><para>You should find packages with these support tools "
 "in your distribution's package manager.</para>"
 msgstr ""
-"<para>Šobrīd datorā esošā cietā diska datņu sistēmai nav atrasti atbalsta "
-"rīki:</para><table style='margin-top:12px'><tr><td style='font-weight:bold;"
-"padding-right:12px;white-space:nowrap;'>Nodalījums</td><td style='font-"
-"weight:bold;padding-right:12px;white-space:nowrap;'>Datņu sistēma</td><td "
-"style='font-weight:bold;padding-right:12px;white-space:nowrap;'>Atbalsta "
-"rīki</td><td style='font-weight:bold;padding-right:12px;white-space:"
-"nowrap;'>URL</td></tr>%1</table><para>Kamēr vien šīm datņu sistēmām nav "
-"instalēti atbalsta rīki, nevarēsiet tās rediģēt.</para><para>Pakotnes ar "
-"šiem atbalsta rīkiem vajadzētu būt jūsu operētājsistēmas izplatītāja pakotņu "
-"pārvaldniekā.</para>"
+"<para>Datņu sistēmām, kas pašlaik ir šī datora cietajos diskos, nav atrasti "
+"atbalsta rīki:</para><table style='margin-top:12px'><tr><td style='font-"
+"weight:bold;padding-right:12px;white-space:nowrap;'>Nodalījums</td><td "
+"style='font-weight:bold;padding-right:12px;white-space:nowrap;'>Datņu "
+"sistēma</td><td style='font-weight:bold;padding-right:12px;white-space:"
+"nowrap;'>Atbalsta rīki</td><td style='font-weight:bold;padding-right:12px;"
+"white-space:nowrap;'>URL</td></tr>%1</table><para>Kamēr šo datņu sistēmu "
+"atbalsta rīki nav instalēti, tās nevarēsiet mainīt.</para><para>Pakotnes ar "
+"šiem atbalsta rīkiem jāatrod jūsu distribūcijas pakotņu pārvaldniekā.</para>"
 
 #: gui/mainwindow.cpp:1497
 #, kde-kuit-format
@@ -2574,18 +2544,16 @@ msgid "Unrecognized device \"%1\" "
 msgstr "Neatpazīta ierīce „%1“ "
 
 #: gui/mainwindow.cpp:1509
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title:window"
-#| msgid "Error opening partition"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Error opening device"
-msgstr "Kļūda, atverot nodalījumu"
+msgstr "Kļūda, atverot ierīci"
 
 #: gui/mainwindow.cpp:1517
 #, kde-kuit-format
 msgctxt "@info device should be inside of /dev"
 msgid "Unrecognized partition \"%1\" "
-msgstr "Neatbalstīts nodalījums „%1“ "
+msgstr "Neatpazīts nodalījums „%1“ "
 
 #: gui/mainwindow.cpp:1518
 #, kde-kuit-format
@@ -2694,7 +2662,7 @@ msgstr "Neizdevās piemontēt datņu sistēmu."
 msgctxt "@info"
 msgid ""
 "The file system on partition <filename>%1</filename> could not be unmounted."
-msgstr "Nevar atmontēt datņu sistēmu nodalījumā<filename>%1</filename>."
+msgstr "Nevar atmontēt datņu sistēmu nodalījumā <filename>%1</filename>."
 
 #: gui/partitionmanagerwidget.cpp:429
 #, kde-kuit-format
@@ -2703,32 +2671,26 @@ msgid "Could Not Unmount File System."
 msgstr "Neizdevās atmontēt datņu sistēmu."
 
 #: gui/partitionmanagerwidget.cpp:464
-#, fuzzy, kde-kuit-format
-#| msgctxt "@action:button"
-#| msgid "Change the File System"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Take Ownership of File System"
-msgstr "Mainīt datņu sistēmu"
+msgstr "Pārņemt datņu sistēmas īpašumtiesības"
 
 #: gui/partitionmanagerwidget.cpp:470
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid ""
-#| "Copy file system on partition <filename>%1</filename> to partition "
-#| "<filename>%2</filename>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "This will set the ownership of <filename>%1</filename> to user <emphasis>%2</"
 "emphasis>."
 msgstr ""
-"Kopēt failu sistēmu no sadaļas <filename>%1</filename> uz sadaļu <filename>"
-"%2</filename>"
+"Tas iestatīs <filename>%1</filename> īpašnieku uz lietotāju <emphasis>%2</"
+"emphasis>."
 
 #: gui/partitionmanagerwidget.cpp:477
 #, kde-kuit-format
 msgctxt "@option:check"
 msgid "Apply recursively to all subdirectories and files"
-msgstr ""
+msgstr "Lietot rekursīvi visām apakšmapēm un datnēm"
 
 #: gui/partitionmanagerwidget.cpp:485
 #, kde-kuit-format
@@ -2737,38 +2699,38 @@ msgid ""
 "This will also change the ownership of all subdirectories and files. This "
 "may cause problems if some of them are owned by other users."
 msgstr ""
+"Tas mainīs arī visu apakšmapju un datņu īpašnieku. Tas var radīt problēmas, "
+"ja dažas no tām pieder citiem lietotājiem."
 
 #: gui/partitionmanagerwidget.cpp:492
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Take Ownership"
-msgstr ""
+msgstr "Pārņemt īpašumtiesības"
 
 #: gui/partitionmanagerwidget.cpp:510
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Taking ownership of <b>%1</b>…"
-msgstr ""
+msgstr "Pārņem <b>%1</b> īpašumtiesības…"
 
 #: gui/partitionmanagerwidget.cpp:512
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Take Ownership"
-msgstr ""
+msgstr "Pārņemt īpašumtiesības"
 
 #: gui/partitionmanagerwidget.cpp:527
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title:window"
-#| msgid "Really Recreate File System on <filename>%1</filename>?"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Could not take ownership of <filename>%1</filename>."
-msgstr "Vai tiešām mainīt failu sistēmu <filename>%1</filename>?"
+msgstr "Nevarēja pārņemt <filename>%1</filename> īpašumtiesības."
 
 #: gui/partitionmanagerwidget.cpp:530
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Taking Ownership Failed"
-msgstr ""
+msgstr "Īpašumtiesību pārņemšana neizdevās"
 
 #: gui/partitionmanagerwidget.cpp:535
 #, kde-kuit-format
@@ -2777,12 +2739,14 @@ msgid ""
 "Ownership of <filename>%1</filename> was successfully changed to <emphasis>"
 "%2</emphasis>."
 msgstr ""
+"<filename>%1</filename> īpašnieks veiksmīgi nomainīts uz <emphasis>%2</"
+"emphasis>."
 
 #: gui/partitionmanagerwidget.cpp:537
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Ownership Changed"
-msgstr ""
+msgstr "Īpašnieks nomainīts"
 
 #: gui/partitionmanagerwidget.cpp:558
 #, kde-kuit-format
@@ -2792,19 +2756,21 @@ msgid ""
 "files are not affected. Recovering previously deleted data may become "
 "impossible.</para>"
 msgstr ""
+"<para>Atmest neizmantotos blokus <filename>%1</filename>?</para><para>Esošās "
+"datnes netiek ietekmētas. Iepriekš izdzēstu datu atgūšana var kļūt "
+"neiespējama.</para>"
 
 #: gui/partitionmanagerwidget.cpp:561
-#, fuzzy, kde-kuit-format
-#| msgid "File System"
+#, kde-kuit-format
 msgctxt "@title:window"
 msgid "Trim File System"
-msgstr "Datņu sistēma"
+msgstr "Izpildīt TRIM datņu sistēmai"
 
 #: gui/partitionmanagerwidget.cpp:562
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Trim"
-msgstr ""
+msgstr "Izpildīt TRIM"
 
 #: gui/partitionmanagerwidget.cpp:592
 #, kde-kuit-format
@@ -2852,17 +2818,17 @@ msgid_plural ""
 msgstr[0] ""
 "<para>Šai ierīcei jau ir %1 primārais nodalījums. Šāda tipa nodalījumu "
 "tabula nevar saturēt vairāk primāro nodalījumu.</para><para>Jūs nevarat "
-"izveidot, ielīmēt vai atjaunot primāro nodalījumu pirms ir izdzēsts esošais."
-"</para>"
+"izveidot, ielīmēt vai atjaunot primāro nodalījumu, kamēr nav izdzēsts kāds "
+"esošais.</para>"
 msgstr[1] ""
 "<para>Šai ierīcei jau ir %1 primārie nodalījumi. Šāda tipa nodalījumu tabula "
 "nevar saturēt vairāk primāro nodalījumu.</para><para>Jūs nevarat izveidot, "
-"ielīmēt vai atjaunot primāro nodalījumu pirms ir izdzēsts kāds esošais.</"
+"ielīmēt vai atjaunot primāro nodalījumu, kamēr nav izdzēsts kāds esošais.</"
 "para>"
 msgstr[2] ""
 "<para>Šai ierīcei jau ir %1 primāro nodalījumu. Šāda tipa nodalījumu tabula "
 "nevar saturēt vairāk primāro nodalījumu.</para><para>Jūs nevarat izveidot, "
-"ielīmēt vai atjaunot primāro nodalījumu pirms ir izdzēsts kāds esošais.</"
+"ielīmēt vai atjaunot primāro nodalījumu, kamēr nav izdzēsts kāds esošais.</"
 "para>"
 
 #: gui/partitionmanagerwidget.cpp:642
@@ -2880,10 +2846,10 @@ msgid ""
 "</para><para>Please unmount all partitions with higher logical numbers than "
 "%2 first.</para>"
 msgstr ""
-"<para>Nodalījumu <filename>%1</filename> šobrīd nevarat izdzēst, jo ir "
-"piemontēts viens vai vairāki nodalījumu ar augstāku loģisko skaitli.</"
-"para><para>Atmontējiet visus nodalījumus ar augstākiem loģiskajiem skaitļiem "
-"par %2.</para>"
+"<para>Nodalījumu <filename>%1</filename> pašlaik nevar izdzēst, jo ir "
+"piemontēts viens vai vairāki nodalījumi ar lielāku loģisko numuru.</"
+"para><para>Vispirms atmontējiet visus nodalījumus, kuru loģiskais numurs ir "
+"lielāks par %2.</para>"
 
 #: gui/partitionmanagerwidget.cpp:708
 #, kde-kuit-format
@@ -2912,7 +2878,7 @@ msgstr "Vai tiešām dzēst starpliktuvē esošu nodalījumu?"
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Delete It"
-msgstr "Izdzēst to"
+msgstr "Dzēst to"
 
 #: gui/partitionmanagerwidget.cpp:773
 #, kde-kuit-format
@@ -2942,10 +2908,10 @@ msgid ""
 "unrecoverably be overwritten.</para>"
 msgstr ""
 "<para><warning>Jūs zaudēsiet visus nodalījumā <filename>%1</filename> esošos "
-"datus.</warning></para><para>Viena nodalījuma pārrakstīšana ar citu (vai "
-"diska attēla datni) iznīcinās visus mērķa nodalījumā esošos datus.</"
-"para><para>Ja turpināsiet un pielietosiet pamatlogā esošo darbību, visi "
-"dati, kas šobrīd atrodas <filename>%1</filename>, būs neatgūstami un "
+"datus.</warning></para><para>Viena nodalījuma pārrakstīšana ar citu (vai ar "
+"tēla datni) iznīcinās visus šajā mērķa nodalījumā esošos datus.</"
+"para><para>Ja turpināsiet un lietosiet iegūto darbību galvenajā logā, visi "
+"dati, kas pašlaik glabājas <filename>%1</filename>, tiks neatgriezeniski "
 "pārrakstīti.</para>"
 
 #: gui/partitionmanagerwidget.cpp:872
@@ -2997,7 +2963,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Cannot Create Target Partition."
-msgstr "Nevar izveidot mērķa nodalījumu"
+msgstr "Nevar izveidot mērķa nodalījumu."
 
 #: gui/partitionmanagerwidget.cpp:946
 #, kde-kuit-format
@@ -3006,8 +2972,8 @@ msgid ""
 "The file system in the image file <filename>%1</filename> is too large to be "
 "restored to the selected partition."
 msgstr ""
-"Datņu sistēma diska attēla datnē <filename>%1</filename> ir pārāk liela, lai "
-"to atjaunotu atlasītajā nodalījumā."
+"Datņu sistēma tēla datnē <filename>%1</filename> ir pārāk liela, lai to "
+"atjaunotu atlasītajā nodalījumā."
 
 #: gui/partitionmanagerwidget.cpp:946
 #, kde-kuit-format
@@ -3097,7 +3063,7 @@ msgstr "Sektoru skaits"
 #: gui/partitionmanagerwidgetbase.ui:144
 #, kde-format
 msgid "Flags"
-msgstr "Karodziņi"
+msgstr "Karogi"
 
 #: gui/partpropsdialog.cpp:73
 #, kde-kuit-format
@@ -3121,7 +3087,7 @@ msgstr "(nav atrasts)"
 #, kde-kuit-format
 msgctxt "@label partition state"
 msgid "idle"
-msgstr "gaida"
+msgstr "dīkstāvē"
 
 #: gui/partpropsdialog.cpp:147
 #, kde-kuit-format
@@ -3133,7 +3099,7 @@ msgstr "Ir piemontēts vismaz viens loģiskais nodalījums."
 #, kde-kuit-format
 msgctxt "@label partition state"
 msgid "mounted on <filename>%1</filename>"
-msgstr "piemontēts <filename>%1</filename>"
+msgstr "piemontēts: <filename>%1</filename>"
 
 #: gui/partpropsdialog.cpp:151
 #, kde-kuit-format
@@ -3148,9 +3114,7 @@ msgid "(none)"
 msgstr "(nav)"
 
 #: gui/partpropsdialog.cpp:160
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label"
-#| msgid "(unknown)"
+#, kde-kuit-format
 msgctxt "@item cluster size"
 msgid "(unknown)"
 msgstr "(nezināms)"
@@ -3179,7 +3143,8 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Really Recreate <filename>%1</filename> with File System %2?"
-msgstr "Vai tiešām atjaunot <filename>%1</filename> ar datņu sistēmu „%2“?"
+msgstr ""
+"Vai tiešām izveidot <filename>%1</filename> no jauna ar datņu sistēmu „%2“?"
 
 #: gui/partpropsdialog.cpp:505
 #, kde-kuit-format
@@ -3203,28 +3168,28 @@ msgid ""
 "window, all data on <filesystem>%1</filesystem> will unrecoverably be lost.</"
 "para>"
 msgstr ""
-"<para><warning>Ja turpināsiet, zaudēsiet visus datus <filename>%1</filename> "
-"nodalījumā.</warning></para><para>Datņu sistēmas atjaunošana dzēsīs visu tās "
-"saturu. Ja turpināsiet un apstiprināsiet darbības, visi dati <filesystem>%1</"
-"filesystem> nodalījumā būs neatgriezeniski zuduši.</para>"
+"<para><warning>Jūs zaudēsiet visus nodalījumā <filename>%1</filename> esošos "
+"datus.</warning></para><para>Datņu sistēmas izveidošana no jauna dzēsīs visu "
+"tās saturu. Ja turpināsiet un lietosiet iegūto darbību galvenajā logā, visi "
+"dati <filesystem>%1</filesystem> tiks neatgriezeniski zaudēti.</para>"
 
 #: gui/partpropsdialog.cpp:527
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Really Recreate File System on <filename>%1</filename>?"
-msgstr "Vai tiešām atjaunot datņu sistēmu <filename>%1</filename>?"
+msgstr "Vai tiešām izveidot datņu sistēmu <filename>%1</filename> no jauna?"
 
 #: gui/partpropsdialog.cpp:528
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Recreate the File System"
-msgstr "Atjaunot datņu sistēmu"
+msgstr "Izveidot datņu sistēmu no jauna"
 
 #: gui/partpropsdialog.cpp:529
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Do Not Recreate the File System"
-msgstr "Neatjaunot datņu sistēmu"
+msgstr "Neizveidot datņu sistēmu no jauna"
 
 #. i18n: ectx: property (text), widget (QLabel, m_LabelTextFirstSector)
 #: gui/partpropswidgetbase.ui:26
@@ -3283,12 +3248,10 @@ msgstr "Pieejams:"
 
 #. i18n: ectx: property (text), widget (QLabel, m_LabelTextClusterSize)
 #: gui/partpropswidgetbase.ui:177
-#, fuzzy, kde-format
-#| msgctxt "@label device"
-#| msgid "Cylinder size:"
+#, kde-format
 msgctxt "@label"
 msgid "Cluster size:"
-msgstr "Cilindra izmērs:"
+msgstr "Klastera izmērs:"
 
 #. i18n: ectx: property (text), widget (QLabel, m_LabelTextLabel)
 #: gui/partpropswidgetbase.ui:240
@@ -3337,24 +3300,22 @@ msgid ""
 "This will reformat the filesystem, losing all contents, but keeping the same "
 "filesystem type."
 msgstr ""
-"Šī darbība atjaunos datņu sistēmu, zaudējot visu tās saturu, bet paturot to "
-"pašu datņu sistēmas tipu."
+"Šī darbība pārformatēs datņu sistēmu, zaudējot visu tās saturu, bet "
+"saglabājot to pašu datņu sistēmas tipu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckRecreate)
 #: gui/partpropswidgetbase.ui:366
 #, kde-format
 msgctxt "@action:button"
 msgid "Recreate existing file system"
-msgstr "Atjaunot esošo datņu sistēmu"
+msgstr "Izveidot esošo datņu sistēmu no jauna"
 
 #. i18n: ectx: property (text), widget (QLabel, m_LabelClusterSize)
 #: gui/partpropswidgetbase.ui:390 gui/sizedialogwidgetbase.ui:180
-#, fuzzy, kde-format
-#| msgctxt "@label device"
-#| msgid "Cylinder size:"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Cluster size:"
-msgstr "Cilindra izmērs:"
+msgstr "Klastera izmērs:"
 
 #. i18n: ectx: property (text), widget (QLabel, m_LabelTextUsed)
 #: gui/partpropswidgetbase.ui:406
@@ -3375,7 +3336,7 @@ msgstr "&Datņu sistēma:"
 #, kde-format
 msgctxt "@label"
 msgid "&Flags:"
-msgstr "&Karodziņi:"
+msgstr "&Karogi:"
 
 #: gui/parttablewidget.cpp:26
 #, kde-kuit-format
@@ -3393,19 +3354,19 @@ msgstr "Šajā ierīcē nav atrasta derīga nodalījumu tabula."
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Resize/move partition: <filename>%1</filename>"
-msgstr "Pārvietot/mainīt <filename>%1</filename> nodalījuma izmēru"
+msgstr "Mainīt izmēru/pārvietot nodalījumu: <filename>%1</filename>"
 
 #: gui/resizedialog.cpp:92
 #, kde-format
 msgctxt "%2 is either empty or says Invalid passphrase."
 msgid "%2Enter passphrase for %1:"
-msgstr "%2Ievadiet drošu paroli „%1“ nodalījumam:"
+msgstr "%2Ievadiet „%1“ paroles frāzi:"
 
 #: gui/resizedialog.cpp:101
 #, kde-format
 msgctxt "Part of %2Enter passphrase for %1:"
 msgid "Invalid passphrase. "
-msgstr "Nederīga parole. "
+msgstr "Nederīga paroles frāze. "
 
 #: gui/resizevolumegroupdialog.cpp:39
 #, kde-kuit-format
@@ -3417,7 +3378,7 @@ msgstr "Mainīt sējumu grupas izmēru"
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Scanning Devices…"
-msgstr "Skenē ierīces..."
+msgstr "Skenē ierīces…"
 
 #: gui/scanprogressdialog.cpp:24
 #, kde-format
@@ -3429,7 +3390,7 @@ msgstr "%p%"
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Scanning…"
-msgstr "Skenē..."
+msgstr "Skenē…"
 
 #: gui/scanprogressdialog.cpp:38
 #, kde-kuit-format
@@ -3536,7 +3497,8 @@ msgid ""
 "Set up encryption for this filesystem with LUKS. You will be asked to "
 "provide a passphrase."
 msgstr ""
-"Iestatīt šifrēšanu šai datņu sistēmai ar LUKS. Jums būs jānodrošina parole."
+"Iestatīt šifrēšanu šai datņu sistēmai ar LUKS. Jums būs jānorāda paroles "
+"frāze."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckBoxEncrypt)
 #: gui/sizedialogwidgetbase.ui:278
@@ -3605,8 +3567,8 @@ msgid ""
 "Use LUKS2 instead of LUKS1 for better security, but compatibility may be "
 "compromised."
 msgstr ""
-"Labākai drošībai izmantojiet LUKS2, bet ne LUKS1, tomēr var samazināt "
-"saderību ar citām sistēmām."
+"Labākai drošībai izmantot LUKS2, nevis LUKS1, taču var tikt ietekmēta "
+"saderība."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_CheckBoxLuks2)
 #: gui/sizedialogwidgetbase.ui:395
@@ -3615,12 +3577,10 @@ msgid "Enable LUKS2"
 msgstr "Ieslēgt LUKS2"
 
 #: gui/smartdialog.cpp:59
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item/plain filesystem name"
-#| msgid "unknown"
+#, kde-kuit-format
 msgctxt "@label SMART value not reported by the device"
 msgid "unknown"
-msgstr "nezināma"
+msgstr "nezināms"
 
 #: gui/smartdialog.cpp:85
 #, kde-kuit-format
@@ -3644,13 +3604,13 @@ msgstr "nav"
 #, kde-kuit-format
 msgctxt "@item:intable"
 msgid "Pre-Failure"
-msgstr "Pirms avārijas"
+msgstr "Pirms atteices"
 
 #: gui/smartdialog.cpp:150 gui/smartdialog.cpp:247
 #, kde-kuit-format
 msgctxt "@item:intable"
 msgid "Old-Age"
-msgstr "Vecs"
+msgstr "Novecošanās"
 
 #: gui/smartdialog.cpp:151 gui/smartdialog.cpp:248
 #, kde-kuit-format
@@ -3741,7 +3701,7 @@ msgstr "Atribūts"
 #: gui/smartdialogwidgetbase.ui:304
 #, kde-format
 msgid "Failure Type"
-msgstr "Avārijas tips"
+msgstr "Atteices tips"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, m_TreeSmartAttributes)
 #: gui/smartdialogwidgetbase.ui:309
@@ -3977,7 +3937,7 @@ msgstr "Hugo Pereira Da Costa"
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Partition Widget Design"
-msgstr "Nodalījumu logdaļas dizains"
+msgstr "Nodalījumu logrīka dizains"
 
 #: main.cpp:91
 #, kde-kuit-format
@@ -4009,7 +3969,7 @@ msgstr "Vai šī ir pirmā reize, kad palaižat KDE nodalījumu pārvaldnieku?"
 #, kde-format
 msgctxt "@label"
 msgid "Hide log messages below"
-msgstr "Paslēpt žurnāla ziņojumus"
+msgstr "Paslēpt žurnāla ziņojumus zem līmeņa"
 
 #. i18n: ectx: label, entry (sectorAlignment), group (KDE Partition Manager)
 #: partitionmanager.kcfg:53
@@ -4023,7 +3983,7 @@ msgstr "Nodalījuma sektoru izlīdzināšana"
 #, kde-format
 msgctxt "@label"
 msgid "Align partitions per default"
-msgstr "Noklusējuma nodalījumu izlīdzinājums"
+msgstr "Pēc noklusējuma izlīdzināt nodalījumus"
 
 #. i18n: ectx: label, entry, group (KDE Partition Manager)
 #: partitionmanager.kcfg:61
@@ -4051,7 +4011,7 @@ msgstr "Aizmugursistēmas spraudnis"
 #, kde-format
 msgctxt "@label"
 msgid "Preferred unit:"
-msgstr "Primārā mērvienība:"
+msgstr "Vēlamā mērvienība:"
 
 #: util/guihelpers.cpp:53
 #, kde-kuit-format
@@ -4089,13 +4049,13 @@ msgstr "Kolonnas"
 #, kde-kuit-format
 msgctxt "@item:inlistbox cluster size"
 msgid "Automatic"
-msgstr ""
+msgstr "Automātisks"
 
 #: util/guihelpers.cpp:150
 #, kde-kuit-format
 msgctxt "@item:inlistbox a cluster size that is no longer valid"
 msgid "%1 (not valid for this size)"
-msgstr ""
+msgstr "%1 (nav derīgs šim izmēram)"
 
 #~ msgctxt "@info"
 #~ msgid "Do you really want to cancel?"
