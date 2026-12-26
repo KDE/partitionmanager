@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: partitionmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1636,13 +1636,13 @@ msgid_plural ""
 "<para>Do you really want to quit the application?</para><para>There are "
 "still %1 operations pending.</para>"
 msgstr[0] ""
-"<para>Vai tiešām vēlaties iziet no programmas?</para><para>Jums ir %1 "
+"<para>Vai tiešām vēlaties iziet no lietotnes?</para><para>Jums ir %1 "
 "neizpildīta darbība.</para>"
 msgstr[1] ""
-"<para>Vai tiešām vēlaties iziet no programmas?</para><para>Jums ir %1 "
+"<para>Vai tiešām vēlaties iziet no lietotnes?</para><para>Jums ir %1 "
 "neizpildītas darbības.</para>"
 msgstr[2] ""
-"<para>Vai tiešām vēlaties iziet no programmas?</para><para>Jums ir %1 "
+"<para>Vai tiešām vēlaties iziet no lietotnes?</para><para>Jums ir %1 "
 "neizpildītu darbību.</para>"
 
 #: gui/mainwindow.cpp:240
@@ -1673,7 +1673,7 @@ msgstr "Atsaukt pēdējo darbību"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Remove the last operation from the list."
-msgstr "Izņemt no saraksta pēdējo darbību."
+msgstr "Noņemt no saraksta pēdējo darbību."
 
 #: gui/mainwindow.cpp:292
 #, kde-kuit-format
@@ -2240,13 +2240,13 @@ msgstr "Par „KPMcore“ bibliotēku"
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Show About KPMcore dialog"
-msgstr "Atvērt „KPMcore“ informācijas lodziņu"
+msgstr "Atvērt „KPMcore“ informācijas dialoglodziņu"
 
 #: gui/mainwindow.cpp:560
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Show About KPMcore dialog."
-msgstr "Atvērt „KPMcore“ informācijas lodziņu."
+msgstr "Atvērt „KPMcore“ informācijas dialoglodziņu."
 
 #: gui/mainwindow.cpp:682
 #, kde-kuit-format
@@ -3997,7 +3997,7 @@ msgstr "Datņu sistēmas krāsas"
 #, kde-format
 msgctxt "@label"
 msgid "Show the application's menu bar"
-msgstr "Rādīt programmas izvēļņu joslu"
+msgstr "Rādīt lietotnes izvēļņu joslu"
 
 #. i18n: ectx: label, entry, group (KDE Partition Manager)
 #: partitionmanager.kcfg:145
@@ -4082,19 +4082,14 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "          Minix:"
 
 #, fuzzy
-#~| msgid "Backup"
 #~ msgid "Backend"
 #~ msgstr "Rez. kopija"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ntfs"
 #~ msgid "Units"
 #~ msgstr "ntfs"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Partition type:"
 #~ msgid "Partition Label:"
 #~ msgstr "Sadaļas tips:"
 
@@ -4118,8 +4113,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Ierīču rīkjosla"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Run without administrative privileges"
 #~ msgid "Allow applying operations without administrator privileges"
 #~ msgstr "Darbināt bez administratīvajām tiesībām"
 
@@ -4131,20 +4124,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr[2] "%1 sektoru"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Run without administrative privileges"
 #~ msgctxt "@label"
 #~ msgid "Allow applying operations without administrator privileges"
 #~ msgstr "Darbināt bez administratīvajām tiesībām"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "<para><warning>You do not have administrative privileges.</warning></"
-#~| "para><para>It is possible to run <application>%1</application> without "
-#~| "these privileges. You will, however, <emphasis>not</emphasis> be allowed "
-#~| "to apply operations.</para><para>Do you want to continue running "
-#~| "<application>%1</application>?</para>"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "<para><warning>You do not have administrative privileges.</warning></"
@@ -4178,93 +4162,63 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Pārrakstīt esošu failu?"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "&Overwrite File"
 #~ msgctxt "@action:button"
 #~ msgid "Overwrite File"
 #~ msgstr "&Pārrakstīt failu"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ufs"
 #~ msgid "luks:"
 #~ msgstr "ufs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ntfs"
 #~ msgid "ntfs:"
 #~ msgstr "ntfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "fat16"
 #~ msgid "fat16:"
 #~ msgstr "fat16"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "fat32"
 #~ msgid "fat32:"
 #~ msgstr "fat32"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgid "zfs:"
 #~ msgstr "xfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "reiser"
 #~ msgid "reiserfs:"
 #~ msgstr "reiser"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "hfs"
 #~ msgid "hpfs:"
 #~ msgstr "hfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "jfs"
 #~ msgid "jfs"
 #~ msgstr "jfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "hfs"
 #~ msgid "hfs:"
 #~ msgstr "hfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "hfsplus"
 #~ msgid "hfsplus:"
 #~ msgstr "hfsplus"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ufs"
 #~ msgid "ufs:"
 #~ msgstr "ufs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgid "xfs:"
 #~ msgstr "xfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgid "ocfs2:"
 #~ msgstr "xfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgid "nilfs2:"
 #~ msgstr "xfs"
 
@@ -4277,22 +4231,16 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Cilindri:"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info"
 #~ msgid "Could not open mount point file <filename>%1</filename>."
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Mount point:"
 #~ msgctxt "@title:window"
 #~ msgid "Error while reading mount points"
 #~ msgstr "Montēšanas punkts:"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Could not remove <filename>%1</filename>. There are still Logical Volumes "
@@ -4300,22 +4248,16 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Resize/Move"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Resize Volume"
 #~ msgstr "Mainīt izmēru/pārvietot"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Please select a device."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Resize selected Volume device"
 #~ msgstr "Lūdzu izvēlieties ierīci."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Please select a device."
 #~ msgctxt "@info:status"
 #~ msgid "Resize selected Volume device"
 #~ msgstr "Lūdzu izvēlieties ierīci."
@@ -4351,9 +4293,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Maina jaunas sadaļas failu sistēmu: Nav nepieciešama jauna darbība."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Changing file system for a new partition: No new operation required."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Checking file systems is automatically done when creating them: No new "
@@ -4399,8 +4338,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Atkārtoti maina etiķeti vienai partīcijai: Izņem veco darbību."
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Create a new and empty partition table on a device."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Creating new partition table, discarding previous operation on device."
@@ -4423,10 +4360,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "%1 kopija"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Partition <filename>%1</filename> does not start at a cylinder boundary "
-#~| "(first sector: %2, modulo: %3)."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Partition <filename>%1</filename> is not properly aligned (first sector: "
@@ -4436,10 +4369,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "sekotrs: %2, atlikums: %3)."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Partition <filename>%1</filename> does not end at a cylinder boundary "
-#~| "(last sector: %2, modulo: %3)."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Partition <filename>%1</filename> is not properly aligned (last sector: "
@@ -4513,16 +4442,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "msft-reserved"
 
 #, fuzzy
-#~| msgctxt "@info:progress operation"
-#~| msgid "Warning"
 #~ msgctxt "@item:intable"
 #~ msgid "warning"
 #~ msgstr "Brīdinājums"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "1 Sector"
-#~| msgid_plural "%1 Sectors"
 #~ msgctxt "@item:intable"
 #~ msgid "%1 sector"
 #~ msgid_plural "%1 sectors"
@@ -4531,78 +4455,56 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr[2] "%1 sektoru"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "(Command timeout while running)"
 #~ msgctxt "SMART attr name"
 #~ msgid "Command Timeout"
 #~ msgstr "(Komandas noildze darbojoties)"
 
 #, fuzzy
-#~| msgctxt "@label partition"
-#~| msgid "Number of sectors:"
 #~ msgctxt "SMART attr description"
 #~ msgid "Number of off-track errors."
 #~ msgstr "Sektoru skaits:"
 
 #, fuzzy
-#~| msgctxt "@label partition"
-#~| msgid "Number of sectors:"
 #~ msgctxt "SMART attr description"
 #~ msgid "Number of ECC errors"
 #~ msgstr "Sektoru skaits:"
 
 #, fuzzy
-#~| msgctxt "@title:menu"
-#~| msgid "Partition"
 #~ msgctxt "SMART attr name"
 #~ msgid "Load Friction"
 #~ msgstr "Sadaļa"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Mount point:"
 #~ msgctxt "SMART attr description"
 #~ msgid "Number of errors while reading from a disk"
 #~ msgstr "Montēšanas punkts:"
 
 #, fuzzy
-#~| msgid "Read Label"
 #~ msgctxt "@item"
 #~ msgid "Electrical error"
 #~ msgstr "Nolasīt etiķeti"
 
 #, fuzzy
-#~| msgid "Read Label"
 #~ msgctxt "@item"
 #~ msgid "Read error"
 #~ msgstr "Nolasīt etiķeti"
 
 #, fuzzy
-#~| msgctxt "@info:progress job"
-#~| msgid "Success"
 #~ msgctxt "@item"
 #~ msgid "Success"
 #~ msgstr "Veiksmīgi"
 
 #, fuzzy
-#~| msgctxt "@label device"
-#~| msgid "Total sectors:"
 #~ msgctxt "@item"
 #~ msgid "Has some bad sectors."
 #~ msgstr "Kopā sektori:"
 
 #, fuzzy
-#~| msgctxt "@label device"
-#~| msgid "Total sectors:"
 #~ msgctxt "@item"
 #~ msgid "Has many bad sectors."
 #~ msgstr "Kopā sektori:"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Could not create temp dir."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resizing Btrfs file system on partition <filename>%1</filename> failed: "
@@ -4612,10 +4514,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās izveidot pagaidu mapi."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing XFS file system on partition <filename>%1</filename> failed: "
-#~| "xfs_growfs failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resizing Btrfs file system on partition <filename>%1</filename> failed: "
@@ -4625,10 +4523,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neveiksmīgs xfs_growfs."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Warning: Resizing JFS file system on partition <filename>%1</filename>: "
-#~| "Unmount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Warning: Resizing Btrfs file system on partition <filename>%1</filename>: "
@@ -4638,10 +4532,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās nomontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Initial mount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resizing Btrfs file system on partition <filename>%1</filename> failed: "
@@ -4651,162 +4541,116 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās piemontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Setting label for partition <filename>%1</filename> to %2"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@item partition role"
-#~| msgid "extended"
 #~ msgctxt "@item filesystem name"
 #~ msgid "extended"
 #~ msgstr "paplašinātā"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ext2"
 #~ msgctxt "@item filesystem name"
 #~ msgid "ext2"
 #~ msgstr "ext2"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ext3"
 #~ msgctxt "@item filesystem name"
 #~ msgid "ext3"
 #~ msgstr "ext3"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ext4"
 #~ msgctxt "@item filesystem name"
 #~ msgid "ext4"
 #~ msgstr "ext4"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "linuxswap"
 #~ msgctxt "@item filesystem name"
 #~ msgid "linuxswap"
 #~ msgstr "linuxswap"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "fat16"
 #~ msgctxt "@item filesystem name"
 #~ msgid "fat16"
 #~ msgstr "fat16"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "fat32"
 #~ msgctxt "@item filesystem name"
 #~ msgid "fat32"
 #~ msgstr "fat32"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ntfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "ntfs"
 #~ msgstr "ntfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "reiser"
 #~ msgctxt "@item filesystem name"
 #~ msgid "reiser"
 #~ msgstr "reiser"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "reiser4"
 #~ msgctxt "@item filesystem name"
 #~ msgid "reiser4"
 #~ msgstr "reiser4"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "xfs"
 #~ msgstr "xfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "jfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "jfs"
 #~ msgstr "jfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "hfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "hfs"
 #~ msgstr "hfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "hfsplus"
 #~ msgctxt "@item filesystem name"
 #~ msgid "hfsplus"
 #~ msgstr "hfsplus"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ufs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "ufs"
 #~ msgstr "ufs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "unformatted"
 #~ msgctxt "@item filesystem name"
 #~ msgid "unformatted"
 #~ msgstr "neformatēta"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ntfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "btrfs"
 #~ msgstr "ntfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "hfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "hpfs"
 #~ msgstr "hfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "ufs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "luks"
 #~ msgstr "ufs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "ocfs2"
 #~ msgstr "xfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "zfs"
 #~ msgstr "xfs"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "xfs"
 #~ msgctxt "@item filesystem name"
 #~ msgid "nilfs2"
 #~ msgstr "xfs"
@@ -4860,10 +4704,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Deaktivizēt maiņvietu"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Could not create temp dir."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resizing NILFS2 file system on partition <filename>%1</filename> failed: "
@@ -4873,10 +4713,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās izveidot pagaidu mapi."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing XFS file system on partition <filename>%1</filename> failed: "
-#~| "xfs_growfs failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resizing NILFS2 file system on partition <filename>%1</filename> failed: "
@@ -4886,10 +4722,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neveiksmīgs xfs_growfs."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Warning: Resizing JFS file system on partition <filename>%1</filename>: "
-#~| "Unmount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Warning: Resizing NILFS2 file system on partition <filename>%1</"
@@ -4899,10 +4731,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās nomontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Initial mount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resizing NILFS2 file system on partition <filename>%1</filename> failed: "
@@ -4912,10 +4740,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās piemontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not create target for moving file system on partition <filename>"
-#~| "%1</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Updating boot sector for NTFS file system on partition <filename>%1</"
@@ -4925,8 +4749,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition <filename>%1</filename> for writing when trying "
@@ -4934,10 +4756,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not seek to position 0x1c on partition <filename>%1</filename> when "
@@ -4947,10 +4765,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on target partition <filename>%1</filename> "
-#~| "for copying."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not write new start sector to partition <filename>%1</filename> "
@@ -4960,8 +4774,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to create new partition <filename>%1</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Updated NTFS boot sector for partition <filename>%1</filename> "
@@ -5001,10 +4813,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās piemontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on source partition <filename>%1</filename> "
-#~| "for copying."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open file system on source partition <filename>%1</filename> "
@@ -5014,16 +4822,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info/plain"
 #~ msgid "Could not create backup file <filename>%1</filename>."
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Rollback for file system on partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid "Check file system on partition <filename>%1</filename>"
 #~ msgstr "Failu sistēmas atrite sadaļā <filename>%1</filename> neveiksmīga."
@@ -5055,8 +4858,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Closing device. This may take a few seconds."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Closing device. This may take a while, especially on slow devices like "
@@ -5072,10 +4873,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not create target for moving file system on partition <filename>"
-#~| "%1</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Failed to set the system type for the file system on partition <filename>"
@@ -5085,10 +4882,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition table on device <filename>%1</filename> to set "
@@ -5098,10 +4891,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open device <filename>%1</filename> to set the system type for "
@@ -5111,10 +4900,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Create file system <filename>%1</filename> on partition <filename>%2</"
@@ -5132,10 +4917,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition table on device <filename>%1</filename> to "
@@ -5161,8 +4942,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu ierīcē <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition on device <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Creating partition table failed: Could not open device <filename>%1</"
@@ -5170,24 +4949,16 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu ierīcē <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition on device <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Create new partition table on device <filename>%1</filename>"
 #~ msgstr "Izveidot jaunu sadaļu ierīcē <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Really Recreate File System on <filename>%1</filename>?"
 #~ msgctxt "@info/plain"
 #~ msgid "Could not delete file system on <filename>%1</filename>."
 #~ msgstr "Vai tiešām mainīt failu sistēmu <filename>%1</filename>?"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition table on device <filename>%1</filename> to "
@@ -5197,10 +4968,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not delete file system signature for partition <filename>%1</"
@@ -5210,17 +4977,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Really Recreate File System on <filename>%1</filename>?"
 #~ msgctxt "@info/plain"
 #~ msgid "Delete file system on <filename>%1</filename>"
 #~ msgstr "Vai tiešām mainīt failu sistēmu <filename>%1</filename>?"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition table on device <filename>%1</filename> to "
@@ -5230,25 +4991,17 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition on device <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Deleting partition failed: Could not open device <filename>%1</filename>."
 #~ msgstr "Izveidot jaunu sadaļu ierīcē <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Delete the partition <filename>%1</filename>"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "The sector size in the source and target for copying are not the same. "
-#~| "This is currently unsupported."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "The logical sector sizes in the source and target for copying are not the "
@@ -5262,16 +5015,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Kopē %1 blokus (%2 sektorus) no %3 uz %4, virziens: %5."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Copying remainder of block size %1 from  %2 to %3."
 #~ msgctxt "@info/plain"
 #~ msgid "Copying remainder of block size %1 from %2 to %3."
 #~ msgstr "Kopē atlikušo bloka izmēru %1 no %2 uz %3."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "1 Sector"
-#~| msgid_plural "%1 Sectors"
 #~ msgid "1 sector"
 #~ msgid_plural "%1 sectors"
 #~ msgstr[0] "%1 sektors"
@@ -5279,8 +5027,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr[2] "%1 sektoru"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Copying %1 blocks (%2 sectors) finished."
 #~ msgctxt ""
 #~ "@info/plain argument 2 is a string such as 7 sectors (localized "
 #~ "accordingly)"
@@ -5353,10 +5099,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Aizver ierīci. Tas var aizņemt kādu brīdi."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Remount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Move the file system on partition <filename>%1</filename> to sector %2"
@@ -5365,10 +5107,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās pārmontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Could not create temp dir."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "The file system on partition <filename>%2</filename> already has the "
@@ -5387,10 +5125,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās izveidot pagaidu mapi."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Could not create temp dir."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "The file system on partition <filename>%1</filename> cannot be resized "
@@ -5400,10 +5134,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās izveidot pagaidu mapi."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on target partition <filename>%1</filename> "
-#~| "for copying."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not read geometry for partition <filename>%1</filename> while "
@@ -5413,10 +5143,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Remount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Maximize file system on <filename>%1</filename> to fill the partition"
@@ -5425,10 +5151,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās pārmontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Remount failed."
 #~ msgctxt "@info/plain"
 #~ msgid "Resize file system on partition <filename>%2</filename> to 1 sector"
 #~ msgid_plural ""
@@ -5444,17 +5166,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās pārmontēt."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info/plain"
 #~ msgid "Could not open backup file <filename>%1</filename> to restore from."
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on target partition <filename>%1</filename> "
-#~| "for copying."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open target partition <filename>%1</filename> to restore to."
@@ -5463,10 +5179,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Restore the file system from file <filename>%1</filename> to partition "
@@ -5476,10 +5188,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "File system on partition <filename>%1</filename> does not support setting "
@@ -5489,23 +5197,17 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Set the file system label on partition <filename>%1</filename> to \"%2\""
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info:progress operation"
-#~| msgid "None"
 #~ msgctxt "@info/plain flag turned on, active"
 #~ msgid "on"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "There was an error setting flag %1 for partition <filename>%2</filename> "
@@ -5513,10 +5215,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Failed to add partition <filename>%1</filename> to device <filename>%2</"
-#~| "filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not find partition <filename>%1</filename> on device <filename>%2</"
@@ -5526,10 +5224,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition table on device <filename>%1</filename> to set "
@@ -5539,10 +5233,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open device <filename>%1</filename> to set partition flags for "
@@ -5552,24 +5242,16 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Clear flags for partition <filename>%1</filename>"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Set the flags for partition <filename>%1</filename> to \"%2\""
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open device <filename>%1</filename> to create new partition "
-#~| "<filename>%2</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open device <filename>%1</filename> while trying to resize/move "
@@ -5579,8 +5261,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "izveidošanai <filename>%2</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Set geometry of partition <filename>%1</filename>: Start sector: %2, "
@@ -5588,17 +5268,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Really Recreate File System on <filename>%1</filename>?"
 #~ msgctxt "@info/plain"
 #~ msgid "Shred the file system on <filename>%1</filename>"
 #~ msgstr "Vai tiešām mainīt failu sistēmu <filename>%1</filename>?"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Failed to add partition <filename>%1</filename> to device <filename>%2</"
-#~| "filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Backup partition <filename>%1</filename> (%2, %3) to <filename>%4</"
@@ -5608,17 +5282,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Check and repair partition <filename>%1</filename> (%2, %3)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Warning: Resizing JFS file system on partition <filename>%1</filename>: "
-#~| "Unmount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Warning: Maximizing file system on target partition <filename>%1</"
@@ -5628,24 +5296,16 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās nomontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid "Checking target partition <filename>%1</filename> after copy failed."
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid "Checking source partition <filename>%1</filename> failed."
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Copy partition <filename>%1</filename> (%2, %3) to <filename>%4</"
@@ -5655,10 +5315,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Copy partition <filename>%1</filename> (%2, %3) to <filename>%4</"
@@ -5668,10 +5324,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Copy partition <filename>%1</filename> (%2, %3) to unallocated space "
@@ -5681,10 +5333,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Copy file system on partition <filename>%1</filename> to partition "
-#~| "<filename>%2</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Copy partition <filename>%1</filename> (%2, %3) to unallocated space "
@@ -5694,36 +5342,26 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "<filename>%2</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Create filesystem %1 on partition <filename>%2</filename>"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Create a new partition table (type: %1) on <filename>%2</filename>"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Shred partition <filename>%1</filename> (%2, %3)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Delete partition <filename>%1</filename> (%2, %3)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Create a new partition (%1, %2) on <filename>%3</filename>"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
@@ -5749,58 +5387,42 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Kļūda"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid "Moving extended partition <filename>%1</filename> failed."
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid "Resizing/moving partition <filename>%1</filename> failed."
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Checking partition <filename>%1</filename> before resize/move failed."
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid "Move partition <filename>%1</filename> to the left by %2"
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid "Move partition <filename>%1</filename> to the right by %2"
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid "Grow partition <filename>%1</filename> from %2 to %3"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid "Shrink partition <filename>%1</filename> from %2 to %3"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid ""
 #~ "Move partition <filename>%1</filename> to the left by %2 and grow it from "
@@ -5808,8 +5430,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid ""
 #~ "Move partition <filename>%1</filename> to the right by %2 and grow it "
@@ -5817,8 +5437,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid ""
 #~ "Move partition <filename>%1</filename> to the left by %2 and shrink it "
@@ -5826,8 +5444,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain describe resize/move action"
 #~ msgid ""
 #~ "Move partition <filename>%1</filename> to the right by %2 and shrink it "
@@ -5839,8 +5455,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Nezināma izmēra maiņas / pārvietošanas darbība."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to create new partition <filename>%1</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resize/move failed: Could not resize file system to shrink partition "
@@ -5848,8 +5462,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Neizdevās izveidot jaunu sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Resize/move partition: <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resize/move failed: Could not shrink partition <filename>%1</filename>."
@@ -5860,10 +5472,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing JFS file system on partition <filename>%1</filename> failed: "
-#~| "Remount failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Moving the filesystem for partition <filename>%1</filename> failed. "
@@ -5873,8 +5481,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>: Neizdevās pārmontēt."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Moving partition <filename>%1</filename> failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Moving back partition <filename>%1</filename> to its original position "
@@ -5882,18 +5488,12 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Neizdevās pārvietot sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Resize/move partition: <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resize/move failed: Could not grow partition <filename>%1</filename>."
 #~ msgstr "Pārvietot/mainīt izmēru sadaļai <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not create target for moving file system on partition <filename>"
-#~| "%1</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Resize/move failed: Could not resize the file system on partition "
@@ -5903,10 +5503,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not restore old partition size for partition <filename>%1</"
@@ -5916,10 +5512,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Resizing XFS file system on partition <filename>%1</filename> failed: "
-#~| "xfs_growfs failed."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Checking target file system on partition <filename>%1</filename> after "
@@ -5937,10 +5529,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Atjaunošanas mērķa sadaļas izveidošana neveiksmīga."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Failed to add partition <filename>%1</filename> to device <filename>%2</"
-#~| "filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Restore partition from <filename>%1</filename> to <filename>%2</filename>"
@@ -5949,10 +5537,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Failed to add partition <filename>%1</filename> to device <filename>%2</"
-#~| "filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Restore partition on <filename>%1</filename> at %2 from <filename>%3</"
@@ -5962,23 +5546,17 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Set label for partition <filename>%1</filename> to \"%2\""
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Set label for partition <filename>%1</filename> from \"%2\" to \"%3\""
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid "Set flags for partition <filename>%1</filename> to \"%2\""
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
@@ -5988,8 +5566,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "LibParted izņēmumsituācija: %1"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info/plain"
 #~ msgid "Could not access device <filename>%1</filename>"
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
@@ -5999,8 +5575,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Atrasta ierīce: %1"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Creating partition table failed: Could not retrieve partition table type "
@@ -6008,8 +5582,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition on device <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Creating partition table failed: Could not open backend device <filename>"
@@ -6017,8 +5589,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu ierīcē <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Creating partition table failed: Could not create a new partition table "
@@ -6042,8 +5612,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "Neizdevās izveidot jaunu sadaļu: neizdevās iegūt ģeometriju ierobežojumam."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition on device <filename>%1</filename>"
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Deleting partition failed: Partition to delete (<filename>%1</filename>) "
@@ -6051,10 +5619,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Izveidot jaunu sadaļu ierīcē <filename>%1</filename>"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not set geometry for partition <filename>%1</filename> while trying "
@@ -6064,10 +5628,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not get constraint for partition <filename>%1</filename> while "
@@ -6077,10 +5637,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on target partition <filename>%1</filename> "
-#~| "for copying."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not get geometry for partition <filename>%1</filename> while trying "
@@ -6090,8 +5646,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Could not open file <filename>%1</filename> for writing."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not open partition <filename>%1</filename> while trying to resize/"
@@ -6099,18 +5653,12 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Neizdevās atvērt failu <filename>%1</filename> rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Failed to create new partition <filename>%1</filename>."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Failed to erase filesystem signature on partition <filename>%1</filename>."
 #~ msgstr "Neizdevās izveidot jaunu sadaļu <filename>%1</filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not delete file system on partition <filename>%1</filename>: Failed "
@@ -6120,10 +5668,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid "Could not resize file system on partition <filename>%1</filename>."
 #~ msgstr ""
@@ -6131,10 +5675,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on target partition <filename>%1</filename> "
-#~| "for copying."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not get geometry for resized partition <filename>%1</filename> "
@@ -6152,10 +5692,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "%1. sektorā."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "Could not open file system on partition <filename>%1</filename> for "
-#~| "moving."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "Could not update the system type for partition <filename>%1</filename>."
@@ -6164,15 +5700,11 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "filename>."
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Restoring file system failed."
 #~ msgctxt "@info/plain"
 #~ msgid "No file system defined."
 #~ msgstr "Failu sistēmas atjaunošana neveiksmīga."
 
 #, fuzzy
-#~| msgctxt "@info/plain unit"
-#~| msgid "Byte"
 #~ msgctxt "@info/plain unit"
 #~ msgid "Byte"
 #~ msgid_plural "Bytes"
@@ -6217,29 +5749,21 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "(nezināma mērvienība)"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Command: %1 %2"
 #~ msgctxt "@info/plain"
 #~ msgid "Command: %1"
 #~ msgstr "Komanda: %1 %2"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "(Command timeout while starting)"
 #~ msgctxt "@info/plain"
 #~ msgid "(Command timeout while starting \"%1\")"
 #~ msgstr "(Komandas noildze sākot)"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "(Command timeout while running)"
 #~ msgctxt "@info/plain"
 #~ msgid "(Command timeout while running \"%1\")"
 #~ msgstr "(Komandas noildze darbojoties)"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Status:"
 #~ msgid "%1: SMART Status Report"
 #~ msgstr "Statuss:"
 
@@ -6247,12 +5771,10 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Datums:"
 
 #, fuzzy
-#~| msgid "Backup"
 #~ msgid "Backend:"
 #~ msgstr "Rez. kopija"
 
 #, fuzzy
-#~| msgid "KDE version:"
 #~ msgid "KDE Frameworks version:"
 #~ msgstr "KDE versija:"
 
@@ -6260,49 +5782,37 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Mašīna:"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid "Create new partition <filename>%1</filename>"
 #~ msgctxt "@title:window"
 #~ msgid "Decrypt LUKS partition on <filename>%1</filename>"
 #~ msgstr "Izveidot jaunu sadaļu <filename>%1</filename>"
 
 #, fuzzy
-#~| msgid "Date:"
 #~ msgid "&Name:"
 #~ msgstr "Datums:"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Size:"
 #~ msgctxt "@label:listbox"
 #~ msgid "Size:"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "KDE Partition Manager"
 #~ msgid "KDE Partition Manager dummy backend."
 #~ msgstr "KDE sadaļu pārvaldnieks"
 
 #, fuzzy
-#~| msgid "Copyright (c) 2008 Volker Lanz"
 #~ msgid "Copyright 2010 Volker Lanz"
 #~ msgstr "Autortiesības (c) 2008 Volker Lanz"
 
 #, fuzzy
-#~| msgid "LibParted version:"
 #~ msgctxt "@title"
 #~ msgid "LibParted Backend Plugin"
 #~ msgstr "LibParted versija:"
 
 #, fuzzy
-#~| msgid "KDE Partition Manager KPart"
 #~ msgid "KDE Partition Manager backend for libparted."
 #~ msgstr "KDE sadaļu pārvaldnieka KPart"
 
 #, fuzzy
-#~| msgctxt "@info:credit"
-#~| msgid "(c) 2008 Volker Lanz"
 #~ msgid "Copyright 2008,2009,2010 Volker Lanz"
 #~ msgstr "(c) 2008 Volker Lanz"
 
@@ -6319,21 +5829,15 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "jfs"
 
 #, fuzzy
-#~| msgctxt "@info:credit"
-#~| msgid "(c) 2008 Volker Lanz"
 #~ msgctxt "@info:credit"
 #~ msgid "(c) 2008, 2009, 2010, 2011 Volker Lanz"
 #~ msgstr "(c) 2008 Volker Lanz"
 
 #, fuzzy
-#~| msgctxt "@label partition"
-#~| msgid "Available:"
 #~ msgid "Available:"
 #~ msgstr "Pieejams:"
 
 #, fuzzy
-#~| msgctxt "@title:menu"
-#~| msgid "Partition Toolbar"
 #~ msgctxt "@title:window"
 #~ msgid "Target Partition Too Big"
 #~ msgstr "Sadaļu rīkjosla"
@@ -6345,8 +5849,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Lietotāja ID:"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Run without administrative privileges"
 #~ msgctxt "@label"
 #~ msgid "Allow Applying Operations Without Administrator Privileges"
 #~ msgstr "Darbināt bez administratīvajām tiesībām"
@@ -6365,10 +5867,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgctxt "@info/plain"
-#~| msgid ""
-#~| "The partition cannot be created with the requested length of %1 sectors "
-#~| "and will instead only be %2 sectors long."
 #~ msgctxt "@info/plain"
 #~ msgid ""
 #~ "The partition cannot be created with the requested length of one sector, "
@@ -6385,8 +5883,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ "tā būs tikai %2 sektorus gara."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Mount point:"
 #~ msgctxt "@title:window"
 #~ msgid "Edit mount point for %1"
 #~ msgstr "Montēšanas punkts:"
@@ -6400,8 +5896,6 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "&Izmērs:"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "unknown"
 #~ msgctxt "@item/plain disk label name"
 #~ msgid "unknown"
 #~ msgstr "nezināma"
@@ -6411,14 +5905,10 @@ msgstr "%1 (nav derīgs šim izmēram)"
 #~ msgstr "Iznīcināt visus ierīcē esošos datus?"
 
 #, fuzzy
-#~| msgctxt "@item partition flag"
-#~| msgid "swap"
 #~ msgid "swap"
 #~ msgstr "maiņvieta"
 
 #, fuzzy
-#~| msgctxt "@item/plain filesystem name"
-#~| msgid "fat16"
 #~ msgid "vfat"
 #~ msgstr "fat16"
 
