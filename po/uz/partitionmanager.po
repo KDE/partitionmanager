@@ -69,7 +69,7 @@ msgid ""
 "will also rescan devices and thus clear the list of pending operations.</"
 "warning></para>"
 msgstr ""
-"<para>Haqiqatan ham orqa fonni özgartirmoqçimisiz?</para><para><warning>Bu "
+"<para>Haqiqatan ham bekendni özgartirmoqçimisiz?</para><para><warning>Bu "
 "şuningdek qurilmalarni qayta skanerlaydi va kutilayotgan amallar röyxatini "
 "tozalaydi.</warning></para>"
 
@@ -77,25 +77,25 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Really Change Backend?"
-msgstr "Haqiqatan ham orqa fon özgartirilsinmi?"
+msgstr "Haqiqatan ham bekend özgartirilsinmi?"
 
 #: config/configureoptionsdialog.cpp:140
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Change the Backend"
-msgstr "Orqa fonni özgartiriş"
+msgstr "Backendni özgartiriş"
 
 #: config/configureoptionsdialog.cpp:141
 #, kde-kuit-format
 msgctxt "@action:button"
 msgid "Do Not Change the Backend"
-msgstr "Orqa fonni özgartirmaslik"
+msgstr "Backendni özgartirmaslik"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: config/configurepageadvanced.ui:23
 #, kde-format
 msgid "Active backend:"
-msgstr "Faol orqa fon:"
+msgstr "Faol backend:"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: config/configurepageadvanced.ui:36
@@ -395,7 +395,7 @@ msgstr "Log qiliş"
 #: config/configurepagegeneral.ui:94
 #, kde-format
 msgid "Hide messa&ges below:"
-msgstr "Quyidan past &xabarlarni yaşiriş:"
+msgstr "Bundan past &xabarlarni yaşiriş:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_minLogLevel)
 #: config/configurepagegeneral.ui:105
@@ -1210,7 +1210,7 @@ msgstr "Inode ölçami"
 #, kde-kuit-format
 msgctxt "@label"
 msgid "Inode count"
-msgstr "Inode lar soni"
+msgstr "Inodelar soni"
 
 #: gui/filesystempropertieswidget.cpp:42
 #, kde-kuit-format
@@ -2269,7 +2269,7 @@ msgstr[1] "%1 ta kutilayotgan amal"
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Using backend plugin: %1 (%2)"
-msgstr "Işlatilayotgan orqa fon plagini: %1 (%2)"
+msgstr "Işlatilayotgan backend plagini: %1 (%2)"
 
 #: gui/mainwindow.cpp:860
 #, kde-kuit-format
